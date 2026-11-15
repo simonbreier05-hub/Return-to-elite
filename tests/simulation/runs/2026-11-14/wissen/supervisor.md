@@ -43,3 +43,15 @@
 - Zeit gespart: Mehrfachzuteilung (3 Zimmer in 4 Tipps), Schnellwahl bei Ablehnung, Chat mit "Gelesen"-Haken.
 - Wunsch: Warteschlange nach ETA sortieren + VIP-Filter; Warnung "Anreise gefährdet" vor ETA; Notizen mit Datum; Grundriss-Knopf mit Auslastung je Kraft; Sammelmeldung statt 28 Ausgecheckt-Pop-ups.
 - Angst: Ein-Tipp-Krankmeldung ohne Rückfrage und springende Listen (falsche Karte erledigt).
+## Tag 2, 12:10 (Ablösung)
+- Bleiber-Zimmerfenster (126): Knöpfe nur Status/Zuteilung/DND/Trace; „Gast ausgecheckt“ nur bei Turn/Abreise (523) -> Supervisor kann Bleiber nicht auschecken und die Art nicht ändern. Art kommt aus /api/lists/supervisor `kind`.
+- 523-Korrektur: Fenster -> `tap2` „Auf Unrein setzen“ (Freigabe zurück), Trace Housekeeping per fill + `tap2` „Trace hinzufügen“; kein Pausiert-Kennzeichen.
+- Warteschlange zeigt jetzt „VIP … ETA hh:mm“ im Eintragstext; Eintrag per `look --suche "<Zi> wartet"`. abn.sh im Scratchpad läuft ~30 Zimmer in ~2 Min je Supervisor.
+- Tagesfortschritt-Kachel = freigegeben/145 je Etagengruppe; DND_REMINDER geht an beide Supervisoren (rollenweit).
+- 311 zurück in Betrieb: /supervisor Hinweis „1 Zimmer werden heute nicht gereinigt“ -> Zimmer öffnen -> tap2 „Auf Unrein setzen“. Warteschlange hat jetzt Direktknöpfe je Eintrag (Prüfen & freigeben / Nacharbeit). Freie Zimmer für Wechsel nur per api /api/rooms (occupancy VACANT, INSPECTED, arrivals leer).
+## Feedback Tag 2
+- Arbeiten damit: ja, mit Abstrichen. Grundriss-Zuteilen, Mehrfachwahl, Schnellwahl bei Ablehnung und die Direktknöpfe in der Freigabe-Warteschlange (neu) sind schnell; Chat mit „Gelesen von x von y“ hilft.
+- Größter Ärger: Ausnahmen, die der Betrieb ständig hat, bildet die App nicht ab: Bleiber, die früh abreisen (kein Knopf, keine Art-Änderung, nur „Auf Unrein“ + Trace), Late Check-out gegen VIP-Ankunft (523: freigegeben obwohl Gast im Zimmer, kein Marker), Zimmerwechsel ohne Freigabefunktion und ohne „freie Zimmer“-Suche, Gast-Mangel ohne Foto.
+- Zeit gespart: Mehrfachzuteilung, Schnellwahl-Gründe, Warteschlange mit VIP/ETA-Text, 1-Tipp-Krankmeldung.
+- Wunsch: Warteschlange nach ETA/VIP sortieren und filtern. Wunsch: ETA-Warnung 60 Min vor Ankunft statt Stundenticker. Wunsch: „Art ändern“ + „Gast ausgecheckt“ für Bleiber beim Supervisor. Wunsch: Suche „freie, freigegebene Zimmer ohne Anreise“ für Zimmerwechsel + Freigabeknopf. Wunsch: Umverteilungsvorschlag mit Zimmerzahl/Ziel der Kraft, ohne begonnene/fertige Zimmer. Wunsch: Lesebestätigung mit Namen. Wunsch: Sammelmeldung statt 28+ „Ausgecheckt“-Pop-ups.
+- Angst: 1-Tipp-Krankmeldung und Ablehnen ohne Rückfrage; Zimmer 523 wieder „Unrein“ obwohl Gast drin (Housekeeperin könnte hineingehen); veraltete Vorschläge („183 Min“), die ein Supervisor in Hektik bestätigt; Behelfe per Freitext-Trace gehen morgen verloren.

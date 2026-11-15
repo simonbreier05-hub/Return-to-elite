@@ -73,3 +73,24 @@
 {"zeit":"2026-11-17 07:31","befehl":"api","args":["GET","/api/rooms","--speichern","tests/simulation/runs/2026-11-14/wissen/r3.json"],"ms":69}
 {"zeit":"2026-11-17 07:31","befehl":"inbox","args":[],"ms":0}
 {"zeit":"2026-11-17 08:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 16:30","befehl":"open","args":["/"],"ms":1781}
+{"zeit":"2026-11-17 16:30","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 16:30","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 16:30","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/n.json"],"ms":16}
+{"zeit":"2026-11-17 16:30","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 16:30","befehl":"api","args":["GET","/api/notifications"],"ms":12}
+{"zeit":"2026-11-17 16:30","befehl":"look","args":["--suche","Übergabe"],"ms":171}
+{"zeit":"2026-11-17 16:30","befehl":"open","args":["/chat"],"ms":1491}
+{"zeit":"2026-11-17 16:30","befehl":"tap","args":["Verstanden"],"ms":646}
+{"zeit":"2026-11-17 16:30","befehl":"tap","args":["13"],"ms":606}
+{"zeit":"2026-11-17 16:31","befehl":"open","args":["/handover"],"ms":1307}
+{"zeit":"2026-11-17 16:31","befehl":"open","args":["/supervisor/handover"],"ms":1455}
+{"zeit":"2026-11-17 16:31","befehl":"open","args":["/duty-manager/handover"],"ms":1280}
+{"zeit":"2026-11-17 16:31","befehl":"open","args":["/uebergabe"],"ms":1271}
+{"zeit":"2026-11-17 16:31","befehl":"open","args":["/supervisor/handover"],"ms":1435}
+{"zeit":"2026-11-17 16:31","befehl":"look","args":["--mehr"],"ms":164}
+{"zeit":"2026-11-17 16:31","befehl":"open","args":["/"],"ms":1627}
+{"zeit":"2026-11-17 16:31","befehl":"tap","args":["Zimmermädchen-Listen"],"ms":670}
+{"zeit":"2026-11-17 16:31","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-17 16:31","api":"GET /api/lists/overview","status":200}
+{"zeit":"2026-11-17 16:31","befehl":"api","args":["GET","/api/lists/overview"],"ms":56}

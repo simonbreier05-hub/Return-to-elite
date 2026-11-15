@@ -15,3 +15,14 @@
 
 ## Feedback Tag 2 (Vormittag) - Techniker
 - Opera-Technik-Traces (z. B. Minibar) fehlen komplett; die Liste zeigt nur Altes. Wunsch: heutige Technik-Traces in der Auftragsliste.
+
+## Feedback Tag 2 (ganzer Tag) - Hausmann
+- Liste nach Uhrzeit gut, Erledigt per Tipp schnell (Fenster, letzter Knopf); alle 28 am Ende erledigt.
+- Ärger: 28 statt 30 Aufgaben, "Nach Abreise" bleibt 0, Twin-Rückbau war in ein belegtes Zimmer erledigbar ohne Warnung; keine Meldung zu vorzeitigen Abreisen.
+- Wunsch: Kennzeichen "Gast noch im Zimmer"; Mehrfach-Erledigt.
+
+## Feedback Tag 2 (ganzer Tag) - Techniker
+- Auftrag 311: Foto sichtbar, Ablauf Bestätigen > Arbeit starten > Erledigt klar.
+- Ärger: Opera-Technik-Traces fehlen; Erledigen geht ohne Notiz (Dialog "optional"); "Außer Betrieb" ohne Grundfeld; nach Erledigt bleibt Zimmer außer Betrieb bis 16:00, kein Wiedereinsetzen-Knopf.
+- Wunsch: Notiz Pflicht oder Rückfrage; Zimmer nach Erledigt automatisch/auf Knopf wieder in Betrieb; Grund-Feld bei OOO.
+- Angst: Zimmer bleibt vergessen gesperrt, VIP-Zimmer fehlt im Verkauf.

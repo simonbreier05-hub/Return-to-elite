@@ -2,3 +2,32 @@
 {"zeit":"2026-11-17 09:00","befehl":"open","args":["/"],"ms":1822}
 {"zeit":"2026-11-17 09:00","befehl":"inbox","args":[],"ms":0}
 {"zeit":"2026-11-17 09:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 13:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 13:00","befehl":"open","args":["/"],"ms":1816}
+{"zeit":"2026-11-17 13:00","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-17 13:01","befehl":"tap","args":["8"],"ms":697}
+{"zeit":"2026-11-17 13:01","befehl":"fill","args":["7","2026-11-17T16:00"],"ms":227}
+{"zeit":"2026-11-17 13:01","befehl":"tap2","args":["8"],"ms":1030}
+{"zeit":"2026-11-17 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 14:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 14:01","befehl":"open","args":["/"],"ms":2035}
+{"zeit":"2026-11-17 14:01","befehl":"look","args":[],"ms":155}
+{"zeit":"2026-11-17 14:01","befehl":"tap","args":["Zi. 311"],"ms":740}
+{"zeit":"2026-11-17 14:01","befehl":"tap","args":["10"],"ms":601}
+{"zeit":"2026-11-17 14:01","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-17 14:01","befehl":"tap","args":["10"],"ms":603}
+{"zeit":"2026-11-17 14:01","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-17 14:01","befehl":"tap","args":["Als erledigt markieren"],"ms":623}
+{"zeit":"2026-11-17 14:01","befehl":"tap","args":["2"],"ms":609}
+{"zeit":"2026-11-17 14:01","befehl":"open","args":["/"],"ms":1516}
+{"zeit":"2026-11-17 14:01","befehl":"look","args":[],"ms":165}
+{"zeit":"2026-11-17 14:02","befehl":"tap","args":["7"],"ms":667}
+{"zeit":"2026-11-17 14:02","befehl":"look","args":[],"ms":155}
+{"zeit":"2026-11-17 14:02","befehl":"open","args":["/engineering"],"ms":1484}
+{"zeit":"2026-11-17 14:02","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-17 14:02","befehl":"tap","args":["7"],"ms":640}
+{"zeit":"2026-11-17 14:02","befehl":"tap","args":["3"],"ms":582}
+{"zeit":"2026-11-17 14:02","befehl":"fill","args":["4","Duschkopf getauscht"],"ms":232}
+{"zeit":"2026-11-17 14:02","befehl":"tap","args":["Senden"],"ms":603}
+{"zeit":"2026-11-17 14:02","befehl":"tap","args":["Zimmer 311 öffnen"],"ms":600}
+{"zeit":"2026-11-17 15:00","geraet":"geschlossen (Speicher)"}

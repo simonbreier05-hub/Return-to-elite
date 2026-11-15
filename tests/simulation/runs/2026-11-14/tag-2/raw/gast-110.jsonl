@@ -3,3 +3,7 @@
 {"zeit":"2026-11-17 08:00","befehl":"tap","args":["4"],"ms":592}
 {"zeit":"2026-11-17 08:00","befehl":"tap","args":["5"],"ms":664}
 {"zeit":"2026-11-17 08:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 13:00","befehl":"open-guest","args":[],"ms":1551}
+{"zeit":"2026-11-17 13:00","befehl":"tap","args":["2"],"ms":647}
+{"zeit":"2026-11-17 13:00","befehl":"tap","args":["1"],"ms":608}
+{"zeit":"2026-11-17 13:00","geraet":"geschlossen (Speicher)"}

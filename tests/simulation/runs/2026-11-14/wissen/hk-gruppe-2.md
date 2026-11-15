@@ -22,3 +22,10 @@
 - Zeit gespart: Fertigmelden mit zwei Tipps, VIP/Anreise im Fenster.
 - Wunsch: Nach Krankmeldung klare Meldung „Dein Dienst ist beendet“; Warnung bei zweitem gestarteten Zimmer.
 - Angst: Zimmer ohne Rücksprache wegzunehmen (grace 09:00), alte Gast-Notizen.
+
+## Feedback Tag 2
+- Würde ich gern damit arbeiten? Ja, aber 17-20 Zimmer an drei Etagen ist hart; fertig = nur „Alles erledigt – danke!“.
+- Größter Ärger: Altlast 328 (Reinigungswunsch von gestern) oben; 333 wurde abgelehnt („Bad nicht trocken“) ohne Ton — nur im Fenster zu sehen; zwei Zimmer gleichzeitig „In Arbeit“ ohne Warnung.
+- Zeit gespart: Fertigmelden in zwei Tipps, VIP/Anreise im Fenster, Nacharbeit mit Grund.
+- Wunsch: Ton/Pop-up bei Ablehnung. Wunsch: Nach Krankmeldung „Dein Dienst ist beendet“. Wunsch: Wenn ich fertig bin, Angebot „Kollegin helfen“ statt Stillstand.
+- Angst: Zimmer ohne Rücksprache wegzunehmen, alte Gast-Notizen, Nachricht unbemerkt.

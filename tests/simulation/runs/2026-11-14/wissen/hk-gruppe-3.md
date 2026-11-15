@@ -25,3 +25,15 @@
 - Zeit gespart: Anreisezeit im Fenster, klare Farben.
 - Wunsch: Anreisezeit in der Zeile; Rush klar benennen; Hinweis, wenn Zimmer meine Einschränkung (keine Suiten) berühren.
 - Angst: Zu viele Zimmer als Teilzeit, VIP-Fehler.
+
+## Ergänzung Tag 2 12:05 (Ablösung)
+- Pause: im Fenster des LAUFENDEN Zimmers „Pausieren“ -> Grund-Knopf (Gast im Zimmer/Material fehlt/Wartet auf Technik/Pause/Sonstiges/Ohne Grund), POST /api/work/pause {reason:"BREAK"}; „Fortsetzen“ im selben Fenster. Zeile in der Liste zeigt keine Pause.
+- DND-Erinnerung 110 kommt 12:00 mit Ton + Pop-up DRINGEND (`inbox`).
+- Stand 12:08: elena 9 erledigt (419 läuft, 110 DND offen), joanna 9 erledigt (335 läuft/fortgesetzt).
+
+## Feedback Tag 2
+- Würde ich gern damit arbeiten? Ja; Fertigmelden und Pause gehen schnell, aber am Spitzentag zerren Sonderfälle an den Nerven.
+- Größter Ärger (am schlimmsten): 523 (VIP, Anreise 11:30) zeigte stundenlang „Vorgast bleibt bis 15:00 - nicht reinigen“ nur im Fenster, Start blieb möglich; nach dem Auschecken stand der alte Hinweis weiter da. Dazu 110 (DND) immer Platz 1 und Rush nur als „Priorität geändert“.
+- Zeit gespart: Anreisezeit im Fenster, klare Farben, Pause mit Grund in zwei Tipps.
+- Wunsch: Hinweis „nicht reinigen“ in der Listenzeile + Start sperren/warnen. Wunsch: Hinweis erledigt sich beim Check-out. Wunsch: Vorzeitig abgereist = Zeile wird „Abreise“ und heute reinigbar. Wunsch: Pause mit Dauer in der Liste.
+- Angst: Falsch gereinigtes Zimmer mit Gast, VIP-Fehler, Zimmer 424/429-Hinweis „für morgen“ verwirrt.

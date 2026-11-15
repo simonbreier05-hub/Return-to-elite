@@ -599,3 +599,6 @@
 {"zeit":"2026-11-16 16:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
 {"zeit":"2026-11-16 16:30","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Anreise gefährdet Zimmer 323: Gast kommt in 5 Min, Zimmer ist aber „Unrein“, nicht freigegeben. ✕ Schließen"}}
 {"zeit":"2026-11-16 16:30","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Anreise gefährdet Zimmer 534: Gast kommt in 25 Min, Zimmer ist aber „In Arbeit“, nicht freigegeben. ✕ Schließen"}}
+{"zeit":"2026-11-16 16:31","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 16:31","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Umverteilung Neuer Umverteilungsvorschlag: 4 Zimmer. ✕ Schließen"}}
+{"zeit":"2026-11-16 16:31","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Umverteilung Neuer Umverteilungsvorschlag: 4 Zimmer. ✕ Schließen"}}

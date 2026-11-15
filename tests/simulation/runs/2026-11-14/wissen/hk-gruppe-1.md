@@ -31,3 +31,10 @@ Aufruf: `node scripts/simulation/ui.mjs <person> <befehl>`. Immer VOR jedem tap 
 - Zeit gespart: Start/Fertig in zwei Tipps, Zimmer „ab 13 Uhr“ ganz hinten.
 - Wunsch: Hinweis „gleiche Kraft wie gestern“ bei Bleibern (101/104/131/135); Datum an jeder Meldung.
 - Angst: Altlasten (Zimmerwechsel-Text bei neuem Gast) führen zu Fehlern mit Gästen.
+
+## Feedback Tag 2
+- Würde ich gern damit arbeiten? Ja bei normalen Tagen; am Spitzentag mit 19 Zimmern und 3 Etagen (maria, petra) ist die Liste zu lang, aber Reihenfolge und Zwei-Tipp-Fertigmelden sind klar.
+- Größter Ärger: WLAN-Abbruch 14:00 — die Notiz an das Zimmer ging still verloren, Fertig/Start wurden dagegen nachgeholt. Dazu Altlasten von gestern in der Glocke ohne Datum und die Wäschewagen-Nachricht ohne Pop-up.
+- Zeit gespart: Start/Fertig in zwei Tipps, „Reinigung ab 13:00“ ganz hinten, Banner „Aktionen warten“.
+- Wunsch: Notiz offline mit in die Warteliste. Wunsch: Pop-up für Chat-Nachricht von der Leitung bei allen. Wunsch: Hinweis „gleiche Kraft wie gestern“ bei Bleibern.
+- Angst: Notiz weg, ohne dass ich es merke; Fehler bei Gästen durch alte Notizen.

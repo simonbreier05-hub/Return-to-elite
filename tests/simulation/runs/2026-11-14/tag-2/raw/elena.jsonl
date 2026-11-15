@@ -166,3 +166,154 @@
 {"zeit":"2026-11-17 11:01","befehl":"key","args":["Escape"],"ms":317}
 {"zeit":"2026-11-17 11:01","befehl":"look","args":[],"ms":162}
 {"zeit":"2026-11-17 11:01","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-17 12:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 12:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend DND-Erinnerung Zimmer 110 (Etage 1): Bitte nicht stören — Karte ans Zimmer hängen: nicht gereinigt. ✕"}}
+{"zeit":"2026-11-17 12:04","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":["--suche","518"],"ms":161}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":["--suche","518"],"ms":171}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["10"],"ms":627}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["Als rein markieren"],"ms":610}
+{"zeit":"2026-11-17 12:04","befehl":"key","args":["Escape"],"ms":332}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":["--suche","519"],"ms":163}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["12"],"ms":604}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["Reinigung starten"],"ms":613}
+{"zeit":"2026-11-17 12:04","befehl":"key","args":["Escape"],"ms":330}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":["--suche","519"],"ms":169}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["10"],"ms":596}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["Als rein markieren"],"ms":610}
+{"zeit":"2026-11-17 12:04","befehl":"key","args":["Escape"],"ms":321}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":["--suche","133"],"ms":162}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["12"],"ms":608}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["Reinigung starten"],"ms":607}
+{"zeit":"2026-11-17 12:04","befehl":"key","args":["Escape"],"ms":335}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":["--suche","133"],"ms":163}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["10"],"ms":604}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["Als rein markieren"],"ms":620}
+{"zeit":"2026-11-17 12:04","befehl":"key","args":["Escape"],"ms":321}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":["--suche","412"],"ms":166}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["12"],"ms":582}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["Reinigung starten"],"ms":615}
+{"zeit":"2026-11-17 12:04","befehl":"key","args":["Escape"],"ms":327}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":["--suche","412"],"ms":158}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["10"],"ms":606}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["Als rein markieren"],"ms":631}
+{"zeit":"2026-11-17 12:04","befehl":"key","args":["Escape"],"ms":333}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":["--suche","419"],"ms":165}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["12"],"ms":588}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["Reinigung starten"],"ms":611}
+{"zeit":"2026-11-17 12:04","befehl":"key","args":["Escape"],"ms":333}
+{"zeit":"2026-11-17 12:04","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":["--suche","110"],"ms":164}
+{"zeit":"2026-11-17 12:04","befehl":"tap","args":["2"],"ms":5562}
+{"zeit":"2026-11-17 12:04","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-17 12:04","befehl":"key","args":["Escape"],"ms":325}
+{"zeit":"2026-11-17 12:05","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 12:06","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 12:06","befehl":"inbox","args":[],"ms":1906}
+{"zeit":"2026-11-17 12:06","befehl":"look","args":["--suche","126"],"ms":166}
+{"zeit":"2026-11-17 12:06","befehl":"look","args":["--suche","127"],"ms":163}
+{"zeit":"2026-11-17 12:06","befehl":"look","args":["--suche","424"],"ms":158}
+{"zeit":"2026-11-17 12:06","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 12:06","befehl":"api","args":["GET","/api/notifications"],"ms":21}
+{"zeit":"2026-11-17 12:07","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 12:07","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 12:07","befehl":"api","args":["GET","/api/notifications"],"ms":22}
+{"zeit":"2026-11-17 12:07","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 12:07","befehl":"api","args":["GET","/api/notifications"],"ms":18}
+{"zeit":"2026-11-17 12:07","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 12:07","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 12:07","befehl":"inbox","args":[],"ms":2058}
+{"zeit":"2026-11-17 12:07","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 12:07","befehl":"api","args":["GET","/api/notifications"],"ms":27}
+{"zeit":"2026-11-17 12:07","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 12:07","befehl":"api","args":["GET","/api/notifications"],"ms":11}
+{"zeit":"2026-11-17 12:07","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 12:07","befehl":"api","args":["GET","/api/notifications"],"ms":17}
+{"zeit":"2026-11-17 12:08","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 12:08","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 12:08","befehl":"inbox","args":[],"ms":1917}
+{"zeit":"2026-11-17 13:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 13:00","befehl":"reload","args":[],"ms":1518}
+{"zeit":"2026-11-17 13:00","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-17 13:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-17 13:00","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Zimmer geändert Zimmer 110 (Etage 1): Bitte nicht stören beendet. ✕"}}
+{"zeit":"2026-11-17 13:00","befehl":"look","args":["--suche","110"],"ms":158}
+{"zeit":"2026-11-17 13:00","befehl":"tap","args":["12"],"ms":747}
+{"zeit":"2026-11-17 13:00","befehl":"key","args":["Escape"],"ms":329}
+{"zeit":"2026-11-17 13:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 13:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 13:01","befehl":"reload","args":[],"fehler":"page.waitForTimeout: Target page, context or browser has been closed"}
+{"zeit":"2026-11-17 13:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 13:01","befehl":"look","args":[],"ms":2505}
+{"zeit":"2026-11-17 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 13:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 13:01","befehl":"look","args":["--suche","419"],"fehler":"page.waitForTimeout: Target page, context or browser has been closed"}
+{"zeit":"2026-11-17 13:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 13:01","befehl":"tap","args":[],"fehler":"Cannot read properties of undefined (reading 'unicode')"}
+{"zeit":"2026-11-17 13:01","befehl":"tap","args":["Als rein markieren"],"fehler":"Nichts Sichtbares mit „Als rein markieren“ gefunden."}
+{"zeit":"2026-11-17 13:01","befehl":"key","args":["Escape"],"ms":338}
+{"zeit":"2026-11-17 13:01","befehl":"look","args":["--suche","432"],"ms":168}
+{"zeit":"2026-11-17 13:01","befehl":"tap","args":["13"],"ms":748}
+{"zeit":"2026-11-17 13:01","befehl":"tap","args":["Reinigung starten"],"ms":665}
+{"zeit":"2026-11-17 13:01","befehl":"key","args":["Escape"],"ms":428}
+{"zeit":"2026-11-17 13:01","befehl":"look","args":["--suche","432"],"ms":309}
+{"zeit":"2026-11-17 13:01","befehl":"tap","args":["11"],"ms":626}
+{"zeit":"2026-11-17 13:01","befehl":"tap","args":["Als rein markieren"],"ms":811}
+{"zeit":"2026-11-17 13:01","befehl":"key","args":["Escape"],"ms":431}
+{"zeit":"2026-11-17 13:01","befehl":"look","args":["--suche","Reinigung","starten"],"ms":269}
+{"zeit":"2026-11-17 13:01","befehl":"tap","args":[],"fehler":"Cannot read properties of undefined (reading 'unicode')"}
+{"zeit":"2026-11-17 13:01","befehl":"tap","args":[""],"ms":920}
+{"zeit":"2026-11-17 13:01","befehl":"key","args":["Escape"],"ms":322}
+{"zeit":"2026-11-17 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 13:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 13:02","befehl":"reload","args":[],"ms":3230}
+{"zeit":"2026-11-17 13:02","befehl":"look","args":[],"ms":157}
+{"zeit":"2026-11-17 13:02","befehl":"look","args":["--suche","419"],"ms":158}
+{"zeit":"2026-11-17 13:02","befehl":"tap","args":["10"],"ms":660}
+{"zeit":"2026-11-17 13:02","befehl":"tap","args":["Als rein markieren"],"ms":614}
+{"zeit":"2026-11-17 13:02","befehl":"key","args":["Escape"],"ms":329}
+{"zeit":"2026-11-17 13:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 13:02","befehl":"reload","args":[],"ms":1463}
+{"zeit":"2026-11-17 13:02","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-17 13:02","befehl":"look","args":["--suche","110"],"ms":170}
+{"zeit":"2026-11-17 13:03","befehl":"tap","args":["10"],"ms":643}
+{"zeit":"2026-11-17 13:03","befehl":"key","args":["Escape"],"ms":334}
+{"zeit":"2026-11-17 13:03","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 13:03","befehl":"api","args":["GET","/api/notifications","--speichern","C:\\Users\\AP10\\AppData\\Local\\Temp/n.json"],"ms":20}
+{"zeit":"2026-11-17 13:03","befehl":"look","args":["--suche","110"],"ms":167}
+{"zeit":"2026-11-17 13:03","befehl":"tap","args":["10"],"ms":619}
+{"zeit":"2026-11-17 13:03","befehl":"tap","args":["Reinigung starten"],"ms":620}
+{"zeit":"2026-11-17 13:03","befehl":"key","args":["Escape"],"ms":332}
+{"zeit":"2026-11-17 13:03","befehl":"look","args":["--suche","110"],"ms":166}
+{"zeit":"2026-11-17 13:03","befehl":"tap","args":["10"],"ms":615}
+{"zeit":"2026-11-17 13:03","befehl":"tap","args":["Als rein markieren"],"ms":614}
+{"zeit":"2026-11-17 13:03","befehl":"key","args":["Escape"],"ms":322}
+{"zeit":"2026-11-17 13:03","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 13:03","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 13:03","befehl":"api","args":["GET","/api/notifications","--speichern","C:\\Users\\AP10\\AppData\\Local\\Temp/n_elena.json"],"ms":32}
+{"zeit":"2026-11-17 14:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 14:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 14:01","befehl":"reload","args":[],"ms":6126}
+{"zeit":"2026-11-17 14:01","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-17 14:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 14:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 14:02","befehl":"reload","args":[],"ms":3136}
+{"zeit":"2026-11-17 14:02","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-17 14:02","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-17 14:02","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-17 15:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 15:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 15:00","befehl":"inbox","args":[],"ms":1690}
+{"zeit":"2026-11-17 15:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-17 15:00","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Maria Silva Verstanden, Wagen kommt zurueck. ✕"}}
+{"zeit":"2026-11-17 15:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 15:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 15:00","befehl":"tap","args":["Nachrichten"],"ms":2386}
+{"zeit":"2026-11-17 15:00","befehl":"tap","args":["Verstanden"],"ms":621}
+{"zeit":"2026-11-17 15:00","befehl":"tap","args":["Housekeeping"],"ms":628}
+{"zeit":"2026-11-17 15:01","geraet":"geschlossen (Speicher)"}

@@ -1,0 +1,25 @@
+{"zeit":"2026-11-17 13:00","befehl":"open","args":["/concierge"],"ms":1891}
+{"zeit":"2026-11-17 13:00","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-17 13:00","befehl":"tap","args":["10"],"ms":665}
+{"zeit":"2026-11-17 13:00","befehl":"fill","args":["1","202"],"ms":227}
+{"zeit":"2026-11-17 13:00","befehl":"fill","args":["3","14:00"],"ms":229}
+{"zeit":"2026-11-17 13:00","befehl":"fill","args":["4","18:00"],"ms":223}
+{"zeit":"2026-11-17 13:00","befehl":"fill","args":["5","Stadtrundfahrt"],"ms":223}
+{"zeit":"2026-11-17 13:00","befehl":"tap2","args":["7"],"ms":990}
+{"zeit":"2026-11-17 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 14:01","befehl":"open","args":["/concierge"],"ms":2274}
+{"zeit":"2026-11-17 14:01","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-17 14:01","befehl":"tap","args":["5"],"ms":866}
+{"zeit":"2026-11-17 14:01","befehl":"fill","args":["6","202"],"ms":617}
+{"zeit":"2026-11-17 14:01","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-17 14:01","befehl":"tap","args":["7"],"ms":608}
+{"zeit":"2026-11-17 14:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 15:00","befehl":"open","args":["/chat"],"ms":1787}
+{"zeit":"2026-11-17 15:00","befehl":"tap","args":["Verstanden"],"ms":639}
+{"zeit":"2026-11-17 15:00","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-17 15:00","befehl":"tap","args":["Neue Direktnachricht"],"ms":627}
+{"zeit":"2026-11-17 15:00","befehl":"tap","args":["1"],"ms":597}
+{"zeit":"2026-11-17 15:00","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-17 15:00","befehl":"fill","args":["15","Zimmer 202: Gast ist bis 18:00 auf Ausflug. Bitte Housekeeping informieren, falls Zimmer gemacht werden soll."],"ms":234}
+{"zeit":"2026-11-17 15:00","befehl":"tap","args":["16"],"ms":586}
+{"zeit":"2026-11-17 15:02","geraet":"geschlossen (Speicher)"}

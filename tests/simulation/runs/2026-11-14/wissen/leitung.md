@@ -16,3 +16,12 @@
 - 06:30: `drop` mit 5 absoluten/relativen PDF-Pfaden hintereinander in einem Aufruf klappt; `tap "Listen übernehmen"` macht Apply x5 + Merge automatisch (~15 s), Antwort schon mit allen Aufrufen. Gestrige Listen stehen vorher als „Veraltet“ da, werden beim neuen Drop ersetzt.
 - Auswertung: `api GET /api/planung/house --speichern f` + node-Skript (floors[].tiles[].number/kind/vip/laundry/openTraces); `api GET /api/rooms --speichern f`; `api GET /api/day-numbers`.
 - Neuer Tag: Zuteilungen von gestern weg (0 von 123), Gastnamen nach Import wieder da (Detail `/api/rooms/<id>/detail`).
+
+## Feedback Tag 2
+- Arbeiten würde ich gern damit: Morgens (Import, Plan bestätigt 07:31) top; abends bin ich blind für das, was den Tag gekostet hat.
+- Größter Ärger: Als Duty Manager erfahre ich von VIP 523 (4 h Verzug), Krankmeldung Grace und 5 Frühabreisen nichts; Meldungsliste = 50 Stück, nichts „dringend“, `inbox` leer.
+- Übergabe liegt versteckt unter /supervisor/handover (kein DM-Menüpunkt), ist englisch bei deutscher App, zählt 146 statt 145 Zimmer und lässt Krank/VIP/Frühabreisen weg; 326/430 stehen nur als Rohnotiz.
+- Startseite: „Offen 0“ obwohl 2 Zimmer ungereinigt (Offen = unzugeteilt); keine Zahl „freigegeben“; Anreisen 35 vs. morgens 37 ohne Erklärung.
+- Zeit gespart: Listenimport + Zahlenabgleich, Live-Listen je Kraft mit Zimmer und Credits.
+- Wünsche: (1) DM-Meldung „Gast wartet > 30 min / VIP-Zimmer nicht bereit“; (2) Krankmeldung und Frühabreise als DM-Meldung + in die Übergabe; (3) Übergabe in App-Sprache, im DM-Menü, mit offenen Punkten (Umzug 430→326); (4) Fairness-Ansicht je Kraft: Zimmer, Credits, Minuten, Vortag, Krankstunden.
+- Angst: Notiz mit Freitext/Mitarbeiternamen wandert unkontrolliert in die Übergabe; veraltete Umverteilungsvorschläge könnten versehentlich bestätigt werden.

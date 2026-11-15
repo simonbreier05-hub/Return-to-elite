@@ -25,3 +25,17 @@
 
 ## Feedback Tag 2 (Vormittag) - Concierge
 - Heute Vormittag keine Aufgabe, nichts Neues getestet; Ausflug 202 steht für 13:00 an.
+
+## Feedback Tag 2 (ganzer Tag) - FO
+- Würde ungern so arbeiten: Spitzentag mit 62 Check-outs per Einzeltipp ist zu mühsam, Knopfnummern springen nach jeder Aktion.
+- Größter Ärger: Vorzeitige Abreise eines Bleibers (126, 127, 424, 429, 525) lässt sich über die Oberfläche nicht eintragen (kein Knopf im Zimmerfenster, nicht im Abreisen-Block). Zimmerwechsel (430→326) nur per Notiz + Chat, Gast bleibt in 430.
+- Größte Falle: 523 und 532 standen "freigegeben", obwohl der Vorgast (Late C/O 15:00 bzw. 14:00) noch drin war; Einchecken war möglich, keine Warnung.
+- Zeit gespart: Anreise-Liste mit Uhrzeit/VIP, Rush "Jetzt benötigt" in 2 Tipps, Schnellsuche.
+- Wunsch: Mehrfachauswahl "Ausgecheckt"; Check-out auch für Bleiber (mit Rückfrage); Warnung bei Late C/O vor einer Anreise; "Zimmer noch nicht frei" mit voraussichtlicher Zeit; Zimmerwechsel-Funktion.
+- Angst: VIP in ein belegtes Zimmer einchecken; Vorgast-Anruf-Ergebnis nirgends eintragbar.
+
+## Feedback Tag 2 (ganzer Tag) - Concierge
+- Ausflug erfassen ist schnell (ein Fenster, 5 Felder), Liste zeigt Phase "Geplant/Außer Haus".
+- Ärger: Housekeeping nicht direkt erreichbar (Chat nur Einzelpersonen: Supervisoren, DM, Technik, FO, Hausmann; kein Abteilungskanal).
+- Wunsch: Reinigungsstand des Zimmers direkt in der Ausflugszeile, Hinweis an HK "Gast außer Haus bis 18:00".
+- Angst: Ausflug nicht bearbeitbar/löschbar bei Planänderung.
