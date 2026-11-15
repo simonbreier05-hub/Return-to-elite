@@ -1,0 +1,47 @@
+{"zeit":"2026-11-17 08:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 08:01","befehl":"open","args":["/"],"ms":2035}
+{"zeit":"2026-11-17 08:01","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-17 08:01","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 08:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-17 08:01","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Room removed 1 room(s) taken off your list: 104. ✕"}}
+{"zeit":"2026-11-17 08:01","befehl":"look","args":["--suche","104"],"ms":168}
+{"zeit":"2026-11-17 08:01","befehl":"tap","args":["29"],"ms":714}
+{"zeit":"2026-11-17 08:01","befehl":"tap","args":["Start cleaning"],"fehler":"Nichts Sichtbares mit „Start cleaning“ gefunden."}
+{"zeit":"2026-11-17 08:01","befehl":"key","args":["Escape"],"ms":319}
+{"zeit":"2026-11-17 08:01","befehl":"look","args":["--suche","514"],"ms":168}
+{"zeit":"2026-11-17 08:01","befehl":"tap","args":["14"],"ms":730}
+{"zeit":"2026-11-17 08:01","befehl":"key","args":["Escape"],"ms":327}
+{"zeit":"2026-11-17 08:01","befehl":"look","args":["--suche","518"],"ms":175}
+{"zeit":"2026-11-17 08:01","befehl":"tap","args":["16"],"ms":612}
+{"zeit":"2026-11-17 08:01","befehl":"key","args":["Escape"],"ms":336}
+{"zeit":"2026-11-17 08:01","befehl":"look","args":["--suche","519"],"ms":173}
+{"zeit":"2026-11-17 08:01","befehl":"tap","args":["15"],"ms":628}
+{"zeit":"2026-11-17 08:01","befehl":"key","args":["Escape"],"ms":344}
+{"zeit":"2026-11-17 08:01","befehl":"open","args":["/"],"ms":1762}
+{"zeit":"2026-11-17 08:01","befehl":"look","args":[],"ms":165}
+{"zeit":"2026-11-17 08:01","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-17 08:02","befehl":"look","args":["--suche","125"],"ms":167}
+{"zeit":"2026-11-17 08:02","befehl":"tap","args":["9"],"ms":685}
+{"zeit":"2026-11-17 08:02","befehl":"tap","args":["Reinigung starten"],"fehler":"Nichts Sichtbares mit „Reinigung starten“ gefunden."}
+{"zeit":"2026-11-17 08:02","befehl":"tap","args":["Start cleaning"],"ms":646}
+{"zeit":"2026-11-17 08:02","befehl":"key","args":["Escape"],"ms":337}
+{"zeit":"2026-11-17 09:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 09:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 09:01","befehl":"look","args":[],"ms":2343}
+{"zeit":"2026-11-17 09:01","befehl":"tap","args":["7"],"ms":699}
+{"zeit":"2026-11-17 09:01","befehl":"tap","args":["Mark clean"],"ms":665}
+{"zeit":"2026-11-17 09:01","befehl":"key","args":["Escape"],"ms":356}
+{"zeit":"2026-11-17 09:01","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 09:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 09:08","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 09:08","befehl":"inbox","args":[],"ms":1851}
+{"zeit":"2026-11-17 09:08","befehl":"open","args":["/"],"ms":1575}
+{"zeit":"2026-11-17 09:08","befehl":"look","args":[],"ms":174}
+{"zeit":"2026-11-17 09:08","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 10:03","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 10:03","befehl":"inbox","args":[],"ms":1675}
+{"zeit":"2026-11-17 10:04","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 10:04","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-17 10:04","befehl":"open","args":["/"],"ms":1667}
+{"zeit":"2026-11-17 10:04","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-17 11:00","geraet":"geschlossen (Speicher)"}

@@ -63,3 +63,16 @@ Betrieb: **B1** Farben + Symbol: Bleiber grün, Abreise rot, Anreise blau, Turn 
 **B8** Techniker darf „außer Betrieb“ setzen; „Erledigt“ nur mit Bestätigung + Notiz · **B9** Mängel melden: Techniker, Supervisor/DM, Gäste; Fotos sehen nur Techniker und Supervisor/DM ·
 **B10** Nachrichten an Abteilung/Person mit Lesebestätigung; Ton + Pop-up für arbeitsrelevante Meldungen · **B11** Concierge trägt Ausflüge ein · **B12** Gastanzeige „Anrede Titel Nachname“ + Gastsprache; keine Altersangaben.
 Allgemein: Das System schlägt vor, der Supervisor entscheidet. Plan steht vor 08:00. Keine Gastdaten bei Rollen, die sie nicht brauchen.
+
+## Worauf du besonders achtest (Wunsch der Hotelleitung)
+
+Spiel den Tag so, wie ein echter Mensch in dieser Rolle ihn erlebt — mit Zeitdruck, Unterbrechungen, Fehl-Tipps, schlechtem Empfang.
+Notiere **alles, was im echten Hotelalltag stört oder schaden kann**, auch wenn es keine Soll-Regel verletzt: zu viele Schritte, unklare Texte,
+falsche/fehlende/zu viele Meldungen, Daten, die ein Gast oder Kollege nicht sehen sollte, Zustände, aus denen man nicht mehr herauskommt,
+Dinge, die ein Mensch am Handy mit Handschuhen/in Eile falsch machen würde, Widersprüche zwischen zwei Bildschirmen.
+Wenn das Gerät nur `about:blank` oder eine leere Seite zeigt: `open /` (Geräte werden zum Speichersparen zwischendurch geschlossen).
+
+## Rollen-Feedback (am Ende deines Tages, Pflicht)
+
+Hänge an deine Wissensdatei einen Abschnitt `## Feedback Tag N` mit 5–8 Zeilen, aus Sicht der Person(en), die du spielst:
+Würde ich gern damit arbeiten? · Größter Ärger heute · Was mir Zeit gespart hat · Was ich mir wünsche (konkret, eine Zeile je Wunsch) · Was mir Angst macht (Datenschutz, Fehler mit Folgen).

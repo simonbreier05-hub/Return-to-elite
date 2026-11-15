@@ -17,3 +17,17 @@ Aufruf: `node scripts/simulation/ui.mjs <person> <befehl>`. Immer VOR jedem tap 
 - Chat lesen: Fußleiste „Nachrichten“ > erstes Mal Datenschutz-Fenster „Verstanden“ > Kanal „# Housekeeping“ antippen. Antworten: `fill <Feld> Text`, `tap "Senden"`. Lesebestätigung erscheint unter eigener Nachricht („Gelesen von N von 13“).
 - Offline: `offline an` -> Banner „Keine Verbindung · N Aktionen warten“; `offline aus` holt alles automatisch nach (kein reload nötig).
 - Stand 14:14: maria 8 erledigt/13 offen, petra 8/11, fatima 1/1 fertig (krank, nichts Neues).
+
+## Tag 2 08:00
+- Alle 3 Fenster-Tipps: `look --suche <Zimmer>` -> Nummer; Fenster zeigt Hinweise (VIP, Anreise), Priorität-Begründung ("+40 VIP guest arriving"), Gästeanfragen. Starten = "Reinigung starten".
+- Meldungen von gestern bleiben in der Glocke. Liste sortiert Gastwunsch "ab 13:00" erst nach `reload` ans Ende.
+- Tag 2 Trick: Parallel (je Person Hintergrundjob `&`) geht schneller; Hilfsfunktion `first()` = erste Zimmerzeile (JETZT DRAN) -> tap -> "Als rein markieren"/"Reinigung starten" -> Escape. Gesperrtes DND-Zimmer (110) davor ausschließen.
+- Zweites Zimmer starten bei laufendem geht ohne Warnung.
+- Reihenfolge ändern: nur innerhalb Etage ziehen, kein Drag per Werkzeug.
+
+## Feedback Tag 2 (Vormittag)
+- Meine Liste ist voll (maria 19, petra 19 Zimmer, drei Etagen): zu viel, aber Reihenfolge ist klar.
+- Größter Ärger: alte Meldungen von gestern in der Glocke, ohne Datum; ich weiß nicht, was heute neu ist.
+- Zeit gespart: Start/Fertig in zwei Tipps, Zimmer „ab 13 Uhr“ ganz hinten.
+- Wunsch: Hinweis „gleiche Kraft wie gestern“ bei Bleibern (101/104/131/135); Datum an jeder Meldung.
+- Angst: Altlasten (Zimmerwechsel-Text bei neuem Gast) führen zu Fehlern mit Gästen.

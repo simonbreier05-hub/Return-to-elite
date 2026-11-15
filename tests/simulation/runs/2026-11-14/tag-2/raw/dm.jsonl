@@ -1,0 +1,75 @@
+{"zeit":"2026-11-17 06:30","befehl":"open","args":["/planung"],"ms":2315}
+{"zeit":"2026-11-17 06:30","befehl":"drop","args":["tests/simulation/opera/tag-2/forecast_17-11-26.pdf","tests/simulation/opera/tag-2/departures_17-11-26.pdf","tests/simulation/opera/tag-2/arrivals_17-11-26.pdf","tests/simulation/opera/tag-2/inhouse_17-11-26.pdf","tests/simulation/opera/tag-2/traces_17-11-26.pdf"],"ms":2672}
+{"zeit":"2026-11-17 06:30","befehl":"look","args":["--suche","gelesen"],"ms":177}
+{"zeit":"2026-11-17 06:30","befehl":"look","args":["--suche","Hinweis"],"ms":165}
+{"zeit":"2026-11-17 06:30","befehl":"look","args":["--suche","übernehmen"],"ms":181}
+{"zeit":"2026-11-17 06:30","befehl":"tap","args":["Listen übernehmen"],"ms":1222}
+{"zeit":"2026-11-17 06:30","befehl":"look","args":[],"ms":176}
+{"zeit":"2026-11-17 06:30","befehl":"net","args":["15"],"ms":1}
+{"zeit":"2026-11-17 06:31","api":"GET /api/planung/house","status":200}
+{"zeit":"2026-11-17 06:31","befehl":"api","args":["GET","/api/planung/house","--speichern","tests/simulation/runs/2026-11-14/wissen/h2.json"],"ms":35}
+{"zeit":"2026-11-17 06:31","api":"GET /api/import/plausibility","status":200}
+{"zeit":"2026-11-17 06:31","befehl":"api","args":["GET","/api/import/plausibility"],"ms":57}
+{"zeit":"2026-11-17 06:31","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-17 06:31","befehl":"api","args":["GET","/api/day-numbers"],"ms":51}
+{"zeit":"2026-11-17 06:31","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-17 06:31","befehl":"api","args":["GET","/api/day-numbers"],"ms":47}
+{"zeit":"2026-11-17 06:31","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 06:31","befehl":"api","args":["GET","/api/notifications"],"ms":23}
+{"zeit":"2026-11-17 06:31","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-17 06:31","befehl":"api","args":["GET","/api/notifications","--speichern","tests/simulation/runs/2026-11-14/wissen/n2.json"],"ms":25}
+{"zeit":"2026-11-17 06:31","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 06:31","befehl":"open","args":["/duty-manager"],"ms":1975}
+{"zeit":"2026-11-17 06:31","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-17 06:31","api":"GET /api/rooms/cmwgo9rwg000j09rw5fnnzhag/detail","status":200}
+{"zeit":"2026-11-17 06:31","befehl":"api","args":["GET","/api/rooms/cmwgo9rwg000j09rw5fnnzhag/detail"],"ms":98}
+{"zeit":"2026-11-17 06:31","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-17 06:31","befehl":"api","args":["GET","/api/rooms","--speichern","tests/simulation/runs/2026-11-14/wissen/r2.json"],"ms":46}
+{"zeit":"2026-11-17 07:00","befehl":"open","args":["/planung"],"ms":1703}
+{"zeit":"2026-11-17 07:00","befehl":"tap","args":["Weiter: Team"],"ms":735}
+{"zeit":"2026-11-17 07:00","befehl":"look","args":["--mehr"],"ms":179}
+{"zeit":"2026-11-17 07:00","befehl":"look","args":["--mehr"],"ms":178}
+{"zeit":"2026-11-17 07:00","befehl":"tap","args":["161"],"ms":626}
+{"zeit":"2026-11-17 07:00","befehl":"look","args":["--suche","gewählt"],"ms":165}
+{"zeit":"2026-11-17 07:00","befehl":"look","args":["--suche","Besetzung"],"ms":176}
+{"zeit":"2026-11-17 07:00","befehl":"tap","args":["Weiter: Etagen"],"ms":629}
+{"zeit":"2026-11-17 07:00","befehl":"look","args":["--suche","⚠"],"ms":174}
+{"zeit":"2026-11-17 07:00","befehl":"tap","args":["Weiter: Plan"],"ms":635}
+{"zeit":"2026-11-17 07:00","befehl":"tap","args":["Plan erstellen"],"ms":635}
+{"zeit":"2026-11-17 07:00","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-17 07:00","befehl":"look","args":["--mehr"],"ms":186}
+{"zeit":"2026-11-17 07:01","befehl":"tap","args":["Vorschlag bereit"],"ms":700}
+{"zeit":"2026-11-17 07:01","api":"GET /api/assignments/day","status":200}
+{"zeit":"2026-11-17 07:01","befehl":"api","args":["GET","/api/assignments/day","--speichern","tests/simulation/runs/2026-11-14/wissen/a2.json"],"ms":62}
+{"zeit":"2026-11-17 07:01","befehl":"tap","args":["Liste je Zimmermädchen"],"ms":786}
+{"zeit":"2026-11-17 07:01","befehl":"look","args":["--mehr"],"ms":178}
+{"zeit":"2026-11-17 07:01","befehl":"look","args":["--suche","gestern"],"ms":167}
+{"zeit":"2026-11-17 07:01","befehl":"look","args":["--suche","Begründung"],"ms":167}
+{"zeit":"2026-11-17 07:01","befehl":"tap","args":["301E3 · 1"],"ms":892}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":[],"ms":181}
+{"zeit":"2026-11-17 07:30","befehl":"tap","args":["101E1 · 2"],"ms":863}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":179}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":184}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":176}
+{"zeit":"2026-11-17 07:30","befehl":"tap","args":["22"],"ms":689}
+{"zeit":"2026-11-17 07:30","befehl":"tap","args":["63"],"ms":653}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-17 07:30","befehl":"tap","args":["151"],"ms":5676}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-17 07:30","befehl":"net","args":["8"],"ms":0}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":180}
+{"zeit":"2026-11-17 07:30","befehl":"tap","args":["44"],"ms":736}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":175}
+{"zeit":"2026-11-17 07:30","befehl":"tap","args":["150"],"ms":666}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":179}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-17 07:30","befehl":"tap","args":["Plan prüfen und bestätigen"],"ms":735}
+{"zeit":"2026-11-17 07:30","befehl":"look","args":["--mehr"],"ms":160}
+{"zeit":"2026-11-17 07:31","befehl":"tap2","args":["2"],"ms":1523}
+{"zeit":"2026-11-17 07:31","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-17 07:31","befehl":"api","args":["GET","/api/rooms","--speichern","tests/simulation/runs/2026-11-14/wissen/r3.json"],"ms":69}
+{"zeit":"2026-11-17 07:31","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 08:00","geraet":"geschlossen (Speicher)"}

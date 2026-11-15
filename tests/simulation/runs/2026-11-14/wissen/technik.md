@@ -6,3 +6,12 @@
 - Technik: Auftrag antippen -> Fenster: Foto (Vergrößern), „Außer Betrieb bis“ (datetime-local füllen) + `tap2` „Zimmer außer Betrieb setzen“; Hauptknopf Bestätigen (ACK) -> Arbeit starten -> Als erledigt markieren -> Dialog (Notiz optional, `tap` Bestätigen). Zimmer wird NICHT automatisch wieder in Betrieb. Zimmerfenster: Suche (Lupe `tap 0`, `fill 1 <Nr>`, Treffer antippen). Kein Mangel-Melden-Knopf gefunden.
 - Hausmann: Pausieren -> Gründe; Fortsetzen; Notiz/Nachricht; wiederkehrende Aufgabe erledigen = PATCH /api/roomtasks/<id>.
 - `tap2 <nr>` für Zwei-Tipp-Knöpfe. Escape schließt Foto-Vollbild zuerst, dann Fenster.
+- Tag 2 08:00: Liste hat 28 Traces (Soll 30), 304 nicht drin. Antippen -> look: Erledigt ist letzter Knopf im Fenster. Mehrere per api PATCH /api/traces/<id> {"status":"DONE"}.
+- Tag 2 11:00: Hausmann-Liste: ETA-Sortierung, danach Zimmernummer; Kachel "Nach Abreise" bleibt 0. Techniker-Start /engineering zeigt nur gestrige Aufträge (Zi. 402), keine Opera-Technik-Traces.
+
+## Feedback Tag 2 (Vormittag) - Hausmann
+- Liste nach Uhrzeit ist gut; mir fehlen 2 von 30 Aufgaben, und "nach Abreise" ist nicht gekennzeichnet (ich könnte in ein belegtes Zimmer gehen).
+- Wunsch: Kennzeichen "Gast noch im Zimmer" bei Twin-Rückbau; Mehrfach-Erledigt.
+
+## Feedback Tag 2 (Vormittag) - Techniker
+- Opera-Technik-Traces (z. B. Minibar) fehlen komplett; die Liste zeigt nur Altes. Wunsch: heutige Technik-Traces in der Auftragsliste.

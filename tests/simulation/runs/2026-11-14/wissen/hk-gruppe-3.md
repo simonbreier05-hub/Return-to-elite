@@ -14,3 +14,14 @@
 
 ## Ergänzung Tag 1 Nachmittag
 - Joanna: 414 steht nach Meldung „Gast ausgecheckt 13:04“ vorn, startbar. Elena: 114 nach „DND beendet 13:00“ startbar; 9 erledigt. Sena (Aushilfe) 319 Nacharbeit mit Grund oben. Stand 14:14: Joanna 9 erledigt/6 offen, Elena 9 erledigt.
+
+## Tag 2 08:00
+- elena 110 DND: Start gesperrt, Text im Fenster. joanna 429 (Suite, "keine Suiten") bei ihr; Hinweis "Guest requests cleaning after 13:00" im Fenster, aber Zeile ohne "ab 13:00".
+- Tag 2: Elena: Reihenfolge ändern zeigt Griffe nur innerhalb Etage; 110 (DND) bleibt vorn, nächstes manuell wählen. Joanna 429 (Suite) bei „keine Suiten“ ohne Warnung.
+
+## Feedback Tag 2 (Vormittag)
+- Elena (Teilzeit) hat 14 Zimmer, davon drei VIP-Turns; ich vermisse eine Frist-Anzeige „fertig bis 12:00“ in der Liste.
+- Ärger: gesperrtes DND-Zimmer steht immer zuerst; Rush heißt nur „Priorität geändert“.
+- Zeit gespart: Anreisezeit im Fenster, klare Farben.
+- Wunsch: Anreisezeit in der Zeile; Rush klar benennen; Hinweis, wenn Zimmer meine Einschränkung (keine Suiten) berühren.
+- Angst: Zu viele Zimmer als Teilzeit, VIP-Fehler.

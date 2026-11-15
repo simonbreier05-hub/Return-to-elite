@@ -1,0 +1,60 @@
+{"zeit":"2026-11-17 08:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-17 08:00","befehl":"open","args":["/"],"ms":1948}
+{"zeit":"2026-11-17 08:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-17 08:00","befehl":"look","args":["--suche","304"],"ms":174}
+{"zeit":"2026-11-17 08:00","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-17 08:00","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/hm.json"],"ms":50}
+{"zeit":"2026-11-17 08:00","befehl":"tap","args":["14"],"ms":649}
+{"zeit":"2026-11-17 08:01","befehl":"tap","args":["6"],"ms":597}
+{"zeit":"2026-11-17 08:01","api":"PATCH /api/traces/cmwhr8qjl00nw09m8ikc69lu3","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 08:01","befehl":"api","args":["PATCH","/api/traces/cmwhr8qjl00nw09m8ikc69lu3","{\"status\":\"DONE\"}"],"ms":198}
+{"zeit":"2026-11-17 08:01","api":"PATCH /api/traces/cmwhr8qh000nk09m8s7t4spn8","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 08:01","befehl":"api","args":["PATCH","/api/traces/cmwhr8qh000nk09m8s7t4spn8","{\"status\":\"DONE\"}"],"ms":228}
+{"zeit":"2026-11-17 08:01","api":"PATCH /api/traces/cmwhr8qh000nk09m8s7t4spn8","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 08:01","befehl":"api","args":["PATCH","/api/traces/cmwhr8qh000nk09m8s7t4spn8","{\"status\":\"DONE\"}"],"ms":16}
+{"zeit":"2026-11-17 08:01","api":"PATCH /api/traces/cmwhr8qch00n009m80q7wacr6","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 08:01","befehl":"api","args":["PATCH","/api/traces/cmwhr8qch00n009m80q7wacr6","{\"status\":\"DONE\"}"],"ms":203}
+{"zeit":"2026-11-17 08:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 09:00","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-17 09:00","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/hm2.json"],"ms":29}
+{"zeit":"2026-11-17 09:00","befehl":"look","args":["--suche","Nach Abreise"],"ms":186}
+{"zeit":"2026-11-17 09:00","api":"PATCH /api/traces/cmwhr8qhe00nm09m8r1k6acfe","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 09:00","befehl":"api","args":["PATCH","/api/traces/cmwhr8qhe00nm09m8r1k6acfe","{\"status\":\"DONE\"}"],"ms":244}
+{"zeit":"2026-11-17 09:00","api":"PATCH /api/traces/cmwhr8qg200ng09m83e73bnnq","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 09:00","befehl":"api","args":["PATCH","/api/traces/cmwhr8qg200ng09m83e73bnnq","{\"status\":\"DONE\"}"],"ms":255}
+{"zeit":"2026-11-17 09:00","api":"PATCH /api/traces/cmwhr8puy00ky09m8tydkv1ca","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 09:00","befehl":"api","args":["PATCH","/api/traces/cmwhr8puy00ky09m8tydkv1ca","{\"status\":\"DONE\"}"],"ms":248}
+{"zeit":"2026-11-17 09:00","api":"PATCH /api/traces/cmwhr8q5600me09m8gllyfhnr","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 09:00","befehl":"api","args":["PATCH","/api/traces/cmwhr8q5600me09m8gllyfhnr","{\"status\":\"DONE\"}"],"ms":229}
+{"zeit":"2026-11-17 09:00","api":"PATCH /api/traces/cmwhr8qm200o609m8qxrq8zpd","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 09:00","befehl":"api","args":["PATCH","/api/traces/cmwhr8qm200o609m8qxrq8zpd","{\"status\":\"DONE\"}"],"ms":291}
+{"zeit":"2026-11-17 09:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-17 09:00","befehl":"open","args":["/"],"ms":2378}
+{"zeit":"2026-11-17 09:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 10:03","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-17 10:03","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/hm3.json"],"ms":27}
+{"zeit":"2026-11-17 10:03","api":"PATCH /api/traces/cmwhr8qa600mu09m8qvwoahvi","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 10:03","befehl":"api","args":["PATCH","/api/traces/cmwhr8qa600mu09m8qvwoahvi","{\"status\":\"DONE\"}"],"ms":208}
+{"zeit":"2026-11-17 10:03","api":"PATCH /api/traces/cmwhr8q1g00lu09m8an5mldki","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 10:03","befehl":"api","args":["PATCH","/api/traces/cmwhr8q1g00lu09m8an5mldki","{\"status\":\"DONE\"}"],"ms":194}
+{"zeit":"2026-11-17 10:03","api":"PATCH /api/traces/cmwhr8py300lc09m81av6eeoe","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 10:03","befehl":"api","args":["PATCH","/api/traces/cmwhr8py300lc09m81av6eeoe","{\"status\":\"DONE\"}"],"ms":179}
+{"zeit":"2026-11-17 10:03","api":"PATCH /api/traces/cmwhr8pwg00l409m8jf6cj624","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 10:03","befehl":"api","args":["PATCH","/api/traces/cmwhr8pwg00l409m8jf6cj624","{\"status\":\"DONE\"}"],"ms":176}
+{"zeit":"2026-11-17 10:03","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-17 11:01","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-17 11:01","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/hm4.json"],"ms":25}
+{"zeit":"2026-11-17 11:01","api":"PATCH /api/traces/cmwhr8qdo00n609m85mts6f4p","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 11:01","befehl":"api","args":["PATCH","/api/traces/cmwhr8qdo00n609m85mts6f4p","{\"status\":\"DONE\"}"],"ms":126}
+{"zeit":"2026-11-17 11:01","api":"PATCH /api/traces/cmwhr8qeu00na09m8iu6qgau8","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 11:01","befehl":"api","args":["PATCH","/api/traces/cmwhr8qeu00na09m8iu6qgau8","{\"status\":\"DONE\"}"],"ms":172}
+{"zeit":"2026-11-17 11:01","api":"PATCH /api/traces/cmwhr8qf900nc09m8bdhdz7yk","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 11:01","befehl":"api","args":["PATCH","/api/traces/cmwhr8qf900nc09m8bdhdz7yk","{\"status\":\"DONE\"}"],"ms":161}
+{"zeit":"2026-11-17 11:01","api":"PATCH /api/traces/cmwhr8pyv00lg09m8a43u5kr4","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 11:01","befehl":"api","args":["PATCH","/api/traces/cmwhr8pyv00lg09m8a43u5kr4","{\"status\":\"DONE\"}"],"ms":169}
+{"zeit":"2026-11-17 11:01","api":"PATCH /api/traces/cmwhr8pyi00le09m83kfw9rcj","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 11:01","befehl":"api","args":["PATCH","/api/traces/cmwhr8pyi00le09m83kfw9rcj","{\"status\":\"DONE\"}"],"ms":174}
+{"zeit":"2026-11-17 11:01","api":"PATCH /api/traces/cmwhr8qan00mw09m8t59ha61h","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-17 11:01","befehl":"api","args":["PATCH","/api/traces/cmwhr8qan00mw09m8t59ha61h","{\"status\":\"DONE\"}"],"ms":188}
+{"zeit":"2026-11-17 11:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-17 11:01","befehl":"open","args":["/"],"ms":1783}

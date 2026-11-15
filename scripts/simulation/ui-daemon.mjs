@@ -43,14 +43,28 @@ const users = new Map();
 let browser;
 const rawLog = (who, entry) => { try { fs.appendFileSync(path.join(dayDir(), "raw", `${who}.jsonl`), JSON.stringify({ zeit: simStamp(), ...entry }) + "\n"); } catch { /* egal */ } };
 
+// Speicher: Der PC hat nur ~8 GB. Höchstens MAX_OPEN Geräte gleichzeitig offen; das am längsten unbenutzte wird
+// geschlossen (wie ein Handy, das in die Tasche gesteckt wird). Beim nächsten Befehl öffnet es sich neu und ist angemeldet.
+const MAX_OPEN = Number(process.env.SIM_MAX_DEVICES || 7);
+async function closeIdle(keep) {
+  const open = [...users.values()].filter((x) => x.who !== keep).sort((a, b) => a.last - b.last);
+  while (users.size >= MAX_OPEN && open.length) {
+    const u = open.shift();
+    users.delete(u.who);
+    rawLog(u.who, { geraet: "geschlossen (Speicher)" });
+    await u.ctx.close().catch(() => {});
+  }
+}
+
 async function getUser(who, opts = {}) {
-  if (users.has(who)) return users.get(who);
+  if (users.has(who)) { users.get(who).last = Date.now(); return users.get(who); }
+  await closeIdle(who);
   const guest = /^gast-(\d{3})$/.exec(who);
   const def = STAFF[who];
   if (!guest && !def) throw new Error(`Unbekannte Person „${who}“. Bekannt: ${Object.keys(STAFF).join(", ")}, gast-<Zimmer>`);
   const lang = opts.lang || "de-DE";
   const ctx = await browser.newContext({ ...(guest ? PHONE : def[1]), locale: lang, timezoneId: "Europe/Berlin", reducedMotion: "reduce", baseURL: BASE });
-  const u = { who, ctx, page: null, email: def?.[0] ?? null, events: [], net: [], errors: [], chain: Promise.resolve(), cursor: { ev: 0, net: 0, err: 0 } };
+  const u = { who, ctx, page: null, email: def?.[0] ?? null, events: [], net: [], errors: [], chain: Promise.resolve(), cursor: { ev: 0, net: 0, err: 0 }, last: Date.now(), fresh: true };
   await ctx.exposeBinding("__simEvent", (_src, json) => { try { const o = JSON.parse(json); u.events.push({ zeit: simStamp(), ...o }); rawLog(who, { ereignis: o }); } catch { /* egal */ } });
   await ctx.addInitScript(`window.__simOff = ${offsetMs()};`);
   await ctx.addInitScript(INIT);
@@ -138,6 +152,9 @@ async function run(u, cmd, args) {
   const has = (name) => { const i = args.indexOf(`--${name}`); if (i < 0) return false; args.splice(i, 1); return true; };
   const p = u.page;
   const done = async (extra = [], snapOpts = { max: 1100, maxItems: 40 }) => [...extra, ...news(u), await snapshot(u, snapOpts)].join("\n");
+  // Gerät war geschlossen (Speicher) und ist neu: erst die Startseite laden, damit Meldungen/Live-Verbindung wieder laufen.
+  if (u.fresh && !["open", "open-guest", "api"].includes(cmd)) { await p.goto("/", { waitUntil: "domcontentloaded" }).catch(() => {}); await settle(u, 700); }
+  u.fresh = false;
   switch (cmd) {
     case "open": { await p.goto(args[0] || "/", { waitUntil: "domcontentloaded" }); await settle(u, 700); return done(); }
     case "open-guest": {
@@ -228,7 +245,7 @@ setInterval(async () => {
   } catch { /* Uhr-Datei wird gerade geschrieben */ }
 }, 30000);
 
-browser = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required"] });
+browser = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required", "--renderer-process-limit=4", "--disable-gpu", "--js-flags=--max-old-space-size=256"] });
 fs.mkdirSync(RUN, { recursive: true });
 listenAnonymous();
 http.createServer((req, res) => {

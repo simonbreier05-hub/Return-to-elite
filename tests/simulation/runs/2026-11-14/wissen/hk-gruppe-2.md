@@ -11,3 +11,14 @@
 
 ## Ergänzung Tag 1 Nachmittag
 - Chat/Abteilungsnachricht: Fußleiste „Nachrichten“ (Messages) > „# Housekeeping“; in der englischen App bleibt der Text deutsch (keine Übersetzung). Offline-Banner siehe hk-gruppe-1. Stand 14:14: aylin 9 erledigt (534 läuft), lucia 10, grace 5? (309,325 fertig, 16 Zimmer).
+
+## Tag 2 08:00
+- grace Englisch: "Start cleaning", "Close", "Mark clean · to inspect". Zimmerfenster zeigt "Arrival HH:MM", "VIP amenity". Alte Notizen/Gästeanfragen von gestern stehen noch (518 Zimmerwechsel, 328 Reinigungswunsch 10:01).
+- Tag 2: grace krank: Handy zeigt "All done – thank you!", kein Krank-Hinweis, Zimmer weg per "Room removed". Altlast: 328 Reinigungswunsch 10:01 von gestern, 518 Zimmerwechsel-Notiz.
+
+## Feedback Tag 2 (Vormittag)
+- Ich arbeite gern damit, aber 17 Zimmer an einem Spitzentag mit 3 Etagen ist hart.
+- Ärger: 328 stand wegen eines Wunsches von gestern oben; Englisch bei Grace nur halb (Hinweise englisch).
+- Zeit gespart: Fertigmelden mit zwei Tipps, VIP/Anreise im Fenster.
+- Wunsch: Nach Krankmeldung klare Meldung „Dein Dienst ist beendet“; Warnung bei zweitem gestarteten Zimmer.
+- Angst: Zimmer ohne Rücksprache wegzunehmen (grace 09:00), alte Gast-Notizen.

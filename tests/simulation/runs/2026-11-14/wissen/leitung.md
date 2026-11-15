@@ -11,3 +11,8 @@
 - Turns/Wäsche/Traces nur per `api GET /api/planung/house --speichern <datei>` (floors[].tiles[]: kind STAYOVER/DEPARTURE/ARRIVAL/TURN/EMPTY, laundry, openTraces). Plausibilität: `api GET /api/import/plausibility`.
 - Team-Schritt: Vorauswahl enthaelt Sena+Amara -> abtippen. Etagen: Person antippen (Sup 153/154), dann "Lukas Hoffmann auf Etage 3 einteilen" usw. HK-Etagen nicht noetig. "Weiter: Plan" -> "Plan erstellen" (~3 s) -> Vollbild Tagesplan; Hinweise erst nach Tipp auf "Vorschlag bereit"; Liste je Kraft: Tab "Liste je Zimmermädchen"; Knopf "Plan prüfen und bestätigen" unten.
 - Mittags Kraft dazu: /planung -> "Weiter: Team" -> Person antippen -> "Weiter: Etagen" (speichert, kein neuer Plan). Zimmer geben: /duty-manager -> Zimmermädchen-Listen -> Kraft aufklappen -> "Zuteilung im Grundriss ändern →" (/floor-plan) -> Tab "Liste je Zimmermädchen" -> Zimmer antippen -> Knopf mit Namen (POST /api/rooms/bulk-assign). `api GET /api/notifications` = Liste aller Meldungen (max 50), `inbox` nur Neues.
+
+## Tag 2 Notizen
+- 06:30: `drop` mit 5 absoluten/relativen PDF-Pfaden hintereinander in einem Aufruf klappt; `tap "Listen übernehmen"` macht Apply x5 + Merge automatisch (~15 s), Antwort schon mit allen Aufrufen. Gestrige Listen stehen vorher als „Veraltet“ da, werden beim neuen Drop ersetzt.
+- Auswertung: `api GET /api/planung/house --speichern f` + node-Skript (floors[].tiles[].number/kind/vip/laundry/openTraces); `api GET /api/rooms --speichern f`; `api GET /api/day-numbers`.
+- Neuer Tag: Zuteilungen von gestern weg (0 von 123), Gastnamen nach Import wieder da (Detail `/api/rooms/<id>/detail`).

@@ -14,3 +14,14 @@
 - Schnellsuche: Treffer-Knopf öffnet Zimmerfenster; Fenstertitel prüfen, bevor Notiz gesendet wird. In Zimmerfenster: Notizfeld = Nr 1, "Senden" per Text tippen.
 - FO hat KEINE Zimmerwechsel-Funktion; Weg = Notiz am Zimmer (geht an HK) + Chat an Supervisor.
 - Concierge sieht Mängel (Text) in /api/rooms, Foto-Pfad null.
+- Tag 2 08:00: /front-office zeigt Kachel Anreisen 37/VIP 10, Liste mit Uhrzeit je Anreise (VIP Etage 5 sichtbar).
+- Tag 2: Check-out-Zeilen: Knopfnummern aus `look --mehr` (nicht `--suche`, dessen Nr. ist global); Reihenfolge der Zeilen: 223, 319, 321, ... je 3 Elemente (Ausgecheckt, Zeitfeld, Speichern). api POST /api/rooms/<id>/checkout, Raum-IDs aus api GET /api/rooms --speichern. In while-read Schleife letzte Zeile ohne Zeilenumbruch wird übersprungen. Chat: /chat, Zeile Person antippen, Textfeld Nr 16, Senden Nr 17. Einchecken: Anreise antippen, tap2 "Einchecken".
+
+## Feedback Tag 2 (Vormittag) - FO
+- Check-outs über die Oberfläche (31 Stück je Welle) sind zu mühsam, Nummern springen; ich bräuchte Mehrfachauswahl "Ausgecheckt".
+- Kein Konfliktwarnsignal Late Check-out vs. VIP-Anreise (523, 532); das erfahre ich nur zufällig per Chat.
+- Wunsch: Warnhinweis beim Eintragen eines Late Check-outs, wenn eine Anreise vor dieser Zeit ansteht.
+- Angst: Zimmer 523 zeigt "freigegeben", obwohl der Gast noch drin ist; ich würde den VIP einchecken.
+
+## Feedback Tag 2 (Vormittag) - Concierge
+- Heute Vormittag keine Aufgabe, nichts Neues getestet; Ausflug 202 steht für 13:00 an.

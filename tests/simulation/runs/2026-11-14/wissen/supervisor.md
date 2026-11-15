@@ -32,3 +32,14 @@
 - Zimmer-Notiz schreiben: Grundriss -> "Zimmer suchen…" (Nr. aus look --suche) -> fill Notizfeld -> Senden (POST /api/rooms/<id>/notes). Nach `key Escape` verschieben sich die Nummern; Benachrichtigungs-Panel öffnet sich bei falscher Nummer.
 - Freigabe-Schleife: im Dialog sind [0]=Schließen, [1]=Prüfen & freigeben. Skript im Scratchpad abn.sh.
 - /supervisor Etagenfilter: `choose <Nr> "Etage 4"`, Nr. per look --suche "Alle Etagen" holen; freie Zimmer ohne Anreise erst im Dialog sichtbar ("ERWARTETE ANREISEN").
+## Tag 2, 08:00
+- Plan-bestätigt-Meldung kommt (Glocke, Knopf "Benachrichtigungen (N)"). Bulk-Assign: Grundriss -> "Mehrere Zimmer wählen" -> Etagen-Karte -> Zimmer -> Balken-Knopf der Kraft (Index vor den Etagenkarten; nicht der Chip "Wer arbeitet heute?" weiter unten).
+- Anreisen: /supervisor Kachel "Anreisen geprüft x von y". VIP + "kommt hh:mm": /supervisor/service -> Kachel "Besonderheiten" -> "Alle aufklappen".
+- Tag 2 11:00: Krankmeldung = 1 Tipp auf Chip, nichts auto-verteilt. Zimmer-Notiz erledigen: Zimmerfenster -> "Erledigt" (Note PATCH), danach "Wieder öffnen". Gästeanfragen: Liste springt, Karten ohne Zimmerfilter -> vor "Erledigt" erst look --mehr lesen. Chat: Datenschutz-Dialog bei jedem Öffnen "Verstanden"; Direktnachricht "+ Neue Direktnachricht" -> Person -> Textfeld -> Senden; Lesestatus "✓✓ Gelesen" im Verlauf. Ablehnen: Dialog -> Zurückschicken -> Schnellwahl "+ Minibar nicht aufgefüllt" -> Zurückschicken.
+- Warteschlange: sortiert nach Zimmernummer, kein VIP-/ETA-Filter; Nummern nach jedem Tipp neu holen.
+## Feedback Tag 2 (Vormittag)
+- Arbeiten: ja, Grundriss-Zuteilen ist schnell, aber der Spitzentag zeigt "Überlast" bei allen 8 Kräften und keine Warnung bei Suiten oder Level, so entscheide ich blind.
+- Größter Ärger: VIP-Anreisen (524 um 11:00) liegen in der Freigabe-Warteschlange nach Zimmernummer, kein Filter/Sortierung nach Ankunft; Konflikt 523 (Late Check-out bis 15:00 vs. VIP 11:30) wird nirgends markiert.
+- Zeit gespart: Mehrfachzuteilung (3 Zimmer in 4 Tipps), Schnellwahl bei Ablehnung, Chat mit "Gelesen"-Haken.
+- Wunsch: Warteschlange nach ETA sortieren + VIP-Filter; Warnung "Anreise gefährdet" vor ETA; Notizen mit Datum; Grundriss-Knopf mit Auslastung je Kraft; Sammelmeldung statt 28 Ausgecheckt-Pop-ups.
+- Angst: Ein-Tipp-Krankmeldung ohne Rückfrage und springende Listen (falsche Karte erledigt).
