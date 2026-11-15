@@ -1,0 +1,31 @@
+{"zeit":"2026-11-15 16:01","befehl":"open","args":["/"],"ms":2134}
+{"zeit":"2026-11-15 16:01","befehl":"tap","args":["Tagesplanung"],"ms":779}
+{"zeit":"2026-11-15 16:01","befehl":"tap","args":["Profil"],"fehler":"Nichts Sichtbares mit „Profil“ gefunden."}
+{"zeit":"2026-11-15 16:01","api":"GET /api/housekeepers","status":200}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["GET","/api/housekeepers"],"ms":30}
+{"zeit":"2026-11-15 16:01","befehl":"net","args":["15"],"ms":0}
+{"zeit":"2026-11-15 16:01","api":"PATCH /api/housekeepers/cmwgo9rsm000409rw6rw8auz4","status":403,"gesendet":{"hkLevel":3}}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rsm000409rw6rw8auz4","{\"hkLevel\":3}"],"ms":45}
+{"zeit":"2026-11-15 16:01","api":"GET /api/housekeepers/cmwgo9rsm000409rw6rw8auz4","status":405}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["GET","/api/housekeepers/cmwgo9rsm000409rw6rw8auz4"],"ms":27}
+{"zeit":"2026-11-15 16:01","api":"PATCH /api/housekeepers/cmwgo9rsm000409rw6rw8auz4","status":400,"gesendet":{"homeFloors":"2"}}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rsm000409rw6rw8auz4","{\"homeFloors\":\"2\"}"],"ms":24}
+{"zeit":"2026-11-15 16:01","api":"GET /api/housekeepers/cmwgo9rsm000409rw6rw8auz4","status":405}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["GET","/api/housekeepers/cmwgo9rsm000409rw6rw8auz4"],"ms":20}
+{"zeit":"2026-11-15 16:01","api":"PATCH /api/housekeepers/cmwgo9rsm000409rw6rw8auz4","status":200,"gesendet":{"homeFloors":[2]}}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rsm000409rw6rw8auz4","{\"homeFloors\":[2]}"],"ms":40}
+{"zeit":"2026-11-15 16:01","api":"GET /api/housekeepers","status":200}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["GET","/api/housekeepers"],"ms":22}
+{"zeit":"2026-11-15 16:01","befehl":"open","args":["/settings"],"ms":1889}
+{"zeit":"2026-11-15 16:01","api":"PATCH /api/housekeepers/cmwgo9rsm000409rw6rw8auz4","status":200,"gesendet":{"homeFloors":[]}}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rsm000409rw6rw8auz4","{\"homeFloors\":[]}"],"ms":46}
+{"zeit":"2026-11-15 16:01","api":"GET /api/housekeepers","status":200}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["GET","/api/housekeepers"],"ms":21}
+{"zeit":"2026-11-15 16:01","befehl":"open","args":["/settings"],"ms":1809}
+{"zeit":"2026-11-15 16:01","befehl":"open","args":["/housekeepers"],"ms":1358}
+{"zeit":"2026-11-15 16:01","befehl":"open","args":["/team"],"ms":1316}
+{"zeit":"2026-11-15 16:01","befehl":"open","args":["/supervisor/housekeepers"],"ms":1325}
+{"zeit":"2026-11-15 16:01","befehl":"open","args":["/floor-plan"],"ms":1780}
+{"zeit":"2026-11-15 16:01","befehl":"open","args":["/supervisor/handover"],"ms":1663}
+{"zeit":"2026-11-15 16:01","befehl":"open","args":["/supervisor/guest-requests"],"ms":1711}
+{"zeit":"2026-11-15 16:01","befehl":"open","args":["/supervisor/workdata"],"ms":1636}

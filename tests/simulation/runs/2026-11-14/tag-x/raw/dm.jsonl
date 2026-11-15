@@ -1,0 +1,43 @@
+{"zeit":"2026-11-15 16:00","befehl":"open","args":["C:/Program Files/Git/"],"ms":1316}
+{"zeit":"2026-11-15 16:00","befehl":"open","args":["/"],"ms":2561}
+{"zeit":"2026-11-15 16:00","befehl":"open","args":["/"],"ms":1807}
+{"zeit":"2026-11-15 16:01","befehl":"tap","args":["Einstellungen"],"ms":1271}
+{"zeit":"2026-11-15 16:01","befehl":"look","args":["--mehr"],"ms":176}
+{"zeit":"2026-11-15 16:01","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-15 16:01","befehl":"choose","args":["78","3"],"ms":367}
+{"zeit":"2026-11-15 16:01","befehl":"fill","args":["79","1,2"],"ms":327}
+{"zeit":"2026-11-15 16:01","befehl":"key","args":["Enter"],"ms":348}
+{"zeit":"2026-11-15 16:01","befehl":"look","args":["--mehr"],"ms":189}
+{"zeit":"2026-11-15 16:01","befehl":"tap","args":["80"],"ms":780}
+{"zeit":"2026-11-15 16:01","befehl":"tap","args":["79"],"ms":635}
+{"zeit":"2026-11-15 16:01","befehl":"tap","args":["80"],"ms":653}
+{"zeit":"2026-11-15 16:01","befehl":"net","args":["5"],"ms":0}
+{"zeit":"2026-11-15 16:01","befehl":"fill","args":["23","3,4"],"ms":250}
+{"zeit":"2026-11-15 16:01","befehl":"tap","args":["24"],"ms":659}
+{"zeit":"2026-11-15 16:01","befehl":"look","args":["--mehr"],"ms":178}
+{"zeit":"2026-11-15 16:01","api":"GET /api/housekeepers","status":200}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["GET","/api/housekeepers"],"ms":34}
+{"zeit":"2026-11-15 16:01","api":"GET /api/housekeepers","status":200}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["GET","/api/housekeepers","--speichern","C:\\Users\\AP10\\AppData\\Local\\Temp/hk.json"],"ms":24}
+{"zeit":"2026-11-15 16:01","befehl":"tap","args":["65"],"ms":637}
+{"zeit":"2026-11-15 16:01","befehl":"tap","args":["60"],"ms":642}
+{"zeit":"2026-11-15 16:01","befehl":"choose","args":["37","Azubi"],"ms":341}
+{"zeit":"2026-11-15 16:01","api":"PATCH /api/housekeepers/cmwgo9rt2000609rwuodloo67","status":200,"gesendet":{"homeFloors":[2]}}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rt2000609rwuodloo67","{\"homeFloors\":[2]}"],"ms":51}
+{"zeit":"2026-11-15 16:01","api":"PATCH /api/housekeepers/cmwgo9rts000909rwdt6t48ic","status":400,"gesendet":{"hkType":"SPRINGER","homeFloors":[]}}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rts000909rwdt6t48ic","{\"hkType\":\"SPRINGER\",\"homeFloors\":[]}"],"ms":18}
+{"zeit":"2026-11-15 16:01","api":"PATCH /api/housekeepers/cmwgo9rsu000509rwfsc5549k","status":200,"gesendet":{"hkType":"TEILZEIT","hkLevel":2,"homeFloors":[4,5]}}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rsu000509rwfsc5549k","{\"hkType\":\"TEILZEIT\",\"hkLevel\":2,\"homeFloors\":[4,5]}"],"ms":39}
+{"zeit":"2026-11-15 16:01","api":"PATCH /api/housekeepers/cmwgo9rtb000709rwy74dyg90","status":200,"gesendet":{"homeFloors":[4,5]}}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rtb000709rwy74dyg90","{\"homeFloors\":[4,5]}"],"ms":35}
+{"zeit":"2026-11-15 16:01","api":"PATCH /api/housekeepers/cmwgo9rs7000209rwkugggsxi","status":200,"gesendet":{"hkLevel":1,"homeFloors":[2,3]}}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rs7000209rwkugggsxi","{\"hkLevel\":1,\"homeFloors\":[2,3]}"],"ms":33}
+{"zeit":"2026-11-15 16:01","api":"PATCH /api/housekeepers/cmwgo9rsm000409rw6rw8auz4","status":200,"gesendet":{"hkLevel":1,"homeFloors":[1]}}
+{"zeit":"2026-11-15 16:01","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rsm000409rw6rw8auz4","{\"hkLevel\":1,\"homeFloors\":[1]}"],"ms":41}
+{"zeit":"2026-11-15 16:02","api":"PATCH /api/housekeepers/cmwgo9rtj000809rwb2tye9my","status":200,"gesendet":{"hkLevel":1,"homeFloors":[3]}}
+{"zeit":"2026-11-15 16:02","befehl":"api","args":["PATCH","/api/housekeepers/cmwgo9rtj000809rwb2tye9my","{\"hkLevel\":1,\"homeFloors\":[3]}"],"ms":38}
+{"zeit":"2026-11-15 16:02","befehl":"choose","args":["45","Springer (extern)"],"ms":342}
+{"zeit":"2026-11-15 16:02","befehl":"reload","args":[],"ms":1809}
+{"zeit":"2026-11-15 16:02","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-15 16:02","api":"GET /api/housekeepers","status":200}
+{"zeit":"2026-11-15 16:02","befehl":"api","args":["GET","/api/housekeepers"],"ms":26}

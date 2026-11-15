@@ -8,7 +8,7 @@ import path from "node:path";
 import { createRequire } from "node:module";
 import { chromium } from "playwright";
 import { io } from "socket.io-client";
-import { BASE, DB_URL, RUN, UI_PORT, dayDir, offsetMs, simStamp } from "./lib/common.mjs";
+import { BASE, CLOCK_FILE, DB_URL, RUN, UI_PORT, dayDir, offsetMs, parseBerlin, simStamp } from "./lib/common.mjs";
 
 const require = createRequire(import.meta.url);
 process.env.DATABASE_URL = DB_URL;
@@ -148,6 +148,15 @@ async function run(u, cmd, args) {
     }
     case "look": { const more = has("mehr"); const sizes = has("groessen"); const find = flag("suche"); await p.waitForTimeout(150); return done([], { max: more ? 7000 : 1800, maxItems: more ? 200 : 60, find, sizes }); }
     case "tap": { const el = await target(u, args[0]); await el.scrollIntoViewIfNeeded().catch(() => {}); await el.tap({ timeout: 5000 }).catch(async () => { await el.click({ timeout: 5000, force: true }); }); await settle(u); return done(); }
+    case "tap2": {
+      // Zwei-Tipp-Knöpfe („Nochmal tippen zum Bestätigen“) verfallen nach 1–2 s — zweiter Tipp sofort hinterher, wie ein Mensch.
+      const el = await target(u, args[0]); await el.scrollIntoViewIfNeeded().catch(() => {});
+      await el.tap({ timeout: 5000 }).catch(async () => { await el.click({ timeout: 5000, force: true }); });
+      await p.waitForTimeout(350);
+      const again = async () => { const loc = p.getByText(/Nochmal tippen|Tap again|zum Bestätigen/i).filter({ visible: true }); if (await loc.count()) { await loc.last().tap({ timeout: 3000 }); return true; } return false; };
+      if (!(await again())) await el.tap({ timeout: 3000 }).catch(() => {});
+      await settle(u); return done(["(zwei Tipps kurz hintereinander)"]);
+    }
     case "fill": { const el = await target(u, args[0]); await el.fill(args.slice(1).join(" ")); await p.waitForTimeout(200); return done([], { max: 500, maxItems: 40 }); }
     case "choose": { const el = await target(u, args[0]); const v = args.slice(1).join(" "); await el.selectOption({ label: v }).catch(() => el.selectOption(v)); await settle(u, 300); return done(); }
     case "key": { await p.keyboard.press(args[0]); await settle(u, 300); return done(); }
@@ -203,6 +212,21 @@ async function setClock() {
   }
   return `Browser-Uhr aller Geräte: ${simStamp()} (${users.size} Geräte)`;
 }
+
+// Uhr-Wächter: Bleibt die Simulation stehen (Pause, Limit), darf die Test-Uhr nicht stundenlang weiterlaufen
+// (sonst feuern Nachtlöschung und Eskalationen mitten im „Tag“). Mehr als 9 Minuten nach dem Stellen wird sie auf +8 Minuten zurückgesetzt.
+setInterval(async () => {
+  try {
+    const c = JSON.parse(fs.readFileSync(CLOCK_FILE, "utf8"));
+    if (!c.gestellt) return;
+    const base = parseBerlin(c.gestellt);
+    if (Date.now() + c.offsetMs <= base + 9 * 60000) return;
+    const off = base + 8 * 60000 - Date.now();
+    fs.writeFileSync(CLOCK_FILE, JSON.stringify({ ...c, offsetMs: off }));
+    await prisma.$executeRawUnsafe(`UPDATE _sim_clock SET offsetMs = ${Math.round(off)} WHERE id = 1`);
+    for (const u of users.values()) { await u.ctx.addInitScript(`window.__simOff = ${off};`); await u.page.evaluate((o) => { window.__simOff = o; }, off).catch(() => {}); }
+  } catch { /* Uhr-Datei wird gerade geschrieben */ }
+}, 30000);
 
 browser = await chromium.launch({ args: ["--autoplay-policy=no-user-gesture-required"] });
 fs.mkdirSync(RUN, { recursive: true });

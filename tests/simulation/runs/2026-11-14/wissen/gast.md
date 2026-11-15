@@ -1,0 +1,1 @@
+- gast-114/136/112 liefern 'keinen Gäste-Code'; gast-301 funktioniert (08:01). Screen: DE/EN-Schalter, 6 Aktionen, Textfeld Nachricht.

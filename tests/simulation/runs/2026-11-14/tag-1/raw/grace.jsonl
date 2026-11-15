@@ -1,0 +1,131 @@
+{"zeit":"2026-11-16 08:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 08:01","befehl":"open","args":["/"],"ms":2376}
+{"zeit":"2026-11-16 08:01","befehl":"tap","args":["4"],"ms":1379}
+{"zeit":"2026-11-16 08:01","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 08:01","befehl":"tap","args":["3"],"ms":749}
+{"zeit":"2026-11-16 08:01","befehl":"shot","args":["liste"],"ms":537}
+{"zeit":"2026-11-16 08:01","befehl":"tap","args":["9"],"ms":617}
+{"zeit":"2026-11-16 08:02","befehl":"tap","args":["7"],"ms":659}
+{"zeit":"2026-11-16 08:02","befehl":"look","args":["--mehr"],"ms":164}
+{"zeit":"2026-11-16 08:02","befehl":"tap","args":["0"],"ms":615}
+{"zeit":"2026-11-16 08:02","befehl":"look","args":["--suche","Turn"],"ms":163}
+{"zeit":"2026-11-16 08:02","befehl":"tap","args":["21"],"ms":640}
+{"zeit":"2026-11-16 08:02","befehl":"tap","args":["0"],"ms":614}
+{"zeit":"2026-11-16 08:02","befehl":"look","args":["--suche","Test 0"],"ms":175}
+{"zeit":"2026-11-16 08:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 09:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 09:00","befehl":"reload","args":[],"ms":1836}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["Mr. Test 001"],"ms":825}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["Close"],"ms":662}
+{"zeit":"2026-11-16 09:04","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 09:04","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Room assigned 2 room(s) assigned to you: 319, 322. ✕"}}
+{"zeit":"2026-11-16 10:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 10:01","befehl":"reload","args":[],"ms":1644}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Room changed Room 328 (floor 3): new guest request. ✕"}}
+{"zeit":"2026-11-16 10:02","befehl":"reload","args":[],"ms":1838}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":[],"ms":180}
+{"zeit":"2026-11-16 10:02","befehl":"shot","args":["liste10"],"ms":561}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Mr. Test 039"],"ms":811}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Close"],"ms":701}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Mr. Test 001"],"ms":936}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Mark clean"],"ms":651}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Close"],"ms":1203}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Mr. Test 039"],"ms":926}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Start cleaning"],"ms":889}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Close"],"ms":743}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Mrs. Test 102"],"ms":1302}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Close"],"ms":1245}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Herr Test 163"],"ms":1358}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Close"],"ms":1150}
+{"zeit":"2026-11-16 10:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 10:02","befehl":"reload","args":[],"ms":1690}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":[],"ms":178}
+{"zeit":"2026-11-16 10:03","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 10:03","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Room changed Room 531 (floor 5): late check-out changed. ✕"}}
+{"zeit":"2026-11-16 11:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Urgent Checked out Room 308 (floor 3): guest checked out — room can be cleaned. ✕"}}
+{"zeit":"2026-11-16 11:00","befehl":"reload","args":[],"ms":1788}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Urgent Checked out Room 319 (floor 3): guest checked out — room can be cleaned. ✕"}}
+{"zeit":"2026-11-16 11:00","befehl":"look","args":[],"ms":171}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Urgent Checked out Room 322 (floor 3): guest checked out — room can be cleaned. ✕"}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Urgent Checked out Room 327 (floor 3): guest checked out — room can be cleaned. ✕"}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Urgent Checked out Room 330 (floor 3): guest checked out — room can be cleaned. ✕"}}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Mr. Test 039"],"ms":920}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Mark clean"],"ms":685}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Schließen"],"fehler":"Nichts Sichtbares mit „Schließen“ gefunden."}
+{"zeit":"2026-11-16 11:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:01","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Urgent Checked out Room 531 (floor 5): guest checked out — room can be cleaned. ✕"}}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Close"],"ms":5855}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Mr. Test 013"],"ms":5621}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Start cleaning"],"fehler":"Nichts Sichtbares mit „Start cleaning“ gefunden."}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Schließen"],"fehler":"Nichts Sichtbares mit „Schließen“ gefunden."}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Close"],"ms":684}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Close"],"ms":713}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Schließen"],"fehler":"Nichts Sichtbares mit „Schließen“ gefunden."}
+{"zeit":"2026-11-16 11:02","befehl":"reload","args":[],"ms":1703}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-16 11:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Herr Test 143"],"ms":890}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Start cleaning"],"ms":669}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Close"],"ms":693}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Herr Test 163"],"ms":692}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Close"],"ms":658}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-16 12:03","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 12:03","befehl":"reload","args":[],"ms":1570}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Herr Test 143"],"ms":671}
+{"zeit":"2026-11-16 12:03","befehl":"shot","args":["vip531"],"ms":261}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Mark clean"],"ms":620}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Close"],"ms":628}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Herr Test 131"],"ms":676}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Start cleaning"],"ms":635}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Mark clean"],"ms":623}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Close"],"ms":620}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Mr. Test 013"],"ms":619}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Start cleaning"],"ms":610}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Close"],"ms":598}
+{"zeit":"2026-11-16 12:03","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 12:03","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 12:03","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Urgent Rework Room 319 (floor 3): rework requested — please read the note on the room. ✕"}}
+{"zeit":"2026-11-16 12:05","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 12:05","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Room removed 3 room(s) taken off your list: 308, 319, 322. ✕"}}
+{"zeit":"2026-11-16 14:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 14:00","befehl":"open","args":["/"],"ms":1858}
+{"zeit":"2026-11-16 14:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 14:10","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 14:11","befehl":"open","args":["/"],"ms":1900}
+{"zeit":"2026-11-16 14:11","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 14:11","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 14:11","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Maria Silva Verstanden ✕"}}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-16 14:11","befehl":"open","args":["/chat"],"ms":1777}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["1"],"ms":690}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["4"],"ms":634}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-16 14:14","befehl":"open","args":["/attendant"],"ms":1638}
+{"zeit":"2026-11-16 14:14","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-16 14:14","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 14:14","befehl":"tap","args":["518 Stayover DE"],"ms":810}
+{"zeit":"2026-11-16 14:14","befehl":"tap","args":["0"],"ms":627}
+{"zeit":"2026-11-16 14:14","befehl":"tap","args":["309 Stayover DE"],"ms":658}
+{"zeit":"2026-11-16 14:14","befehl":"tap","args":["Mark clean"],"ms":652}
+{"zeit":"2026-11-16 14:14","befehl":"tap","args":["0"],"ms":628}
+{"zeit":"2026-11-16 14:14","befehl":"tap","args":["325 Stayover DE"],"ms":655}
+{"zeit":"2026-11-16 14:14","befehl":"tap","args":["Start cleaning"],"ms":638}
+{"zeit":"2026-11-16 14:14","befehl":"tap","args":["Mark clean"],"ms":660}
+{"zeit":"2026-11-16 14:14","befehl":"tap","args":["0"],"ms":608}
+{"zeit":"2026-11-16 14:14","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-16 14:15","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 14:15","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Room changed Room 518 (floor 5): new note. ✕"}}

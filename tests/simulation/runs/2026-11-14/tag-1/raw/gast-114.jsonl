@@ -1,0 +1,15 @@
+{"zeit":"2026-11-16 08:01","befehl":"open-guest","args":[],"fehler":"Zimmer 114 hat keinen Gäste-Code (QR/NFC)."}
+{"zeit":"2026-11-16 10:00","befehl":"open-guest","args":[],"ms":1729}
+{"zeit":"2026-11-16 10:00","befehl":"open-guest","args":[],"ms":1389}
+{"zeit":"2026-11-16 10:00","befehl":"tap","args":["2"],"ms":747}
+{"zeit":"2026-11-16 10:00","befehl":"tap","args":["4"],"ms":601}
+{"zeit":"2026-11-16 10:00","befehl":"tap","args":["5"],"ms":598}
+{"zeit":"2026-11-16 10:00","befehl":"tap","args":["5"],"ms":623}
+{"zeit":"2026-11-16 10:00","befehl":"tap","args":["1"],"ms":601}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["0"],"ms":607}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["1"],"ms":628}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Alle Anfragen anzeigen"],"fehler":"Nichts Sichtbares mit „Alle Anfragen anzeigen“ gefunden."}
+{"zeit":"2026-11-16 13:00","befehl":"open-guest","args":[],"ms":1497}
+{"zeit":"2026-11-16 13:00","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["2"],"ms":640}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["1"],"ms":581}

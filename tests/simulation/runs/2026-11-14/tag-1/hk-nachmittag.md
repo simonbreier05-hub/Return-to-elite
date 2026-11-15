@@ -1,0 +1,18 @@
+| Uhrzeit | Person | Ziel | Tat | Erwartung (Regel) | Ergebnis | Bewertung |
+|---|---|---|---|---|---|---|
+| 14:10 | alle 9 | / | open /, inbox | B10 Ton/Pop-up für Abteilungs-Nachricht | Beim Öffnen nur Ton (maria/sena/fatima normal, übrige urgent); KEIN Pop-up mit dem Text der Supervisor-Nachricht; Zähler am Chat „Nachrichten (1)“, Glocke zeigt die Nachricht nicht | umständlich |
+| 14:11 | maria | /chat | Nachrichten > Kanal „# Housekeeping“, antwortet „Verstanden“ | Nachricht lesbar, antworten | Erst Datenschutz-Fenster (Verstanden), dann Kanal; Nachricht „Sofia Marchetti, Supervisor, 13:04“ lesbar; Antwort 201, „Gelesen von 0 von 13“ | ok |
+| 14:12 | aylin, elena, sena, grace | /chat | Kanal geöffnet, gelesen | Lesebestätigung | Nach Öffnen: maria sieht „Gelesen von 5 von 13“ (erwartet 4 + evtl. andere; petra/lucia/joanna nicht geöffnet, Zähler zeigt dort „Nachrichten (2)“ ungelesen) | ok |
+| 14:12 | grace | /chat | Nachricht in englischer App | Übersetzung (B12/i18n) | Text bleibt deutsch (Tag „DE“), kein Übersetzen-Knopf sichtbar; nur Oberfläche englisch | Fehler |
+| 14:12 | sena | Liste | Meldung über 6 Zimmer | Meldung „zugeteilt“ | „6 Zimmer wurden dir zugeteilt: 308, 312, 318, 319, 320, 322“, 12:05, in Meldungsliste | ok |
+| 14:12 | sena | 319 | Fenster öffnen | Nacharbeit mit Grund sichtbar, oben | 319 steht bei JETZT DRAN, Status „Nachbessern“, „Nacharbeit: Staub auf dem Schreibtisch“; Kopfzähler zeigt „In Arbeit 1“ obwohl noch nicht gestartet; Hinweistext „Checkout with same-day re-arrival“ englisch | ok / umständlich (Zähler, Englisch) |
+| 14:12 | sena | 319, 312 | starten + fertig | – | 2 Zimmer fertig (200) | ok |
+| 14:13 | aylin | 336 | offline an, fertig melden | Hinweis/Vormerkung | Banner „Keine Verbindung · 1 Aktion wartet – Deine Eingaben sind auf diesem Gerät gespeichert und werden von selbst übertragen · 336 · Rein · zu prüfen“ mit Knopf „Jetzt erneut“; Zimmerfenster zeigt sofort „Erledigt“ | ok |
+| 14:13 | aylin | 534 | offline: nächstes starten | wie oben | Fenster zeigt „In Arbeit“, Banner „2 Aktionen warten“; Zähler In Arbeit 1; kein Fehler | ok |
+| 14:13 | aylin | – | offline aus | Nachholen | Ohne reload beide POST (CLEAN 336, IN_PROGRESS 534) automatisch gesendet, Zähler Erledigt 9; inbox nichts verpasst | ok |
+| 14:13 | joanna | 414 | Meldung, Liste, reinigen | Meldung + Zimmer vorn | Meldung „Zimmer 414: Gast ausgecheckt — Zimmer kann gereinigt werden · 13:04“ in Liste (Ausgecheckt 13:04); 414 steht an erster Stelle bei ALS NÄCHSTES (435 lief noch); Status „Offen/Unrein“; 435 + 414 fertig | ok |
+| 14:14 | elena | 114 | Meldung, starten | DND weg, startbar | „Bitte nicht stören beendet · 13:00“ + frühere „DND-Erinnerung 12:01“; 114 erstes bei ALS NÄCHSTES, Start ok; 425 + 114 fertig | ok |
+| 14:14 | grace | 518 | Notiz FO | Meldung + sichtbar | Meldung „Room 518 (floor 5): new note · 13:04“; im Fenster Notiz „Zimmerwechsel gewünscht (Lärm) …“ von Felix Ott (Front Office) 13:03 mit Knopf „Mark done“ (nicht angetippt); Text deutsch; 309 + 325 fertig | ok |
+| 14:14 | fatima | / | open /, look | P11 krank: nichts neu | Liste nur 125 (fertig), „Alles erledigt – danke!“, keine neuen Zimmer; Meldungen nur alte „Zimmer entfernt“; sie bekommt aber Ton + Chat-Pop-up „Maria Silva: Verstanden“ (krank, trotzdem Chat-Pop-up) | ok / umständlich |
+| 14:14 | petra, lucia, maria | Listen | je 2 Zimmer in App-Reihenfolge fertig (petra 207,311; lucia 129,211; maria 212,135), api nicht nötig | P7 | 6 Zimmer ok | ok |
+| 14:14 | alle | Summe | fertig gemeldet in diesem Fenster | – | 16 (sena 2, aylin 1 + 534 läuft, joanna 2, elena 2, grace 2, petra 2, lucia 2, maria 2) | ok |

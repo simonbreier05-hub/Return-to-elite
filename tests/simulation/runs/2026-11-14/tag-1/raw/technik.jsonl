@@ -1,0 +1,86 @@
+{"zeit":"2026-11-16 08:02","befehl":"open","args":["/"],"ms":2201}
+{"zeit":"2026-11-16 08:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 09:01","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["Zimmer"],"ms":725}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["7"],"ms":715}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--suche","402"],"ms":161}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--mehr"],"ms":162}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-16 09:01","befehl":"open","args":["/"],"ms":1745}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["0"],"ms":711}
+{"zeit":"2026-11-16 09:01","befehl":"fill","args":["1","402"],"ms":249}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["402 "],"ms":663}
+{"zeit":"2026-11-16 10:01","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 10:01","befehl":"open","args":["/"],"ms":1967}
+{"zeit":"2026-11-16 10:01","befehl":"look","args":["--mehr"],"ms":190}
+{"zeit":"2026-11-16 10:01","befehl":"open","args":["/engineering/defects"],"ms":1518}
+{"zeit":"2026-11-16 10:01","befehl":"open","args":["/defects"],"ms":1604}
+{"zeit":"2026-11-16 10:01","befehl":"open","args":["/"],"ms":1618}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Aufträge"],"ms":826}
+{"zeit":"2026-11-16 10:01","befehl":"look","args":["--mehr"],"ms":160}
+{"zeit":"2026-11-16 10:01","befehl":"open","args":["/engineering/new"],"ms":1380}
+{"zeit":"2026-11-16 10:02","befehl":"open","args":["/report-defect"],"ms":1322}
+{"zeit":"2026-11-16 10:02","befehl":"open","args":["/floor-plan"],"ms":1604}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Etage 1 32 ZIMMER"],"ms":797}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["101"],"fehler":"Element [101] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":[],"ms":174}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["6"],"ms":646}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":["--mehr"],"ms":166}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["7"],"ms":643}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":[],"ms":202}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-16 13:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 13:01","befehl":"open","args":["/"],"ms":1642}
+{"zeit":"2026-11-16 13:01","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 13:01","befehl":"tap","args":["12"],"ms":631}
+{"zeit":"2026-11-16 13:01","befehl":"key","args":["Escape"],"ms":310}
+{"zeit":"2026-11-16 13:01","befehl":"tap","args":["7"],"ms":687}
+{"zeit":"2026-11-16 13:01","befehl":"tap","args":["1"],"ms":602}
+{"zeit":"2026-11-16 13:01","befehl":"shot","args":["foto402"],"ms":195}
+{"zeit":"2026-11-16 13:01","befehl":"key","args":["Escape"],"ms":324}
+{"zeit":"2026-11-16 13:01","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-16 13:01","befehl":"fill","args":["7","2026-11-16T16:00"],"ms":230}
+{"zeit":"2026-11-16 13:01","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-16 13:01","befehl":"tap2","args":["8"],"ms":1020}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["10"],"ms":589}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["Arbeit starten"],"ms":614}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":[],"ms":154}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["10"],"ms":618}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["2"],"ms":611}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-16 13:02","befehl":"key","args":["Escape"],"ms":310}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":[],"ms":156}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["8"],"ms":597}
+{"zeit":"2026-11-16 13:02","befehl":"key","args":["Escape"],"ms":315}
+{"zeit":"2026-11-16 13:02","api":"GET /api/rooms?q=402","status":200}
+{"zeit":"2026-11-16 13:02","befehl":"api","args":["GET","/api/rooms?q=402"],"ms":20}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["8"],"ms":602}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["Bestätigen"],"ms":598}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["Arbeit starten"],"ms":593}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":[],"ms":154}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["10"],"ms":598}
+{"zeit":"2026-11-16 13:02","befehl":"fill","args":["0","Dichtung getauscht"],"ms":232}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["2"],"ms":590}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-16 13:03","befehl":"tap2","args":["6"],"ms":3970}
+{"zeit":"2026-11-16 13:03","api":"GET /api/rooms?q=402","status":200}
+{"zeit":"2026-11-16 13:03","befehl":"api","args":["GET","/api/rooms?q=402"],"ms":18}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-16 13:03","api":"GET /api/rooms?q=402","status":200}
+{"zeit":"2026-11-16 13:03","befehl":"api","args":["GET","/api/rooms?q=402"],"ms":19}
+{"zeit":"2026-11-16 13:03","befehl":"key","args":["Escape"],"ms":331}
+{"zeit":"2026-11-16 13:03","befehl":"open","args":["/"],"ms":1494}
+{"zeit":"2026-11-16 13:03","befehl":"tap","args":["0"],"ms":664}
+{"zeit":"2026-11-16 13:03","befehl":"fill","args":["1","130"],"ms":221}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-16 13:03","befehl":"tap","args":["2"],"ms":580}
+{"zeit":"2026-11-16 13:03","befehl":"tap","args":["4"],"fehler":"Element [4] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-16 13:03","befehl":"key","args":["Escape"],"ms":327}
+{"zeit":"2026-11-16 13:03","befehl":"open","args":["/"],"ms":1477}
+{"zeit":"2026-11-16 13:03","befehl":"tap","args":["Profil: Erik Weber"],"ms":680}
+{"zeit":"2026-11-16 13:03","befehl":"key","args":["Escape"],"ms":316}
+{"zeit":"2026-11-16 13:03","befehl":"tap","args":["Nachrichten"],"ms":606}

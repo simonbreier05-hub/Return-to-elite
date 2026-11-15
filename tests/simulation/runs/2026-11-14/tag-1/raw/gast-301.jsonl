@@ -1,0 +1,3 @@
+{"zeit":"2026-11-16 08:01","befehl":"open-guest","args":[],"ms":1860}
+{"zeit":"2026-11-16 08:01","befehl":"look","args":["--groessen"],"ms":163}
+{"zeit":"2026-11-16 08:01","befehl":"look","args":["--mehr"],"ms":172}

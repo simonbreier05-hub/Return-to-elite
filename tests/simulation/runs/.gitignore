@@ -1,2 +1,4 @@
 # Laufzeit-Zustand der Simulation (Test-DB, Server-Log, Uhr) gehört nicht ins Repo
 state/
+# Mitschnitt des offenen Live-Kanals: groß und enthält Zugangscodes der Test-DB — bleibt lokal
+_socket-ohne-anmeldung.jsonl

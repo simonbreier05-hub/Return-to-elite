@@ -1,0 +1,5 @@
+{"zeit":"2026-11-16 10:01","befehl":"open-guest","args":[],"ms":1889}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["3"],"ms":707}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["1"],"ms":597}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["4"],"ms":972}
+{"zeit":"2026-11-16 10:01","befehl":"look","args":[],"ms":160}

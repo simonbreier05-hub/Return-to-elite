@@ -1,0 +1,13 @@
+# Wissen hk-gruppe-2
+- Start: `open /` -> /attendant. Sprache: Knopf "Andere Sprache …" (Index ~4) dann Option "English".
+- Zimmer antippen -> Fenster; "Reinigung starten" / "Start cleaning"; Schließen = "Schließen"/"Close". tap "Text" funktioniert.
+- Fertig: "Mark clean · to inspect". Pause-Knopf im Fenster bei In Arbeit. Meldungen: Knopf Glocke, "Alle gelesen".
+- Tag 1: aylin 17 (+2 um 08:02 = 19), lucia 16, grace 17. Hinweistexte "Same floor/section…" sind englisch.
+- Fertig melden: im Zimmerfenster "Als rein markieren · zur Prüfung"; Fenster danach per "Schließen" zu. "Reihenfolge ändern" ist Umschalter.
+- Rechte-Test: `api POST /api/rooms/<id>/assign`, `/api/rooms/bulk-assign` -> 403; `PATCH /api/arrivals/<id>` -> 403. Lucia id cmwgo9rsm000409rw6rw8auz4.
+- Ablösung: Tag 1 Stand 12:03: aylin 21 Zimmer (8 erledigt, 336 läuft), lucia 19 (8 erledigt, 129 läuft), grace 19 (4 erledigt, 309 läuft). Fenster-Taps per Zimmer-Gastname funktionieren (tap "Mr. Test 013"), danach "Als rein"/"Mark clean" bzw. "Reinigung starten"/"Start cleaning", dann "Schließen"/"Close". Bei Namen mehrfach in Liste kann ein falsches Zimmer getroffen werden - Zimmernummer im Fenster prüfen.
+- Sortierung ändert sich nach Check-outs: Turns (ausgecheckt) wandern nach vorn. Service Now (Gast fordert "jetzt reinigen") kommt oben mit Meldung. VIP-Icon = Stern.
+- Befunde bisher: B2 keine Start-/Laufzeit; Late-Check-out-Uhrzeit (323) nicht sichtbar; 218 (Level 1 Allergiker) ohne Hinweis; englische Hinweistexte in DE-App.
+
+## Ergänzung Tag 1 Nachmittag
+- Chat/Abteilungsnachricht: Fußleiste „Nachrichten“ (Messages) > „# Housekeeping“; in der englischen App bleibt der Text deutsch (keine Übersetzung). Offline-Banner siehe hk-gruppe-1. Stand 14:14: aylin 9 erledigt (534 läuft), lucia 10, grace 5? (309,325 fertig, 16 Zimmer).

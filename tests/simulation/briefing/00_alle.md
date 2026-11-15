@@ -21,6 +21,7 @@ schickt dir je Zeitfenster eine kurze Nachricht („Tag 2, Fenster 10:00“). Da
 | `open <pfad>` | Seite öffnen, z. B. `open /` (die App leitet zur Startseite deiner Rolle) |
 | `look` · `look --mehr` · `look --suche 214` · `look --groessen` | Bildschirm lesen: sichtbarer Text + nummerierte Bedienelemente. `--suche` filtert, `--groessen` markiert zu kleine Tippflächen (< 44 px) |
 | `tap <nr>` oder `tap "Text"` | antippen (Nummer aus dem letzten `look`/der letzten Antwort) |
+| `tap2 <nr>` | **Zwei-Tipp-Knöpfe**: Viele Knöpfe verlangen einen zweiten Tipp („Nochmal tippen zum Bestätigen“), der nach 1–2 Sekunden verfällt. Dafür immer `tap2` nehmen (tippt zweimal kurz hintereinander) — ein einzelnes `tap` und danach noch ein `tap` ist zu langsam und speichert nichts |
 | `fill <nr> <text>` · `choose <nr> <eintrag>` · `key Escape` · `scroll 700` · `back` · `reload` | Eingabe, Auswahlliste, Taste, scrollen, zurück, neu laden |
 | `upload <dateien>` · `drop <dateien>` | Datei wählen bzw. per Drag-and-Drop ablegen |
 | `inbox` | neue Pop-ups (💬), Töne (🔔) und Fehler seit der letzten Antwort |

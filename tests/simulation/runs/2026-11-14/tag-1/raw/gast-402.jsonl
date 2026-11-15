@@ -1,0 +1,17 @@
+{"zeit":"2026-11-16 13:00","befehl":"open-guest","args":[],"ms":1479}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["4"],"ms":646}
+{"zeit":"2026-11-16 13:00","befehl":"fill","args":["8","الدش يقطر"],"ms":229}
+{"zeit":"2026-11-16 13:00","befehl":"upload","args":["tests/simulation/assets/mangel.png"],"ms":1553}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["10"],"ms":601}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["4"],"ms":589}
+{"zeit":"2026-11-16 13:00","befehl":"fill","args":["8","الدش يقطر"],"ms":226}
+{"zeit":"2026-11-16 13:00","befehl":"upload","args":["tests/simulation/assets/mangel.png"],"ms":1535}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["10"],"ms":595}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["4"],"ms":604}
+{"zeit":"2026-11-16 13:00","befehl":"fill","args":["8","Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. Shower is dripping. "],"ms":234}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["10"],"ms":588}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["7"],"ms":587}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["1"],"ms":585}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["0"],"ms":582}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["7"],"ms":584}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["0"],"ms":585}

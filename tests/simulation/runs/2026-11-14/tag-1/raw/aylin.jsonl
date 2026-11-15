@@ -1,0 +1,144 @@
+{"zeit":"2026-11-16 08:02","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 08:02","befehl":"open","args":["/"],"ms":2101}
+{"zeit":"2026-11-16 08:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 08:02","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 08:02","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Zimmer zugeteilt 2 Zimmer wurden dir zugeteilt: 429, 436. ✕"}}
+{"zeit":"2026-11-16 08:02","befehl":"tap","args":["Herr Dr. Test 117"],"ms":797}
+{"zeit":"2026-11-16 08:02","befehl":"tap","args":["Auftrag starten"],"fehler":"Nichts Sichtbares mit „Auftrag starten“ gefunden."}
+{"zeit":"2026-11-16 08:02","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-16 08:02","befehl":"tap","args":["Reinigung starten"],"ms":896}
+{"zeit":"2026-11-16 08:02","befehl":"tap","args":["Schließen"],"ms":749}
+{"zeit":"2026-11-16 08:02","befehl":"look","args":[],"ms":416}
+{"zeit":"2026-11-16 08:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 09:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-16 09:00","befehl":"reload","args":[],"ms":1760}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["Herr Dr. Test 117"],"ms":845}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["Als rein"],"ms":726}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["Mr. Test 005"],"ms":5640}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["Reinigung starten"],"fehler":"Nichts Sichtbares mit „Reinigung starten“ gefunden."}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["Schließen"],"fehler":"Nichts Sichtbares mit „Schließen“ gefunden."}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["Mr. Test 005"],"ms":654}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["Reinigung starten"],"ms":691}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["Schließen"],"ms":652}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["Mr. Test 005"],"ms":672}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["Als rein"],"ms":639}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["Schließen"],"ms":663}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["Frau Test 030"],"ms":649}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["Reinigung starten"],"ms":714}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["Schließen"],"ms":656}
+{"zeit":"2026-11-16 09:03","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 09:03","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Zimmer zugeteilt 2 Zimmer wurden dir zugeteilt: 312, 318. ✕"}}
+{"zeit":"2026-11-16 10:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 10:00","befehl":"reload","args":[],"ms":1739}
+{"zeit":"2026-11-16 10:01","befehl":"look","args":[],"ms":442}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Frau Test 030"],"ms":848}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Als rein"],"ms":702}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Schließen"],"ms":790}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Mr. Test 041"],"ms":653}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Reinigung starten"],"ms":717}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Schließen"],"ms":700}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Mr. Test 041"],"ms":1001}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Als rein"],"ms":664}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Schließen"],"ms":683}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Mr. Test 047"],"ms":837}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Reinigung starten"],"ms":652}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["Schließen"],"ms":718}
+{"zeit":"2026-11-16 10:01","befehl":"look","args":[],"ms":177}
+{"zeit":"2026-11-16 10:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 11:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 11:00","befehl":"reload","args":[],"ms":2946}
+{"zeit":"2026-11-16 11:00","befehl":"look","args":[],"ms":200}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 320 (Etage 3): Gast ausgecheckt — Zimmer kann gereinigt werden. ✕"}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Nachricht Neue Nachricht zu Zimmer 535 (Etage 5) von Hans Bauer (Hausmann). ✕"}}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["Mr. Test 047"],"ms":1260}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["Als rein"],"ms":1804}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["Schließen"],"ms":795}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["Close"],"fehler":"Nichts Sichtbares mit „Close“ gefunden."}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["Ms. Test 112"],"ms":776}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["Reinigung starten"],"ms":987}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Schließen"],"ms":808}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Close"],"fehler":"Nichts Sichtbares mit „Close“ gefunden."}
+{"zeit":"2026-11-16 11:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:01","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 530 (Etage 5): Gast ausgecheckt — Zimmer kann gereinigt werden. ✕"}}
+{"zeit":"2026-11-16 11:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:01","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 533 (Etage 5): Gast ausgecheckt — Zimmer kann gereinigt werden. ✕"}}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":[],"ms":173}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":[],"ms":160}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Ms. Test 112"],"ms":694}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Als rein"],"ms":672}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Schließen"],"ms":5621}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Close"],"fehler":"Nichts Sichtbares mit „Close“ gefunden."}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Frau Test 066"],"ms":5658}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Reinigung starten"],"fehler":"Nichts Sichtbares mit „Reinigung starten“ gefunden."}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Schließen"],"ms":712}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Close"],"fehler":"Nichts Sichtbares mit „Close“ gefunden."}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Close"],"fehler":"Nichts Sichtbares mit „Close“ gefunden."}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Schließen"],"ms":681}
+{"zeit":"2026-11-16 11:02","befehl":"reload","args":[],"ms":1834}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-16 11:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Test 161"],"ms":840}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Reinigung starten"],"ms":893}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Schließen"],"ms":674}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":["--mehr"],"ms":161}
+{"zeit":"2026-11-16 12:02","befehl":"inbox","args":[],"ms":1}
+{"zeit":"2026-11-16 12:02","befehl":"reload","args":[],"ms":1758}
+{"zeit":"2026-11-16 12:02","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Test 161"],"ms":827}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Als rein"],"ms":634}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Schließen"],"ms":614}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Frau Test 066"],"ms":677}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Reinigung starten"],"ms":746}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Als rein"],"ms":611}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Schließen"],"ms":639}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Herr Test 043"],"ms":597}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Reinigung starten"],"ms":613}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Schließen"],"ms":616}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["VIP (3)"],"ms":618}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["11"],"ms":597}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Schließen"],"ms":595}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Alle (21)"],"ms":611}
+{"zeit":"2026-11-16 12:05","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 12:05","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Zimmer entfernt 3 Zimmer wurden von deiner Liste genommen: 312, 318, 320. ✕"}}
+{"zeit":"2026-11-16 14:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 14:00","befehl":"open","args":["/"],"ms":1633}
+{"zeit":"2026-11-16 14:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 14:10","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 14:10","befehl":"open","args":["/"],"ms":1918}
+{"zeit":"2026-11-16 14:10","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 14:11","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 14:11","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Maria Silva Verstanden ✕"}}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-16 14:11","befehl":"open","args":["/chat"],"ms":1721}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":[],"ms":173}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["1"],"ms":670}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["6"],"ms":630}
+{"zeit":"2026-11-16 14:13","befehl":"open","args":["/attendant"],"ms":1739}
+{"zeit":"2026-11-16 14:13","befehl":"look","args":[],"ms":172}
+{"zeit":"2026-11-16 14:13","befehl":"offline","args":["an"],"ms":4029}
+{"zeit":"2026-11-16 14:13","befehl":"tap","args":["336 Bleiber DE"],"ms":784}
+{"zeit":"2026-11-16 14:13","befehl":"tap","args":["Als rein markieren"],"ms":658}
+{"zeit":"2026-11-16 14:13","befehl":"net","args":["6"],"ms":0}
+{"zeit":"2026-11-16 14:13","befehl":"tap","args":["0"],"ms":604}
+{"zeit":"2026-11-16 14:13","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-16 14:13","befehl":"shot","args":["offline1"],"ms":434}
+{"zeit":"2026-11-16 14:13","befehl":"tap","args":["534 Turn DE"],"ms":645}
+{"zeit":"2026-11-16 14:13","befehl":"tap","args":["Reinigung starten"],"ms":620}
+{"zeit":"2026-11-16 14:13","befehl":"tap","args":["0"],"ms":601}
+{"zeit":"2026-11-16 14:13","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-16 14:13","befehl":"offline","args":["aus"],"ms":2521}
+{"zeit":"2026-11-16 14:13","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 14:13","befehl":"net","args":["8"],"ms":0}
+{"zeit":"2026-11-16 14:13","befehl":"inbox","args":[],"ms":0}

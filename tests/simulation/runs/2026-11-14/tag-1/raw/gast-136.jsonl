@@ -1,0 +1,13 @@
+{"zeit":"2026-11-16 08:01","befehl":"open-guest","args":[],"fehler":"Zimmer 136 hat keinen Gäste-Code (QR/NFC)."}
+{"zeit":"2026-11-16 10:01","befehl":"open-guest","args":[],"ms":1737}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["3"],"ms":712}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["3"],"ms":675}
+{"zeit":"2026-11-16 10:01","befehl":"fill","args":["4","13:00"],"ms":250}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["5"],"ms":630}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["3"],"ms":637}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["3"],"ms":625}
+{"zeit":"2026-11-16 10:01","befehl":"fill","args":["4","13:00"],"ms":233}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["5"],"ms":628}
+{"zeit":"2026-11-16 10:01","befehl":"tap","args":["7"],"ms":640}
+{"zeit":"2026-11-16 13:00","befehl":"open-guest","args":[],"ms":1458}
+{"zeit":"2026-11-16 13:00","befehl":"tap","args":["7"],"ms":628}

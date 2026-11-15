@@ -1,0 +1,34 @@
+# Wissen supervisor (Bedien-Notizen)
+- `ui.mjs sup1 open /` -> /supervisor. Menü: Übersicht, Tagesplanung (/planung), Zimmer, Nachrichten, Grundriss (/floor-plan), Übergabe (/supervisor/handover), Gästeanfragen, Gästezugang, Arbeitsdaten (/supervisor/workdata).
+- `tap "Profil"` findet nichts; /settings und /housekeepers sind für Supervisor nicht erreichbar (Umleitung/404).
+- Housekeeper-Liste: `api GET /api/housekeepers` (id, hkType, hkLevel, homeFloors, hkRestrictions ...). Lucia Ferrari id cmwgo9rsm000409rw6rw8auz4 (Vollzeit, Level 2).
+- `PATCH /api/housekeepers/<id>`: hkLevel -> 403 HK_LEVEL_DM_ONLY für Supervisor. homeFloors nur als Array (`[2]`, zurück `[]`), String -> 400.
+- Vor Listenimport: Board/Grundriss leer + Hinweis "Zum Planungshub"; Übergabe-Seite zeigt trotzdem "100% released" (irreführend).
+- Sprachabfrage "Deutsch behalten" erscheint auf jeder Seite; ignorieren.
+- `tap <Zahl>` = Nummer des Bedienelements (nicht Zimmernummer!) und `tap "Text"` nimmt den ERSTEN Treffer (bei "Maria Silva" der Chip oben "Wer arbeitet heute?" -> meldet Kraft ab). Zimmer erst per `look --suche "102, "` Nummer holen.
+- Zuteilen im Grundriss: "Mehrere Zimmer wählen" -> Etage-Knopf -> Zimmer antippen -> Housekeeper-Knopf in der unteren Leiste (2. Treffer, Index ~40) -> POST /api/rooms/bulk-assign. Der Dialog "Zuteilung ... Speichern" im Zimmerfenster speicherte bei mir nicht.
+- Vor Bestätigung sieht Sup den DM-Entwurf nicht (0/128, "Vorschlag bereit · 1 Hinweise"), Handzuteilung geht aber direkt live.
+## Ablösung: Wege (Stand Tag 1, 11:15)
+- Geräte: `ui.mjs sup1|sup2`; `look --suche "<Text>"` liefert Nummern, `tap <Nr>` danach sofort (Nummern springen nach jeder Aktion!). Zimmer suchen: Grundriss -> Knopf "Zimmer suchen…" -> `fill 13 <Zimmer>` -> erstes Ergebnis antippen.
+- Abnehmen: /supervisor, Eintrag in "Freigabe-Warteschlange" antippen -> Dialog "Rein · zu prüfen" -> "Prüfen & freigeben" (POST /api/rooms/<id>/status {"status":"INSPECTED"}) -> "Schließen". Direktknopf in der Liste gibt ohne Dialog frei. Ein "Alle freigeben" gibt es nicht. Skript: Schleife über `look --suche "wartet seit"`.
+- Ablehnen: im Dialog "Zurückschicken (Nacharbeit)" -> Text im Feld (`fill 7 "..."`, oder Schnellwahl "+ ...") -> "Zurückschicken" (ohne Text gesperrt). POST status {"status":"PICKUP","note":"..."}; Zimmer bleibt bei derselben Kraft.
+- Zuteilen: Grundriss -> "Mehrere Zimmer wählen" (oder Liste je Zimmermädchen) -> Etagen-Karte (nicht den "Etage N"-Knopf, der wählt die ganze Etage!) -> Zimmer antippen -> unten Housekeeper-Knopf = POST /api/rooms/bulk-assign {roomIds, attendantId}. Der Dialog-Knopf "Zuteilung/Speichern" im Zimmerfenster ging bei mir nicht.
+- Krankmeldung: Grundriss -> Chip der Kraft unter "Wer arbeitet heute?" (1 Tipp, POST /api/housekeepers/<id>/absent {"absent":true}, Rücknahme gleicher Chip). Es wird nichts verteilt, Zimmer erscheinen unter "Offen (nicht zugeteilt)".
+- Rush: als Supervisor NICHT gefunden (Zimmerdialog hat keinen Knopf). Rush kommt vom FO als Meldung "Anreise dringend".
+- Gästezugang: Menü "Gästezugang (QR/NFC)" = /supervisor/guest-access; Codes sind für alle Zimmer schon da, "Neu erzeugen" je Zimmer macht den alten ungültig. Gästeanfragen: /supervisor/guest-requests. Service-Liste: /supervisor/service ("Alle aufklappen").
+- Zimmerdialog in Arbeit: im Grundriss nur lesbar, in /supervisor/service mit Knöpfen; "Auf Unrein setzen" bei In Arbeit wirkte nicht (414).
+- Rechte: Level ändern 403 HK_LEVEL_DM_ONLY. Berechtigungssystem blockiert manche `api`-Schreibaufrufe (absent); Oberfläche nutzen.
+- Abnahme-Schleife: `look --suche "wartet seit"` zeigt nur bei Treffer; Eintrag `look --suche "<Zi> wartet"` -> tap -> "Prüfen & freigeben" -> "Schließen". Queue füllt sich ständig nach.
+- Mangel melden (B9) als Supervisor: kein Knopf gefunden (Stand 12:06). Trace-Abteilung "Technik" im /supervisor/service-Dialog braucht 2 Tipps, wirkte nicht.
+- 414 (Late Check-out): Dialog zeigt "Pausiert · Gast im Zimmer", "Auf Unrein setzen" bleibt wirkungslos.
+- DND-Hinweis 12:01 (dringend) kommt bei beiden Sups.
+- Zwei-Tipp-Knöpfe (Trace hinzufügen, Auf Unrein) nur mit `tap2 <nr>`. Zimmerdialog in /supervisor/service erst nach "Alle aufklappen". Technik-Trace geht (201), echter Mangel-melden-Weg fehlt.
+- Chat: /chat -> "# Housekeeping" (Nr. aus look) -> fill Textfeld -> tap Senden. Gast-Mangel: Mängel-Kachel -> Eintrag -> "Zimmer mit Verlauf öffnen"; Foto nicht sichtbar.
+- Zimmerwechsel 518: nur FO-Notiz im Zimmerdialog/Übergabe, keine Freigabe-Funktion.
+## Tag 1, 14:10
+- Umverteilung "Ablehnen": 1 Tipp (Button in /supervisor und /floor-plan), ohne Rückfrage. Fatima im Grundriss-Chip "(aktiv)" = anwesend.
+- Chat-Lesebestätigung: "✓ Gelesen von X von N" nur Zahl, keine Namen.
+- 402 OOO aufheben: /supervisor Hinweis "1 Zimmer werden heute nicht gereinigt" -> "Zimmer 402 öffnen" -> `tap2` "Auf Unrein setzen". Grundriss-Dialog hat keinen Knopf.
+- Zimmer-Notiz schreiben: Grundriss -> "Zimmer suchen…" (Nr. aus look --suche) -> fill Notizfeld -> Senden (POST /api/rooms/<id>/notes). Nach `key Escape` verschieben sich die Nummern; Benachrichtigungs-Panel öffnet sich bei falscher Nummer.
+- Freigabe-Schleife: im Dialog sind [0]=Schließen, [1]=Prüfen & freigeben. Skript im Scratchpad abn.sh.
+- /supervisor Etagenfilter: `choose <Nr> "Etage 4"`, Nr. per look --suche "Alle Etagen" holen; freie Zimmer ohne Anreise erst im Dialog sichtbar ("ERWARTETE ANREISEN").

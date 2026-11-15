@@ -1,0 +1,676 @@
+{"zeit":"2026-11-16 06:31","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 06:31","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Freigabe-Rückstau 17 Zimmer sind rein und warten auf die Prüfung — Freigabe-Rückstau. ✕ Schließen"}}
+{"zeit":"2026-11-16 07:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 07:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Freigabe-Rückstau 17 Zimmer sind rein und warten auf die Prüfung — Freigabe-Rückstau. ✕ Schließen"}}
+{"zeit":"2026-11-16 07:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 07:00","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Etagen Deine Etagen wurden geändert: Etage 1, 2. ✕ Schließen"}}
+{"zeit":"2026-11-16 07:15","befehl":"open","args":["/"],"ms":1919}
+{"zeit":"2026-11-16 07:15","befehl":"open","args":["/planung"],"ms":1975}
+{"zeit":"2026-11-16 07:15","befehl":"open","args":["/floor-plan"],"ms":2030}
+{"zeit":"2026-11-16 07:15","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-16 07:15","befehl":"tap","args":["27"],"ms":797}
+{"zeit":"2026-11-16 07:15","befehl":"tap","args":["26"],"ms":652}
+{"zeit":"2026-11-16 07:15","befehl":"tap","args":["29"],"ms":665}
+{"zeit":"2026-11-16 07:15","befehl":"look","args":["--suche","102"],"ms":176}
+{"zeit":"2026-11-16 07:15","befehl":"tap","args":["102"],"ms":634}
+{"zeit":"2026-11-16 07:15","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-16 07:15","befehl":"tap","args":["31"],"ms":653}
+{"zeit":"2026-11-16 07:15","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-16 07:15","befehl":"choose","args":["7","Maria Silva"],"ms":340}
+{"zeit":"2026-11-16 07:15","befehl":"tap","args":["8"],"ms":617}
+{"zeit":"2026-11-16 07:15","befehl":"tap","args":["8"],"ms":611}
+{"zeit":"2026-11-16 07:15","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 07:15","api":"GET /api/housekeepers","status":200}
+{"zeit":"2026-11-16 07:15","befehl":"api","args":["GET","/api/housekeepers"],"ms":32}
+{"zeit":"2026-11-16 07:16","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 07:16","befehl":"net","args":["6"],"ms":0}
+{"zeit":"2026-11-16 07:16","befehl":"shot","args":["sup1-102"],"ms":790}
+{"zeit":"2026-11-16 07:16","befehl":"tap","args":["Speichern"],"ms":686}
+{"zeit":"2026-11-16 07:16","befehl":"net","args":["5"],"ms":0}
+{"zeit":"2026-11-16 07:16","befehl":"tap","args":["Schließen"],"ms":674}
+{"zeit":"2026-11-16 07:16","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-16 07:16","befehl":"tap","args":["28"],"ms":641}
+{"zeit":"2026-11-16 07:16","befehl":"tap","args":["31"],"ms":625}
+{"zeit":"2026-11-16 07:16","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 07:16","befehl":"look","args":["--suche","102"],"ms":179}
+{"zeit":"2026-11-16 07:16","befehl":"tap","args":["46"],"ms":635}
+{"zeit":"2026-11-16 07:16","befehl":"tap","args":["Maria Silva"],"ms":650}
+{"zeit":"2026-11-16 07:16","api":"GET /api/housekeepers","status":200}
+{"zeit":"2026-11-16 07:16","befehl":"api","args":["GET","/api/housekeepers"],"ms":23}
+{"zeit":"2026-11-16 07:16","befehl":"look","args":[],"ms":172}
+{"zeit":"2026-11-16 07:16","befehl":"open","args":["/floor-plan"],"ms":1979}
+{"zeit":"2026-11-16 07:16","befehl":"look","args":["--suche","Maria"],"ms":174}
+{"zeit":"2026-11-16 07:16","befehl":"tap","args":["69"],"ms":707}
+{"zeit":"2026-11-16 07:17","befehl":"look","args":["--suche","Maria"],"ms":165}
+{"zeit":"2026-11-16 07:17","befehl":"tap","args":["Mehrere Zimmer wählen"],"ms":664}
+{"zeit":"2026-11-16 07:17","befehl":"look","args":["--suche","102,"],"ms":163}
+{"zeit":"2026-11-16 07:17","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-16 07:17","befehl":"tap","args":["44"],"ms":669}
+{"zeit":"2026-11-16 07:17","befehl":"look","args":["--suche","102, "],"ms":170}
+{"zeit":"2026-11-16 07:17","befehl":"tap","args":["46"],"ms":632}
+{"zeit":"2026-11-16 07:17","befehl":"look","args":[],"ms":178}
+{"zeit":"2026-11-16 07:17","befehl":"tap","args":["40"],"ms":708}
+{"zeit":"2026-11-16 07:17","befehl":"open","args":["/floor-plan"],"ms":1900}
+{"zeit":"2026-11-16 07:17","befehl":"look","args":["--suche","HEUTE FÄLLIGER"],"ms":166}
+{"zeit":"2026-11-16 07:17","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-16 07:17","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-16 07:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 07:30","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Freigabe-Rückstau 17 Zimmer sind rein und warten auf die Prüfung — Freigabe-Rückstau. ✕ Schließen"}}
+{"zeit":"2026-11-16 07:30","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 07:30","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Tagesplan Tagesplan bestätigt: 128 von 128 Zimmern an 8 Kräfte verteilt, 0 noch offen. ✕ Schließen"}}
+{"zeit":"2026-11-16 08:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 08:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Freigabe-Rückstau 17 Zimmer sind rein und warten auf die Prüfung — Freigabe-Rückstau. ✕ Schließen"}}
+{"zeit":"2026-11-16 08:01","befehl":"inbox","args":[],"ms":1}
+{"zeit":"2026-11-16 08:01","befehl":"open","args":["/floor-plan"],"ms":2006}
+{"zeit":"2026-11-16 08:01","befehl":"tap","args":["10 Hinweise"],"ms":843}
+{"zeit":"2026-11-16 08:01","befehl":"tap","args":["Liste je Zimmermädchen"],"ms":840}
+{"zeit":"2026-11-16 08:01","befehl":"look","args":["--mehr"],"ms":183}
+{"zeit":"2026-11-16 08:01","befehl":"look","args":["--suche","429"],"ms":169}
+{"zeit":"2026-11-16 08:02","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 08:02","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Hausmann-Aufgabe erledigt Zimmer 119 (Etage 1): Hausmann-Aufgabe erledigt. ✕ Schließen"}}
+{"zeit":"2026-11-16 08:02","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 08:02","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Hausmann-Aufgabe erledigt Zimmer 119 (Etage 1): Hausmann-Aufgabe erledigt. ✕ Schließen"}}
+{"zeit":"2026-11-16 08:03","befehl":"open","args":["/supervisor"],"ms":2309}
+{"zeit":"2026-11-16 08:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":846}
+{"zeit":"2026-11-16 08:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":689}
+{"zeit":"2026-11-16 08:03","befehl":"look","args":["--suche","Anreise"],"ms":164}
+{"zeit":"2026-11-16 09:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 09:00","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Hausmann-Aufgabe erledigt Zimmer 205 (Etage 2): Hausmann-Aufgabe erledigt. ✕ Schließen"}}
+{"zeit":"2026-11-16 09:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 09:00","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Hausmann-Aufgabe erledigt Zimmer 132 (Etage 1): Hausmann-Aufgabe erledigt. ✕ Schließen"}}
+{"zeit":"2026-11-16 09:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 09:00","befehl":"open","args":["/floor-plan"],"ms":2497}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":["--suche","Fatima Benali"],"ms":173}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":["--suche","125"],"ms":163}
+{"zeit":"2026-11-16 09:00","befehl":"tap","args":["91"],"ms":688}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-16 09:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 09:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 09:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Freigabe-Rückstau 17 Zimmer sind rein und warten auf die Prüfung — Freigabe-Rückstau. ✕ Schließen"}}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-16 09:00","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["37"],"ms":661}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":[],"ms":180}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":[],"ms":183}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":[],"ms":182}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["41"],"ms":642}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--mehr"],"ms":175}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--mehr"],"ms":162}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["Schließen"],"ms":766}
+{"zeit":"2026-11-16 09:01","befehl":"open","args":["/floor-plan"],"ms":2025}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--mehr"],"ms":178}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["Liste je Zimmermädchen"],"ms":820}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--mehr"],"ms":176}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--suche","125"],"ms":168}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["Mehrere Zimmer wählen"],"fehler":"Nichts Sichtbares mit „Mehrere Zimmer wählen“ gefunden."}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":[],"ms":183}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":[],"ms":190}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":["--mehr"],"ms":176}
+{"zeit":"2026-11-16 09:01","befehl":"look","args":[],"ms":179}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["155"],"ms":691}
+{"zeit":"2026-11-16 09:01","befehl":"tap","args":["158"],"ms":625}
+{"zeit":"2026-11-16 09:02","befehl":"tap","args":["160"],"ms":615}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":[],"ms":175}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":[],"ms":177}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-16 09:02","befehl":"open","args":["/floor-plan"],"ms":2045}
+{"zeit":"2026-11-16 09:02","befehl":"tap","args":["Mehrere Zimmer wählen"],"ms":796}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":["--mehr"],"ms":176}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":["--suche","5 Turn"],"ms":175}
+{"zeit":"2026-11-16 09:02","befehl":"tap","args":["55"],"ms":688}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":[],"ms":183}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":[],"ms":171}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":["--suche","204,"],"ms":180}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":["--suche","207,"],"ms":167}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":["--suche","218,"],"ms":169}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":["--suche","221,"],"ms":169}
+{"zeit":"2026-11-16 09:02","befehl":"tap","args":["62"],"ms":628}
+{"zeit":"2026-11-16 09:02","befehl":"tap","args":["75"],"ms":644}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":[],"ms":176}
+{"zeit":"2026-11-16 09:02","befehl":"tap","args":["46"],"ms":708}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":[],"ms":182}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":["--suche","207,"],"ms":182}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":["--suche","2 5 Turn"],"ms":175}
+{"zeit":"2026-11-16 09:02","befehl":"tap","args":["65"],"ms":660}
+{"zeit":"2026-11-16 09:02","befehl":"look","args":["--suche","221,"],"ms":175}
+{"zeit":"2026-11-16 09:02","befehl":"tap","args":["78"],"ms":673}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-16 09:03","befehl":"tap","args":["48"],"ms":701}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":["--suche","126,"],"ms":173}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":["--suche","125,"],"ms":169}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":["--suche","219,"],"ms":175}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":["--suche","223,"],"ms":171}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":["--suche","236,"],"ms":173}
+{"zeit":"2026-11-16 09:03","befehl":"tap","args":["76"],"ms":654}
+{"zeit":"2026-11-16 09:03","befehl":"tap","args":["80"],"ms":642}
+{"zeit":"2026-11-16 09:03","befehl":"tap","args":["93"],"ms":642}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":[],"ms":179}
+{"zeit":"2026-11-16 09:03","befehl":"tap","args":["47"],"ms":678}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":["--suche","1 3 Turn"],"ms":182}
+{"zeit":"2026-11-16 09:03","befehl":"tap","args":["51"],"ms":671}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":["--suche","125"],"ms":176}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":["--suche","126"],"ms":176}
+{"zeit":"2026-11-16 09:03","befehl":"tap","args":["75"],"ms":646}
+{"zeit":"2026-11-16 09:03","befehl":"look","args":[],"ms":181}
+{"zeit":"2026-11-16 09:03","befehl":"tap","args":["46"],"ms":673}
+{"zeit":"2026-11-16 09:03","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 09:04","befehl":"open","args":["/supervisor"],"ms":1918}
+{"zeit":"2026-11-16 09:04","befehl":"tap","args":["In Arbeit"],"ms":869}
+{"zeit":"2026-11-16 09:05","befehl":"open","args":["/supervisor"],"ms":1982}
+{"zeit":"2026-11-16 09:05","befehl":"look","args":["--suche","wartet seit"],"ms":172}
+{"zeit":"2026-11-16 09:05","befehl":"tap","args":["26"],"ms":762}
+{"zeit":"2026-11-16 09:05","befehl":"tap","args":["1"],"ms":667}
+{"zeit":"2026-11-16 09:05","befehl":"tap","args":["Schließen"],"ms":729}
+{"zeit":"2026-11-16 09:05","befehl":"look","args":["--suche","wartet seit"],"ms":163}
+{"zeit":"2026-11-16 09:05","befehl":"tap","args":["26"],"ms":638}
+{"zeit":"2026-11-16 09:05","befehl":"tap","args":["1"],"ms":648}
+{"zeit":"2026-11-16 09:06","befehl":"tap","args":["Schließen"],"ms":725}
+{"zeit":"2026-11-16 10:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Freigabe-Rückstau 20 Zimmer sind rein und warten auf die Prüfung — Freigabe-Rückstau. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 10:00","befehl":"open","args":["/supervisor"],"ms":3048}
+{"zeit":"2026-11-16 10:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 10:00","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Gästewunsch Zimmer 114: Gast wünscht Bitte nicht stören — Bis auf Weiteres. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:00","befehl":"tap","args":["Benachrichtigungen"],"ms":927}
+{"zeit":"2026-11-16 10:01","befehl":"look","args":["--mehr"],"ms":164}
+{"zeit":"2026-11-16 10:01","befehl":"open","args":["/supervisor"],"ms":2323}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Gästewunsch Zimmer 136: Gast wünscht Reinigung — später heute, 13:00 Uhr. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:01","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-16 10:01","befehl":"look","args":["--suche","104"],"ms":169}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Hausmann-Aufgabe erledigt Zimmer 234 (Etage 2): Hausmann-Aufgabe erledigt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Hausmann-Aufgabe erledigt Zimmer 234 (Etage 2): Hausmann-Aufgabe erledigt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Hausmann-Aufgabe erledigt Zimmer 122 (Etage 1): Hausmann-Aufgabe erledigt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Gästewunsch Zimmer 136: Gast wünscht Reinigung — später heute, 13:00 Uhr. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Gästewunsch Zimmer 328: Gast wünscht Reinigung — Sofort. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 105 (Etage 1): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:01","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 118 (Etage 1): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:01","befehl":"open","args":["/supervisor"],"ms":2124}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":["--suche","wartet seit"],"ms":161}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 130 (Etage 1): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 132 (Etage 1): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["35"],"ms":777}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Zurückschicken (Nacharbeit)"],"ms":1181}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 134 (Etage 1): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 201 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 207 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 208 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 209 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["9"],"ms":5582}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 210 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","befehl":"fill","args":["7","Haare im Bad, Minibar nicht aufgefüllt"],"ms":306}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":[],"ms":174}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 212 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Zurückschicken"],"ms":1284}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 216 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 221 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 226 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Schließen"],"ms":850}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 228 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":["--suche","206 wartet"],"ms":180}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 229 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 231 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 234 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["71"],"ms":1087}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Zurückschicken (Nacharbeit)"],"ms":777}
+{"zeit":"2026-11-16 10:02","befehl":"fill","args":["7","Bett nicht bezogen"],"ms":240}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Zurückschicken"],"ms":773}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Schließen"],"ms":751}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":["--suche","Alle freigeben"],"ms":167}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":["--suche","Nacharbeit"],"ms":167}
+{"zeit":"2026-11-16 10:02","befehl":"open","args":["/floor-plan"],"ms":2089}
+{"zeit":"2026-11-16 10:02","befehl":"tap","args":["Mehrere Zimmer wählen"],"ms":849}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":["--suche","111,"],"ms":168}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":["--suche","206,"],"ms":165}
+{"zeit":"2026-11-16 10:02","befehl":"look","args":["--suche","Etage 1"],"ms":178}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 10:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Anreise dringend Zimmer 118 (Etage 1): sofort gebraucht — bitte zuerst fertig machen und freigeben. ✕ Schließen"}}
+{"zeit":"2026-11-16 10:03","befehl":"open","args":["/floor-plan"],"ms":2235}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--suche","1 3 Turn"],"ms":177}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["36"],"ms":756}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--suche","111,"],"ms":175}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--suche","2 5 Turn"],"ms":168}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["101"],"ms":670}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--suche","206,"],"ms":167}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--suche","125,"],"ms":168}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--mehr"],"ms":168}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--mehr"],"ms":184}
+{"zeit":"2026-11-16 10:03","befehl":"open","args":["/supervisor"],"ms":1935}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--suche","wartet seit"],"ms":167}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["26"],"ms":747}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":722}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["Schließen"],"ms":731}
+{"zeit":"2026-11-16 10:03","befehl":"open","args":["/supervisor"],"ms":2114}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--suche","wartet seit"],"ms":176}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["26"],"ms":731}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":731}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["Schließen"],"ms":693}
+{"zeit":"2026-11-16 10:03","befehl":"open","args":["/supervisor"],"ms":2105}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--suche","wartet seit"],"ms":173}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["26"],"ms":718}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":1058}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["Schließen"],"ms":730}
+{"zeit":"2026-11-16 10:03","befehl":"open","args":["/supervisor"],"ms":1974}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--suche","wartet seit"],"ms":177}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["26"],"ms":741}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":735}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["Schließen"],"ms":712}
+{"zeit":"2026-11-16 10:03","befehl":"open","args":["/supervisor"],"ms":2141}
+{"zeit":"2026-11-16 10:03","befehl":"look","args":["--suche","wartet seit"],"ms":169}
+{"zeit":"2026-11-16 10:03","befehl":"tap","args":["26"],"ms":739}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":761}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Schließen"],"ms":736}
+{"zeit":"2026-11-16 10:04","befehl":"open","args":["/supervisor"],"ms":1945}
+{"zeit":"2026-11-16 10:04","befehl":"look","args":["--suche","wartet seit"],"ms":172}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["26"],"ms":729}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":769}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Schließen"],"ms":721}
+{"zeit":"2026-11-16 10:04","befehl":"open","args":["/supervisor"],"ms":2037}
+{"zeit":"2026-11-16 10:04","befehl":"look","args":["--suche","wartet seit"],"ms":174}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["26"],"ms":731}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":748}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Schließen"],"ms":695}
+{"zeit":"2026-11-16 10:04","befehl":"open","args":["/supervisor"],"ms":2124}
+{"zeit":"2026-11-16 10:04","befehl":"look","args":["--suche","wartet seit"],"ms":174}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["26"],"ms":738}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":722}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Schließen"],"ms":694}
+{"zeit":"2026-11-16 10:04","befehl":"open","args":["/supervisor"],"ms":2013}
+{"zeit":"2026-11-16 10:04","befehl":"look","args":["--suche","wartet seit"],"ms":167}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["26"],"ms":744}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":768}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Schließen"],"ms":707}
+{"zeit":"2026-11-16 10:04","befehl":"open","args":["/supervisor"],"ms":2051}
+{"zeit":"2026-11-16 10:04","befehl":"look","args":["--suche","wartet seit"],"ms":165}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["26"],"ms":748}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":740}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Schließen"],"ms":695}
+{"zeit":"2026-11-16 10:04","befehl":"open","args":["/supervisor"],"ms":2016}
+{"zeit":"2026-11-16 10:04","befehl":"look","args":["--suche","wartet seit"],"ms":168}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["26"],"ms":744}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":752}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Schließen"],"ms":691}
+{"zeit":"2026-11-16 10:04","befehl":"open","args":["/supervisor"],"ms":2035}
+{"zeit":"2026-11-16 10:04","befehl":"look","args":["--suche","wartet seit"],"ms":166}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["26"],"ms":713}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":736}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Schließen"],"ms":686}
+{"zeit":"2026-11-16 10:04","befehl":"open","args":["/supervisor"],"ms":1936}
+{"zeit":"2026-11-16 10:04","befehl":"look","args":["--suche","wartet seit"],"ms":164}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["26"],"ms":743}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":729}
+{"zeit":"2026-11-16 10:04","befehl":"tap","args":["Schließen"],"ms":710}
+{"zeit":"2026-11-16 10:04","befehl":"open","args":["/supervisor"],"ms":1980}
+{"zeit":"2026-11-16 10:05","befehl":"look","args":["--suche","wartet seit"],"ms":171}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["26"],"ms":748}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["Prüfen & freigeben"],"ms":728}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["Schließen"],"ms":692}
+{"zeit":"2026-11-16 10:05","befehl":"open","args":["/supervisor"],"ms":1967}
+{"zeit":"2026-11-16 10:05","befehl":"look","args":["--suche","wartet seit"],"ms":173}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["26"],"ms":710}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["Prüfen & freigeben"],"ms":739}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["Schließen"],"ms":703}
+{"zeit":"2026-11-16 10:05","befehl":"open","args":["/supervisor"],"ms":1974}
+{"zeit":"2026-11-16 10:05","befehl":"look","args":["--suche","wartet seit"],"ms":173}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["26"],"ms":734}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["Prüfen & freigeben"],"ms":719}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["Schließen"],"ms":685}
+{"zeit":"2026-11-16 10:05","befehl":"open","args":["/supervisor"],"ms":2064}
+{"zeit":"2026-11-16 10:05","befehl":"look","args":["--suche","wartet seit"],"ms":170}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["26"],"ms":719}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["Prüfen & freigeben"],"ms":773}
+{"zeit":"2026-11-16 10:05","befehl":"tap","args":["Schließen"],"ms":695}
+{"zeit":"2026-11-16 10:05","befehl":"open","args":["/supervisor"],"ms":1926}
+{"zeit":"2026-11-16 10:05","befehl":"look","args":["--suche","wartet seit"],"ms":169}
+{"zeit":"2026-11-16 11:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 11:00","befehl":"open","args":["/supervisor"],"ms":1877}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["Benachrichtigungen"],"ms":883}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 235 (Etage 2): Gast ausgecheckt. ✕ Schließen"}}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["Schließen"],"ms":1194}
+{"zeit":"2026-11-16 11:00","befehl":"open","args":["/floor-plan"],"ms":2744}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 11:00","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Hausmann-Aufgabe erledigt Zimmer 112 (Etage 1): Hausmann-Aufgabe erledigt. ✕ Schließen"}}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["Zimmer suchen…"],"ms":1868}
+{"zeit":"2026-11-16 11:00","befehl":"look","args":[],"ms":174}
+{"zeit":"2026-11-16 11:00","befehl":"fill","args":["13","130"],"ms":391}
+{"zeit":"2026-11-16 11:00","befehl":"look","args":[],"ms":173}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["14"],"ms":814}
+{"zeit":"2026-11-16 11:00","befehl":"look","args":[],"ms":524}
+{"zeit":"2026-11-16 11:00","befehl":"tap","args":["Schließen"],"ms":709}
+{"zeit":"2026-11-16 11:00","befehl":"open","args":["/supervisor/service"],"ms":2387}
+{"zeit":"2026-11-16 11:00","befehl":"look","args":["--mehr"],"ms":161}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Alle aufklappen"],"ms":1411}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":["--suche","130"],"ms":168}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["45"],"ms":628}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":["--mehr"],"ms":164}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":["--mehr"],"ms":179}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Schließen"],"ms":874}
+{"zeit":"2026-11-16 11:01","befehl":"open","args":["/supervisor"],"ms":2593}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":["--suche","Anreisen heute"],"ms":170}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["52"],"ms":722}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":["--suche","130"],"ms":160}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["7"],"ms":600}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Schließen"],"ms":722}
+{"zeit":"2026-11-16 11:01","befehl":"open","args":["/supervisor/guest-requests"],"ms":1827}
+{"zeit":"2026-11-16 11:01","befehl":"open","args":["/supervisor/rooms"],"ms":1386}
+{"zeit":"2026-11-16 11:01","befehl":"open","args":["/rooms"],"ms":1318}
+{"zeit":"2026-11-16 11:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:01","befehl":"open","args":["/planung"],"ms":1950}
+{"zeit":"2026-11-16 11:01","befehl":"open","args":["/supervisor/handover"],"ms":2031}
+{"zeit":"2026-11-16 11:01","befehl":"open","args":["/floor-plan"],"ms":1888}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-16 11:01","befehl":"open","args":["/supervisor/service"],"ms":1895}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Alle aufklappen"],"fehler":"Nichts Sichtbares mit „Alle aufklappen“ gefunden."}
+{"zeit":"2026-11-16 11:01","befehl":"look","args":["--suche","118"],"ms":459}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":["--mehr"],"ms":176}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["36"],"ms":718}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Schließen"],"ms":650}
+{"zeit":"2026-11-16 11:02","befehl":"open","args":["/supervisor"],"ms":2164}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":["--suche","wartet seit"],"ms":165}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":["--mehr"],"ms":168}
+{"zeit":"2026-11-16 11:02","befehl":"open","args":["/supervisor"],"ms":3138}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":["--suche","wartet seit"],"ms":175}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["26"],"ms":766}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Prüfen & freigeben"],"ms":801}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Schließen"],"ms":708}
+{"zeit":"2026-11-16 11:02","befehl":"open","args":["/supervisor"],"ms":2313}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":["--suche","wartet seit"],"ms":168}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["26"],"ms":824}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Prüfen & freigeben"],"ms":749}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Schließen"],"ms":1476}
+{"zeit":"2026-11-16 11:02","befehl":"open","args":["/supervisor"],"ms":2058}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":["--suche","wartet seit"],"ms":167}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["26"],"ms":744}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Prüfen & freigeben"],"ms":856}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Schließen"],"ms":1037}
+{"zeit":"2026-11-16 11:02","befehl":"open","args":["/supervisor"],"ms":2036}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":["--suche","wartet seit"],"ms":173}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["26"],"ms":750}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Prüfen & freigeben"],"ms":1186}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Schließen"],"ms":722}
+{"zeit":"2026-11-16 11:02","befehl":"open","args":["/supervisor"],"ms":2014}
+{"zeit":"2026-11-16 11:03","befehl":"look","args":["--suche","wartet seit"],"ms":169}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["26"],"ms":753}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":746}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["Schließen"],"ms":897}
+{"zeit":"2026-11-16 11:03","befehl":"open","args":["/supervisor"],"ms":1878}
+{"zeit":"2026-11-16 11:03","befehl":"look","args":["--suche","wartet seit"],"ms":179}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["26"],"ms":756}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":737}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["Schließen"],"ms":688}
+{"zeit":"2026-11-16 11:03","befehl":"open","args":["/supervisor"],"ms":2363}
+{"zeit":"2026-11-16 11:03","befehl":"look","args":["--suche","wartet seit"],"ms":165}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["26"],"ms":698}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":734}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["Schließen"],"ms":698}
+{"zeit":"2026-11-16 11:03","befehl":"open","args":["/supervisor"],"ms":2027}
+{"zeit":"2026-11-16 11:03","befehl":"look","args":["--suche","wartet seit"],"ms":168}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["26"],"ms":729}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":714}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["Schließen"],"ms":686}
+{"zeit":"2026-11-16 11:03","befehl":"open","args":["/supervisor"],"ms":2125}
+{"zeit":"2026-11-16 11:03","befehl":"look","args":["--suche","wartet seit"],"ms":173}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["26"],"ms":838}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["Prüfen & freigeben"],"ms":751}
+{"zeit":"2026-11-16 11:03","befehl":"tap","args":["Schließen"],"ms":733}
+{"zeit":"2026-11-16 11:03","befehl":"open","args":["/supervisor"],"ms":1943}
+{"zeit":"2026-11-16 11:03","befehl":"look","args":["--suche","wartet seit"],"ms":172}
+{"zeit":"2026-11-16 16:15","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 11:15","befehl":"reload","args":[],"ms":2156}
+{"zeit":"2026-11-16 11:15","befehl":"open","args":["/supervisor"],"ms":1774}
+{"zeit":"2026-11-16 11:15","befehl":"look","args":["--suche","wartet seit"],"ms":176}
+{"zeit":"2026-11-16 11:15","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-16 11:15","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 11:17","befehl":"open","args":["/supervisor"],"ms":2008}
+{"zeit":"2026-11-16 11:17","befehl":"tap","args":["Wäschewechsel fällig"],"ms":751}
+{"zeit":"2026-11-16 11:17","befehl":"tap","args":["Schließen"],"ms":613}
+{"zeit":"2026-11-16 11:17","befehl":"open","args":["/floor-plan"],"ms":1835}
+{"zeit":"2026-11-16 11:17","befehl":"tap","args":["Zimmer suchen…"],"ms":677}
+{"zeit":"2026-11-16 11:17","befehl":"fill","args":["13","114"],"ms":237}
+{"zeit":"2026-11-16 11:17","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 11:17","befehl":"tap","args":["14"],"ms":598}
+{"zeit":"2026-11-16 11:17","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-16 11:17","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 11:17","befehl":"tap","args":["Schließen"],"ms":613}
+{"zeit":"2026-11-16 12:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 12:01","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend DND-Erinnerung Zimmer 114 (Etage 1): Bitte nicht stören — nicht gereinigt, Karte ans Zimmer hängen. ✕ Schließen"}}
+{"zeit":"2026-11-16 12:03","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 12:03","befehl":"open","args":["/supervisor"],"ms":1803}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":["--suche","wartet seit"],"ms":167}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-16 12:03","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 12:03","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Freigabe-Rückstau 9 Zimmer sind rein und warten auf die Prüfung — Freigabe-Rückstau. ✕ Schließen"}}
+{"zeit":"2026-11-16 12:04","befehl":"open","args":["/supervisor"],"ms":1632}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":[],"ms":175}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--suche","wartet seit"],"ms":169}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["26"],"ms":632}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":671}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Schließen"],"ms":643}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--suche","wartet seit"],"ms":159}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["26"],"ms":716}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":644}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Schließen"],"ms":671}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--suche","wartet seit"],"ms":162}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["26"],"ms":626}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":619}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Schließen"],"ms":628}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--suche","wartet seit"],"ms":160}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["26"],"ms":623}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":640}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Schließen"],"ms":665}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--suche","wartet seit"],"ms":165}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["26"],"ms":610}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Prüfen & freigeben"],"ms":650}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Schließen"],"ms":616}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--suche","wartet seit"],"ms":157}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-16 12:04","befehl":"open","args":["/floor-plan"],"ms":1984}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--suche","Zimmer suchen"],"ms":173}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["12"],"ms":641}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-16 12:04","befehl":"fill","args":["13","101"],"ms":224}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":[],"ms":175}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["14"],"ms":594}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["Schließen"],"ms":632}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/supervisor"],"ms":1596}
+{"zeit":"2026-11-16 12:05","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["Menü"],"fehler":"Nichts Sichtbares mit „Menü“ gefunden."}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["19"],"ms":641}
+{"zeit":"2026-11-16 12:05","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/supervisor/service"],"ms":1483}
+{"zeit":"2026-11-16 12:05","befehl":"look","args":["--suche","101"],"ms":174}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["26"],"ms":635}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/supervisor/defects"],"ms":1320}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/defects"],"ms":1303}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/maintenance"],"ms":1276}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/supervisor/maintenance"],"ms":1272}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/rooms"],"ms":1286}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/supervisor/rooms"],"ms":1283}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/supervisor"],"ms":1634}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["Zimmer"],"ms":679}
+{"zeit":"2026-11-16 12:05","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["3"],"ms":590}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/supervisor/guest-requests"],"ms":1518}
+{"zeit":"2026-11-16 12:05","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-16 12:05","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 12:05","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Umverteilung Neuer Umverteilungsvorschlag: 4 Zimmer. ✕ Schließen"}}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/supervisor/handover"],"ms":1911}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/supervisor/workdata"],"ms":1519}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/planung"],"ms":1706}
+{"zeit":"2026-11-16 12:05","befehl":"open","args":["/supervisor/service"],"ms":1493}
+{"zeit":"2026-11-16 12:05","befehl":"look","args":["--suche","101"],"ms":165}
+{"zeit":"2026-11-16 12:06","befehl":"tap","args":["26"],"ms":637}
+{"zeit":"2026-11-16 12:06","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-16 12:06","befehl":"fill","args":["9","Nachttischlampe defekt"],"ms":233}
+{"zeit":"2026-11-16 12:06","befehl":"choose","args":["10","Technik"],"ms":336}
+{"zeit":"2026-11-16 12:06","befehl":"tap","args":["Trace hinzufügen"],"ms":615}
+{"zeit":"2026-11-16 12:06","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-16 12:06","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 12:06","befehl":"look","args":[],"ms":171}
+{"zeit":"2026-11-16 12:06","befehl":"tap","args":["11"],"ms":589}
+{"zeit":"2026-11-16 12:06","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-16 12:06","befehl":"tap","args":["11"],"ms":588}
+{"zeit":"2026-11-16 12:06","befehl":"tap","args":["Schließen"],"ms":607}
+{"zeit":"2026-11-16 12:06","befehl":"open","args":["/supervisor"],"ms":1609}
+{"zeit":"2026-11-16 12:06","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-16 12:06","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 12:06","befehl":"net","args":["6"],"ms":0}
+{"zeit":"2026-11-16 13:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 13:01","befehl":"open","args":["/"],"ms":1831}
+{"zeit":"2026-11-16 13:01","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 13:01","befehl":"open","args":["/supervisor/service"],"ms":1517}
+{"zeit":"2026-11-16 13:01","befehl":"look","args":["--suche","101"],"ms":164}
+{"zeit":"2026-11-16 13:01","befehl":"tap","args":[],"fehler":"Cannot read properties of undefined (reading 'unicode')"}
+{"zeit":"2026-11-16 13:01","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-16 13:01","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-16 13:01","befehl":"look","args":["--suche","101"],"ms":170}
+{"zeit":"2026-11-16 13:01","befehl":"tap","args":["Alle aufklappen"],"ms":701}
+{"zeit":"2026-11-16 13:01","befehl":"look","args":["--suche","101"],"ms":174}
+{"zeit":"2026-11-16 13:01","befehl":"tap","args":["26"],"ms":593}
+{"zeit":"2026-11-16 13:01","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-16 13:01","befehl":"fill","args":["9","Nachttischlampe defekt"],"ms":233}
+{"zeit":"2026-11-16 13:01","befehl":"choose","args":["10","Technik"],"ms":320}
+{"zeit":"2026-11-16 13:01","befehl":"tap2","args":["11"],"ms":1036}
+{"zeit":"2026-11-16 13:01","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":["--mehr"],"ms":160}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["Schließen"],"ms":622}
+{"zeit":"2026-11-16 13:02","befehl":"open","args":["/supervisor"],"ms":1699}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["Mängel 0"],"ms":665}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-16 13:02","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 13:02","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Technik-Auftrag erledigt Technik-Auftrag in Zimmer 402 (Sanitär) erledigt. Reinigung kann weitergehen. ✕ Schließen"}}
+{"zeit":"2026-11-16 13:02","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 13:02","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Technik-Auftrag erledigt Technik-Auftrag in Zimmer 402 (Sanitär) erledigt. Reinigung kann weitergehen. ✕ Schließen"}}
+{"zeit":"2026-11-16 13:03","befehl":"open","args":["/supervisor/service"],"ms":1611}
+{"zeit":"2026-11-16 13:03","befehl":"tap","args":["Alle aufklappen"],"fehler":"Nichts Sichtbares mit „Alle aufklappen“ gefunden."}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":["--suche","130"],"ms":166}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":["--suche","In Arbeit seit"],"ms":163}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":["--suche","noch ca"],"ms":168}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":["--suche","Min"],"ms":171}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":["--suche","seit 1"],"ms":165}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":["--mehr"],"ms":168}
+{"zeit":"2026-11-16 13:03","befehl":"open","args":["/supervisor"],"ms":1681}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-16 13:03","befehl":"choose","args":["In Arbeit"],"fehler":"elementHandle.selectOption: Error: Element is not a <select> element\nCall log:\n\u001b[2m  - attempting select option action\u001b[22m\n\u001b[2m    - waiting for element to be visible and enabled\u001b[22m\n"}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":["--mehr"],"ms":160}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":[],"ms":165}
+{"zeit":"2026-11-16 13:03","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 13:03","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Hausmann-Aufgabe erledigt Zimmer 130 (Etage 1): Hausmann-Aufgabe erledigt. ✕ Schließen"}}
+{"zeit":"2026-11-16 13:03","befehl":"tap","args":["In Arbeit 3"],"ms":628}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":["--mehr"],"ms":163}
+{"zeit":"2026-11-16 13:03","befehl":"look","args":[],"ms":174}
+{"zeit":"2026-11-16 13:03","befehl":"tap","args":["27"],"ms":605}
+{"zeit":"2026-11-16 13:04","befehl":"tap","args":["38"],"ms":614}
+{"zeit":"2026-11-16 13:04","befehl":"tap","args":["Schließen"],"ms":654}
+{"zeit":"2026-11-16 13:04","befehl":"open","args":["/supervisor/service"],"ms":1523}
+{"zeit":"2026-11-16 13:04","befehl":"tap","args":["Alle aufklappen"],"fehler":"Nichts Sichtbares mit „Alle aufklappen“ gefunden."}
+{"zeit":"2026-11-16 13:04","befehl":"look","args":["--suche","207"],"ms":170}
+{"zeit":"2026-11-16 13:04","befehl":"look","args":["--suche","212"],"ms":168}
+{"zeit":"2026-11-16 13:04","befehl":"open","args":["/chat"],"ms":1514}
+{"zeit":"2026-11-16 13:04","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-16 13:04","befehl":"tap","args":["Verstanden"],"ms":641}
+{"zeit":"2026-11-16 13:04","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-16 13:04","befehl":"tap","args":["17"],"ms":595}
+{"zeit":"2026-11-16 13:04","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-16 13:04","befehl":"fill","args":["23","Bitte Wäschewagen bis 16:15 zurück in den Office-Raum"],"ms":233}
+{"zeit":"2026-11-16 13:04","befehl":"tap","args":["Senden"],"ms":600}
+{"zeit":"2026-11-16 13:05","befehl":"open","args":["/supervisor"],"ms":1614}
+{"zeit":"2026-11-16 13:05","befehl":"look","args":["--suche","wartet seit"],"ms":170}
+{"zeit":"2026-11-16 13:05","befehl":"look","args":[],"ms":172}
+{"zeit":"2026-11-16 14:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 14:01","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Umverteilung Neuer Umverteilungsvorschlag: 4 Zimmer. ✕ Schließen"}}
+{"zeit":"2026-11-16 14:11","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 14:11","befehl":"open","args":["/"],"ms":2337}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":["--suche","Ablehnen"],"ms":169}
+{"zeit":"2026-11-16 14:11","befehl":"open","args":["/floor-plan"],"ms":2054}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":["--suche","Fatima"],"ms":174}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":["--suche","Ablehnen"],"ms":178}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":["--suche","Fatima Benali"],"ms":172}
+{"zeit":"2026-11-16 14:11","befehl":"tap","args":["19"],"ms":722}
+{"zeit":"2026-11-16 14:11","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 14:11","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Maria Silva Verstanden ✕ Schließen"}}
+{"zeit":"2026-11-16 14:11","befehl":"open","args":["/chat"],"ms":1783}
+{"zeit":"2026-11-16 14:11","befehl":"tap","args":["1"],"ms":707}
+{"zeit":"2026-11-16 14:11","befehl":"tap","args":["17"],"ms":654}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":["--suche","Gelesen"],"ms":164}
+{"zeit":"2026-11-16 14:11","befehl":"tap","args":["✓ Gelesen von 1 von 13"],"ms":692}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":["--suche","Gelesen von"],"ms":174}
+{"zeit":"2026-11-16 14:12","befehl":"open","args":["/supervisor"],"ms":1907}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":["--suche","wartet"],"ms":166}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":["--suche","prüfen"],"ms":171}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":["--suche","402"],"ms":158}
+{"zeit":"2026-11-16 14:12","befehl":"choose","args":["73","Rein · zu prüfen"],"ms":405}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":["--mehr"],"ms":180}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":["--suche","Rein"],"ms":161}
+{"zeit":"2026-11-16 14:14","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 14:14","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Freigabe-Rückstau 7 Zimmer sind rein und warten auf die Prüfung — Freigabe-Rückstau. ✕ Schließen"}}
+{"zeit":"2026-11-16 14:15","befehl":"open","args":["/supervisor"],"ms":1828}
+{"zeit":"2026-11-16 14:15","befehl":"look","args":["--suche","wartet seit"],"ms":166}
+{"zeit":"2026-11-16 14:15","befehl":"tap","args":["26"],"ms":754}
+{"zeit":"2026-11-16 14:15","befehl":"tap","args":["1"],"ms":631}
+{"zeit":"2026-11-16 14:15","befehl":"tap","args":["0"],"ms":619}
+{"zeit":"2026-11-16 14:15","befehl":"look","args":["--suche","wartet seit"],"ms":179}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["26"],"ms":624}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["1"],"ms":678}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","Schließen"],"ms":163}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["0"],"ms":646}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","wartet seit"],"ms":167}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["26"],"ms":611}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["1"],"ms":619}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","Schließen"],"ms":156}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["0"],"ms":638}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","wartet seit"],"ms":160}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["26"],"ms":641}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["1"],"ms":625}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","Schließen"],"ms":160}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["0"],"ms":607}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","wartet seit"],"ms":164}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["26"],"ms":610}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["1"],"ms":611}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","Schließen"],"ms":163}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["0"],"ms":655}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","wartet seit"],"ms":167}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["26"],"ms":617}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["1"],"ms":641}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","Schließen"],"ms":162}
+{"zeit":"2026-11-16 14:16","befehl":"tap","args":["0"],"ms":611}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","wartet seit"],"ms":161}
+{"zeit":"2026-11-16 14:16","befehl":"look","args":["--suche","Freigabe-Warteschlange"],"ms":170}
+{"zeit":"2026-11-16 16:30","befehl":"open","args":["/supervisor/handover"],"ms":1745}
+{"zeit":"2026-11-16 16:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-16 16:30","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Anreise gefährdet Zimmer 323: Gast kommt in 5 Min, Zimmer ist aber „Unrein“, nicht freigegeben. ✕ Schließen"}}
+{"zeit":"2026-11-16 16:30","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Anreise gefährdet Zimmer 534: Gast kommt in 25 Min, Zimmer ist aber „In Arbeit“, nicht freigegeben. ✕ Schließen"}}

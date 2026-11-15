@@ -1,0 +1,60 @@
+{"zeit":"2026-11-16 08:03","befehl":"open","args":["/"],"ms":2105}
+{"zeit":"2026-11-16 08:03","api":"GET /api/rooms?q=105","status":200}
+{"zeit":"2026-11-16 08:03","befehl":"api","args":["GET","/api/rooms?q=105"],"ms":46}
+{"zeit":"2026-11-16 08:03","api":"POST /api/rooms/cmwgo9rx8000m09rw5fh1cdsz/status","status":403,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-16 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9rx8000m09rw5fh1cdsz/status","{\"status\":\"IN_PROGRESS\"}"],"ms":35}
+{"zeit":"2026-11-16 08:03","api":"POST /api/rooms/cmwgo9rx8000m09rw5fh1cdsz/checkout","status":403,"gesendet":{}}
+{"zeit":"2026-11-16 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9rx8000m09rw5fh1cdsz/checkout","{}"],"ms":22}
+{"zeit":"2026-11-16 08:03","api":"POST /api/rooms/cmwgo9rx8000m09rw5fh1cdsz/assign","status":403,"gesendet":{"userId":"cmwgo9rrm000009rwt5eeyk79"}}
+{"zeit":"2026-11-16 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9rx8000m09rw5fh1cdsz/assign","{\"userId\":\"cmwgo9rrm000009rwt5eeyk79\"}"],"ms":24}
+{"zeit":"2026-11-16 08:03","api":"GET /api/uploads/x.png","status":403}
+{"zeit":"2026-11-16 08:03","befehl":"api","args":["GET","/api/uploads/x.png"],"ms":19}
+{"zeit":"2026-11-16 08:03","api":"GET /api/arrivals","status":200}
+{"zeit":"2026-11-16 08:03","befehl":"api","args":["GET","/api/arrivals"],"ms":22}
+{"zeit":"2026-11-16 08:03","api":"PATCH /api/arrivals/cmwgowkt5012h09bcic2wvl27","status":403,"gesendet":{"neededNow":true}}
+{"zeit":"2026-11-16 08:03","befehl":"api","args":["PATCH","/api/arrivals/cmwgowkt5012h09bcic2wvl27","{\"neededNow\":true}"],"ms":27}
+{"zeit":"2026-11-16 08:03","api":"PATCH /api/rooms/cmwgo9rx8000m09rw5fh1cdsz/late-checkout","status":403,"gesendet":{"time":"14:00"}}
+{"zeit":"2026-11-16 08:03","befehl":"api","args":["PATCH","/api/rooms/cmwgo9rx8000m09rw5fh1cdsz/late-checkout","{\"time\":\"14:00\"}"],"ms":18}
+{"zeit":"2026-11-16 08:03","api":"GET /api/arrivals","status":200}
+{"zeit":"2026-11-16 08:03","befehl":"api","args":["GET","/api/arrivals"],"ms":21}
+{"zeit":"2026-11-16 08:03","api":"GET /api/excursions","status":200}
+{"zeit":"2026-11-16 08:03","befehl":"api","args":["GET","/api/excursions"],"ms":18}
+{"zeit":"2026-11-16 08:03","befehl":"tap","args":["10"],"ms":716}
+{"zeit":"2026-11-16 08:03","befehl":"key","args":["Escape"],"ms":323}
+{"zeit":"2026-11-16 08:03","befehl":"tap","args":["2"],"ms":626}
+{"zeit":"2026-11-16 11:01","befehl":"open","args":["/chat"],"ms":2061}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["Verstanden"],"ms":735}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["11"],"ms":619}
+{"zeit":"2026-11-16 11:01","befehl":"tap","args":["1"],"ms":632}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":[],"ms":171}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":[],"ms":156}
+{"zeit":"2026-11-16 11:02","befehl":"fill","args":["14","Gast aus #136 ist heute bis 18:00 außer Haus (Ausflug) - Zimmer kann in dieser Zeit gereinigt werden."],"ms":241}
+{"zeit":"2026-11-16 11:02","befehl":"tap","args":["Senden"],"ms":609}
+{"zeit":"2026-11-16 11:02","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-16 11:02","api":"GET /api/chat/channels","status":200}
+{"zeit":"2026-11-16 11:02","befehl":"api","args":["GET","/api/chat/channels"],"ms":49}
+{"zeit":"2026-11-16 13:01","befehl":"open","args":["/"],"ms":1735}
+{"zeit":"2026-11-16 13:01","befehl":"tap","args":["Gast-Ausflug erfassen"],"ms":656}
+{"zeit":"2026-11-16 13:01","befehl":"fill","args":["1","136"],"ms":220}
+{"zeit":"2026-11-16 13:01","befehl":"fill","args":["3","14:00"],"ms":226}
+{"zeit":"2026-11-16 13:01","befehl":"fill","args":["4","18:00"],"ms":224}
+{"zeit":"2026-11-16 13:01","befehl":"fill","args":["5","Potsdam-Tour"],"ms":233}
+{"zeit":"2026-11-16 13:01","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-16 13:01","befehl":"tap","args":["7"],"ms":595}
+{"zeit":"2026-11-16 13:01","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-16 13:01","api":"GET /api/rooms?q=402","status":200}
+{"zeit":"2026-11-16 13:01","befehl":"api","args":["GET","/api/rooms?q=402"],"ms":21}
+{"zeit":"2026-11-16 13:01","api":"GET /api/defects","status":404}
+{"zeit":"2026-11-16 13:01","befehl":"api","args":["GET","/api/defects"],"ms":14}
+{"zeit":"2026-11-16 13:01","api":"GET /api/chat/channels","status":200}
+{"zeit":"2026-11-16 13:01","befehl":"api","args":["GET","/api/chat/channels"],"ms":17}
+{"zeit":"2026-11-16 13:02","api":"GET /api/rooms?q=402","status":200}
+{"zeit":"2026-11-16 13:02","befehl":"api","args":["GET","/api/rooms?q=402"],"ms":20}
+{"zeit":"2026-11-16 13:02","api":"GET /api/rooms?q=136","status":200}
+{"zeit":"2026-11-16 13:02","befehl":"api","args":["GET","/api/rooms?q=136"],"ms":15}
+{"zeit":"2026-11-16 13:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 13:02","befehl":"open","args":["/chat"],"ms":1553}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["Amara Diallo"],"ms":5621}
+{"zeit":"2026-11-16 13:02","befehl":"look","args":[],"ms":174}
+{"zeit":"2026-11-16 13:02","befehl":"tap","args":["11"],"ms":601}

@@ -1,0 +1,118 @@
+{"zeit":"2026-11-16 06:30","befehl":"open","args":["/planung"],"ms":2114}
+{"zeit":"2026-11-16 06:30","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-16 06:30","befehl":"drop","args":["tests/simulation/opera/tag-1/arrivals_16-11-26.pdf","tests/simulation/opera/tag-1/departures_16-11-26.pdf","tests/simulation/opera/tag-1/forecast_16-11-26.pdf","tests/simulation/opera/tag-1/inhouse_16-11-26.pdf","tests/simulation/opera/tag-1/traces_16-11-26.pdf"],"ms":2661}
+{"zeit":"2026-11-16 06:30","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-16 06:30","befehl":"look","args":["--suche","Test"],"ms":163}
+{"zeit":"2026-11-16 06:30","befehl":"tap","args":["160"],"ms":716}
+{"zeit":"2026-11-16 06:30","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-16 06:30","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-16 06:30","befehl":"net","args":["8"],"ms":0}
+{"zeit":"2026-11-16 06:31","befehl":"look","args":["--mehr"],"ms":182}
+{"zeit":"2026-11-16 06:31","api":"GET /api/import/plausibility","status":200}
+{"zeit":"2026-11-16 06:31","befehl":"api","args":["GET","/api/import/plausibility"],"ms":62}
+{"zeit":"2026-11-16 06:31","api":"GET /api/planung/house","status":200}
+{"zeit":"2026-11-16 06:31","befehl":"api","args":["GET","/api/planung/house","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/house.json"],"ms":35}
+{"zeit":"2026-11-16 06:31","befehl":"shot","args":["06-30-planung-fertig"],"ms":1081}
+{"zeit":"2026-11-16 06:31","api":"GET /api/traces","status":404}
+{"zeit":"2026-11-16 06:31","befehl":"api","args":["GET","/api/traces"],"ms":59}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["Weiter: Team"],"ms":728}
+{"zeit":"2026-11-16 07:00","befehl":"look","args":["--suche","Sena"],"ms":176}
+{"zeit":"2026-11-16 07:00","befehl":"look","args":["--suche","Amara"],"ms":167}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["161"],"ms":650}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["Amara Diallo"],"ms":653}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["Weiter: Etagen"],"ms":668}
+{"zeit":"2026-11-16 07:00","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["154"],"ms":634}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["Etage 1"],"ms":654}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["Etage 2"],"ms":677}
+{"zeit":"2026-11-16 07:00","befehl":"look","args":["--mehr"],"ms":175}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["153"],"ms":645}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["Lukas Hoffmann auf Etage 3 einteilen"],"ms":672}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["Lukas Hoffmann auf Etage 4 einteilen"],"ms":677}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["Lukas Hoffmann auf Etage 5 einteilen"],"ms":631}
+{"zeit":"2026-11-16 07:00","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["Weiter: Plan"],"ms":672}
+{"zeit":"2026-11-16 07:00","befehl":"tap","args":["Plan erstellen"],"ms":640}
+{"zeit":"2026-11-16 07:00","befehl":"look","args":["--mehr"],"ms":182}
+{"zeit":"2026-11-16 07:00","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-16 07:01","befehl":"look","args":["--mehr"],"ms":175}
+{"zeit":"2026-11-16 07:01","befehl":"look","args":["--mehr"],"ms":176}
+{"zeit":"2026-11-16 07:01","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-16 07:01","befehl":"net","args":["40"],"ms":0}
+{"zeit":"2026-11-16 07:01","befehl":"tap","args":["Vorschlag bereit"],"ms":683}
+{"zeit":"2026-11-16 07:01","befehl":"look","args":["--mehr"],"ms":164}
+{"zeit":"2026-11-16 07:01","api":"GET /api/planung/team?date=2026-11-16","status":200}
+{"zeit":"2026-11-16 07:01","befehl":"api","args":["GET","/api/planung/team?date=2026-11-16"],"ms":91}
+{"zeit":"2026-11-16 07:01","befehl":"tap","args":["Liste je Zimmermädchen"],"ms":801}
+{"zeit":"2026-11-16 07:01","befehl":"look","args":["--mehr"],"ms":176}
+{"zeit":"2026-11-16 07:01","befehl":"look","args":["--mehr"],"ms":166}
+{"zeit":"2026-11-16 07:30","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-16 07:30","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 07:30","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-16 07:30","befehl":"look","args":["--suche","Zimmer wählen"],"ms":165}
+{"zeit":"2026-11-16 07:30","befehl":"tap","args":["118E1 · 1"],"ms":754}
+{"zeit":"2026-11-16 07:30","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-16 07:30","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-16 07:30","befehl":"tap","args":["156"],"ms":841}
+{"zeit":"2026-11-16 07:30","befehl":"look","args":["--mehr"],"ms":178}
+{"zeit":"2026-11-16 07:30","befehl":"tap","args":["Plan prüfen und bestätigen"],"ms":759}
+{"zeit":"2026-11-16 07:30","befehl":"look","args":["--mehr"],"ms":158}
+{"zeit":"2026-11-16 07:30","befehl":"tap","args":["Jetzt bestätigen"],"ms":1247}
+{"zeit":"2026-11-16 07:30","befehl":"look","args":["--mehr"],"ms":161}
+{"zeit":"2026-11-16 07:30","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 07:30","befehl":"tap","args":["Schließen"],"ms":803}
+{"zeit":"2026-11-16 07:30","befehl":"open","args":["/duty-manager"],"ms":2079}
+{"zeit":"2026-11-16 07:30","api":"GET /api/rooms?allFloors=1","status":200}
+{"zeit":"2026-11-16 07:30","befehl":"api","args":["GET","/api/rooms?allFloors=1","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/rooms.json"],"ms":69}
+{"zeit":"2026-11-16 12:02","befehl":"reload","args":[],"ms":2347}
+{"zeit":"2026-11-16 12:02","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 12:02","befehl":"open","args":["/duty-manager"],"ms":1750}
+{"zeit":"2026-11-16 12:03","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-16 12:03","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/n.json"],"ms":19}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Zimmermädchen-Listen"],"ms":723}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":["--mehr"],"ms":161}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":["--mehr"],"ms":289}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["30"],"ms":758}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Supervisor-Listen"],"ms":725}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Hausmann-Liste"],"ms":644}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["Zimmermädchen-Listen"],"ms":622}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["30"],"ms":594}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":["--mehr"],"ms":176}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":["--mehr"],"ms":323}
+{"zeit":"2026-11-16 12:03","befehl":"tap","args":["30"],"ms":1165}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":["--mehr"],"ms":168}
+{"zeit":"2026-11-16 12:03","befehl":"open","args":["/planung"],"ms":2091}
+{"zeit":"2026-11-16 12:03","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Weiter: Team"],"ms":721}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Sena Demir"],"ms":636}
+{"zeit":"2026-11-16 12:04","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Weiter: Etagen"],"ms":633}
+{"zeit":"2026-11-16 12:04","befehl":"net","args":["6"],"ms":0}
+{"zeit":"2026-11-16 12:04","befehl":"open","args":["/duty-manager"],"ms":2248}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Zimmermädchen-Listen"],"ms":715}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["30"],"ms":609}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--mehr"],"ms":159}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--mehr"],"ms":245}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":[],"ms":165}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["30"],"ms":624}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--mehr"],"ms":164}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Zuteilung im Grundriss ändern"],"ms":627}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-16 12:04","befehl":"tap","args":["Liste je Zimmermädchen"],"ms":637}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-16 12:04","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["312E3 · 1 · 🧺"],"ms":630}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["318E3 · 1 · 🧺"],"ms":642}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["320E3 · 1"],"ms":627}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["308E3 · 1"],"ms":609}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["319E3 · 1"],"ms":630}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["322E3 · 1"],"ms":653}
+{"zeit":"2026-11-16 12:05","befehl":"look","args":["--mehr"],"ms":186}
+{"zeit":"2026-11-16 12:05","befehl":"tap","args":["170"],"ms":623}
+{"zeit":"2026-11-16 12:05","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-16 12:05","befehl":"inbox","args":[],"ms":0}

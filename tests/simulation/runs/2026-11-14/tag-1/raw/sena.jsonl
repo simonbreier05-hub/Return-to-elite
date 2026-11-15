@@ -1,0 +1,30 @@
+{"zeit":"2026-11-16 14:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 14:00","befehl":"open","args":["/"],"ms":1732}
+{"zeit":"2026-11-16 14:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 14:00","befehl":"look","args":["--mehr"],"ms":162}
+{"zeit":"2026-11-16 14:11","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 14:11","befehl":"open","args":["/"],"ms":1865}
+{"zeit":"2026-11-16 14:11","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-16 14:11","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-16 14:11","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Maria Silva Verstanden ✕"}}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-16 14:11","befehl":"open","args":["/chat"],"ms":1746}
+{"zeit":"2026-11-16 14:11","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["1"],"ms":706}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":[],"ms":173}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["6"],"ms":616}
+{"zeit":"2026-11-16 14:12","befehl":"open","args":["/attendant"],"ms":1618}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":[],"ms":173}
+{"zeit":"2026-11-16 14:12","befehl":"open","args":["/attendant"],"ms":1641}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["319 Turn DE"],"ms":851}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["Reinigung starten"],"ms":647}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":[],"ms":203}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["Als rein markieren"],"ms":664}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["0"],"ms":615}
+{"zeit":"2026-11-16 14:12","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["312 Bleiber DE"],"ms":621}
+{"zeit":"2026-11-16 14:12","befehl":"tap","args":["Reinigung starten"],"ms":649}
+{"zeit":"2026-11-16 14:13","befehl":"tap","args":["Als rein markieren"],"ms":632}
+{"zeit":"2026-11-16 14:13","befehl":"tap","args":["0"],"ms":612}
+{"zeit":"2026-11-16 14:13","befehl":"look","args":[],"ms":172}
