@@ -90,3 +90,26 @@
 {"zeit":"2026-11-18 10:02","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
 {"zeit":"2026-11-18 10:02","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Zimmer geändert Zimmer 533 (Etage 5): Late Check-out geändert. ✕"}}
 {"zeit":"2026-11-18 10:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 12:04","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 12:04","befehl":"open","args":["/attendant"],"ms":1603}
+{"zeit":"2026-11-18 12:04","befehl":"open","args":["/attendant"],"ms":1538}
+{"zeit":"2026-11-18 12:04","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-18 12:04","befehl":"look","args":["--suche","304"],"ms":159}
+{"zeit":"2026-11-18 12:04","befehl":"tap","args":["11"],"ms":682}
+{"zeit":"2026-11-18 12:04","befehl":"tap","args":["Als rein markieren"],"ms":1246}
+{"zeit":"2026-11-18 12:04","befehl":"key","args":["Escape"],"ms":357}
+{"zeit":"2026-11-18 12:04","befehl":"look","args":["--suche","208"],"ms":168}
+{"zeit":"2026-11-18 12:04","befehl":"tap","args":["12"],"ms":955}
+{"zeit":"2026-11-18 12:04","befehl":"tap","args":["Reinigung starten"],"ms":605}
+{"zeit":"2026-11-18 12:04","befehl":"key","args":["Escape"],"ms":340}
+{"zeit":"2026-11-18 12:05","befehl":"look","args":["--suche","208"],"ms":161}
+{"zeit":"2026-11-18 12:05","befehl":"tap","args":["11"],"ms":609}
+{"zeit":"2026-11-18 12:05","befehl":"tap","args":["Als rein markieren"],"ms":778}
+{"zeit":"2026-11-18 12:05","befehl":"key","args":["Escape"],"ms":341}
+{"zeit":"2026-11-18 12:05","befehl":"look","args":["--suche","312"],"ms":171}
+{"zeit":"2026-11-18 12:05","befehl":"tap","args":["11"],"ms":586}
+{"zeit":"2026-11-18 12:05","befehl":"tap","args":["Reinigung starten"],"ms":627}
+{"zeit":"2026-11-18 12:05","befehl":"key","args":["Escape"],"ms":328}
+{"zeit":"2026-11-18 12:05","befehl":"open","args":["/attendant"],"ms":1515}
+{"zeit":"2026-11-18 12:05","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-18 12:05","geraet":"geschlossen (Speicher)"}

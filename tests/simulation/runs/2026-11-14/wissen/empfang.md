@@ -48,3 +48,4 @@
 - Angst: 126/127/424/429/525 (Fruehabreiser) im FO nicht markiert; Anreisenliste zeigt "Unbekannt ... Eingecheckt" Zeilen (524, 532).
 ## Feedback Tag 3 (Vormittag) - Concierge
 - Vormittag keine Aufgabe; Ausflug 221 (14:00-18:00) steht an, Gast 221 hat Reinigung ab 13 Uhr gewuenscht (Konflikt Ausflug/Reinigung nicht sichtbar).
+- Tag 3 12:05: Zimmer "Nicht im Service" belegt (323): FO-Zimmerfenster zeigt nur Status + HK + Notizfeld; keine Begründung, kein Angebot-Knopf. Realistisch: Notiz + Chat an Supervisor.

@@ -53,3 +53,5 @@
 {"zeit":"2026-11-18 10:01","befehl":"inbox","args":[],"ms":1659}
 {"zeit":"2026-11-18 10:01","befehl":"look","args":["--mehr"],"ms":171}
 {"zeit":"2026-11-18 11:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 12:05","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 12:05","befehl":"inbox","args":[],"ms":1643}

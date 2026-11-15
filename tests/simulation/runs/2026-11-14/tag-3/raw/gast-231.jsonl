@@ -5,3 +5,4 @@
 {"zeit":"2026-11-18 11:00","befehl":"open-guest","args":[],"ms":1563}
 {"zeit":"2026-11-18 11:00","api":"GET /api/guest/r/Sw-6Ct_drbukdjZpGRGMeg/status","status":200}
 {"zeit":"2026-11-18 11:00","befehl":"api","args":["GET","/api/guest/r/Sw-6Ct_drbukdjZpGRGMeg/status"],"ms":39}
+{"zeit":"2026-11-18 12:04","geraet":"geschlossen (Speicher)"}

@@ -127,3 +127,34 @@
 {"zeit":"2026-11-18 11:01","geraet":"geschlossen (Speicher)"}
 {"zeit":"2026-11-18 11:01","api":"GET /api/notifications","status":200}
 {"zeit":"2026-11-18 11:01","befehl":"api","args":["GET","/api/notifications"],"ms":10}
+{"zeit":"2026-11-18 12:03","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-18 12:03","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-18 12:03","befehl":"api","args":["GET","/api/notifications"],"ms":18}
+{"zeit":"2026-11-18 12:04","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-18 12:04","befehl":"api","args":["GET","/api/notifications"],"ms":17}
+{"zeit":"2026-11-18 12:04","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-18 12:04","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/n1.json"],"ms":13}
+{"zeit":"2026-11-18 12:04","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 12:04","befehl":"open","args":["/"],"ms":1773}
+{"zeit":"2026-11-18 12:04","befehl":"look","args":["--suche","Benachrichtigungen"],"ms":156}
+{"zeit":"2026-11-18 12:04","befehl":"tap","args":["12"],"ms":675}
+{"zeit":"2026-11-18 12:04","api":"GET /api/lists/supervisor","status":200}
+{"zeit":"2026-11-18 12:04","befehl":"api","args":["GET","/api/lists/supervisor","--speichern","C:/Users/AP10/AppData/Local/Temp/l1.json"],"ms":39}
+{"zeit":"2026-11-18 12:05","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 12:06","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-18 12:06","befehl":"api","args":["GET","/api/day-numbers","--speichern","C:/Users/AP10/AppData/Local/Temp/dn.json"],"ms":20}
+{"zeit":"2026-11-18 12:06","api":"GET /api/lists/supervisor","status":200}
+{"zeit":"2026-11-18 12:06","befehl":"api","args":["GET","/api/lists/supervisor","--speichern","C:/Users/AP10/AppData/Local/Temp/l1.json"],"ms":38}
+{"zeit":"2026-11-18 12:06","api":"GET /api/housekeepers","status":200}
+{"zeit":"2026-11-18 12:06","befehl":"api","args":["GET","/api/housekeepers"],"ms":11}
+{"zeit":"2026-11-18 12:07","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 12:07","befehl":"open","args":["/supervisor/handover"],"ms":1703}
+{"zeit":"2026-11-18 12:07","befehl":"open","args":["/chat"],"ms":1500}
+{"zeit":"2026-11-18 12:07","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-18 12:07","befehl":"tap","args":["1"],"ms":633}
+{"zeit":"2026-11-18 12:07","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-18 12:07","befehl":"tap","args":["19"],"ms":589}
+{"zeit":"2026-11-18 12:07","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-18 12:07","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-18 12:07","befehl":"fill","args":["23","Engpass 12:00, nur 4 Kraefte: heute NICHT gereinigt (sicher): Bleiber 123, 124, 132, 136, 221, 229, 237, 431, 437, 535 + nicht im Service 323, 334, 426. Abreisen nur nach Anreise-ETA, Rest Etage 1-2/3 ungewiss. Bitte Gaeste informieren."],"ms":235}
+{"zeit":"2026-11-18 12:07","befehl":"look","args":[],"ms":166}

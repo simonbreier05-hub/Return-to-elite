@@ -44,3 +44,6 @@
 ## Feedback Tag 3 (Vormittag)
 - joanna: 126/127 (gestern ungereinigt) kamen als nackte Nummern ohne Gast, Art oder Hinweis auf Etage 1 (nicht meine Etagen). 219 (Allergiker) ohne Hinweis, 218 nur englisch im Fenster. Wunsch: Zeile „Allergiker/federfrei“ deutsch + Marker in der Liste; „gestern nicht gereinigt“ als Hinweis.
 - Mit 23 Zimmern nach Senas Ausfall ist die Last hoch; keine Zeit-Anzeige.
+
+## Tag 3 12:05
+- joanna: DND-Erinnerung 136 um 12:00 mit Ton + dringendem Pop-up (erscheint beim nächsten `open`/inbox). Stand: 10 erledigt/13 offen (532 läuft).

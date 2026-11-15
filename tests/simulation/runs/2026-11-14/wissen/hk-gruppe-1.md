@@ -46,3 +46,6 @@ Aufruf: `node scripts/simulation/ui.mjs <person> <befehl>`. Immer VOR jedem tap 
 ## Feedback Tag 3 (Vormittag)
 - maria (25 Zimmer, 33,75+ Credits): Ich sehe nur „über dem üblichen Wert von 10–12/Tag“ — nirgends Stunden oder „das schaffst du nicht“. Die Suite 304 (140 min) ist eine Zeile wie jede andere an Platz 14, ohne Suite-Hinweis, ohne Sollzeit; ich musste sie selbst vorziehen.
 - petra (Level 1): 15 Zimmer, später 19, ohne zu sehen, was schwer ist. Wunsch: Suite-/Zeit-Marker an der Zeile und „Sollzeit 140 min“ im Fenster. Rush heißt nur „Priorität geändert“.
+
+## Tag 3 12:05
+- Pause petra: Fenster laufendes Zimmer „Pausieren“ → „Pause“ (Index 4) → später „Fortsetzen“. Keine Dauer/Endzeit sichtbar. Stand 12:06: maria 5 erledigt/17 offen (312 läuft), petra 10/11 (530 läuft).

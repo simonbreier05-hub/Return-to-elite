@@ -124,3 +124,27 @@
 {"zeit":"2026-11-18 11:00","befehl":"tap","args":["Reinigung starten"],"ms":718}
 {"zeit":"2026-11-18 11:00","befehl":"key","args":["Escape"],"ms":485}
 {"zeit":"2026-11-18 11:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 12:04","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 12:04","befehl":"open","args":["/attendant"],"ms":1726}
+{"zeit":"2026-11-18 12:04","befehl":"open","args":["/attendant"],"ms":1552}
+{"zeit":"2026-11-18 12:04","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-18 12:04","befehl":"look","args":["--suche","415"],"ms":157}
+{"zeit":"2026-11-18 12:04","befehl":"tap","args":["9"],"ms":687}
+{"zeit":"2026-11-18 12:04","befehl":"tap","args":["Als rein markieren"],"ms":754}
+{"zeit":"2026-11-18 12:04","befehl":"key","args":["Escape"],"ms":356}
+{"zeit":"2026-11-18 12:04","befehl":"look","args":["--suche","220"],"ms":166}
+{"zeit":"2026-11-18 12:04","befehl":"tap","args":["10"],"ms":618}
+{"zeit":"2026-11-18 12:04","befehl":"tap","args":["Reinigung starten"],"ms":1144}
+{"zeit":"2026-11-18 12:04","befehl":"key","args":["Escape"],"ms":352}
+{"zeit":"2026-11-18 12:04","befehl":"look","args":["--suche","220"],"ms":167}
+{"zeit":"2026-11-18 12:05","befehl":"tap","args":["9"],"ms":593}
+{"zeit":"2026-11-18 12:05","befehl":"tap","args":["Als rein markieren"],"ms":694}
+{"zeit":"2026-11-18 12:05","befehl":"key","args":["Escape"],"ms":330}
+{"zeit":"2026-11-18 12:05","befehl":"look","args":["--suche","228"],"ms":159}
+{"zeit":"2026-11-18 12:05","befehl":"tap","args":["10"],"ms":823}
+{"zeit":"2026-11-18 12:05","befehl":"tap","args":["Reinigung starten"],"ms":656}
+{"zeit":"2026-11-18 12:05","befehl":"key","args":["Escape"],"ms":342}
+{"zeit":"2026-11-18 12:05","befehl":"open","args":["/attendant"],"ms":1469}
+{"zeit":"2026-11-18 12:05","befehl":"open","args":["/attendant"],"ms":1452}
+{"zeit":"2026-11-18 12:05","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-18 12:06","geraet":"geschlossen (Speicher)"}

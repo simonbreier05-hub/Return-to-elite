@@ -36,3 +36,6 @@
 ## Feedback Tag 3 (Vormittag)
 - lucia (Level 1): Gast-Wunsch „jetzt reinigen“ (231) kam nur als „neuer Gastwunsch“ ohne Pop-up; die Zeile ist nicht markiert. Nacharbeit 222 mit Grund und dringendem Pop-up war gut.
 - sena (krank 09:00): Ihr Handy zeigt nur „Zimmer von deiner Liste genommen“ (9 Meldungen), kein „Dein Dienst ist beendet“. Level-1-Kräfte sehen Suiten nirgends als solche; ich merke es erst an den Credits. Wunsch: Hinweis „anspruchsvolles Zimmer / Hilfe holen“.
+
+## Tag 3 12:05
+- Stand: lucia 9 erledigt/8 offen (228 läuft). Nummern per `look --suche <Zimmer>` (Treffer-Zeile), dann tap, dann „Als rein markieren“/„Reinigung starten“.
