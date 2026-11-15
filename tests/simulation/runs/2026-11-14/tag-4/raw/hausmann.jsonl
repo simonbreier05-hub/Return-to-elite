@@ -1,0 +1,88 @@
+{"zeit":"2026-11-19 08:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-19 08:02","befehl":"open","args":["/"],"ms":1849}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-19 08:02","befehl":"tap","args":["14"],"ms":659}
+{"zeit":"2026-11-19 08:02","befehl":"tap2","args":["6"],"ms":1033}
+{"zeit":"2026-11-19 08:02","befehl":"tap","args":["6"],"ms":594}
+{"zeit":"2026-11-19 08:02","api":"GET /api/traces","status":404}
+{"zeit":"2026-11-19 08:02","befehl":"api","args":["GET","/api/traces"],"ms":41}
+{"zeit":"2026-11-19 08:02","befehl":"key","args":["Escape"],"ms":341}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":163}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-19 08:02","befehl":"tap","args":["15"],"ms":625}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":160}
+{"zeit":"2026-11-19 08:02","befehl":"tap","args":["6"],"ms":608}
+{"zeit":"2026-11-19 08:02","befehl":"key","args":["Escape"],"ms":341}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":162}
+{"zeit":"2026-11-19 08:02","befehl":"tap","args":["15"],"ms":592}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":162}
+{"zeit":"2026-11-19 08:02","befehl":"tap","args":["6"],"ms":587}
+{"zeit":"2026-11-19 08:02","befehl":"key","args":["Escape"],"ms":335}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":185}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-19 08:02","befehl":"tap","args":["15"],"ms":597}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":158}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-19 08:02","befehl":"tap","args":["6"],"ms":926}
+{"zeit":"2026-11-19 08:02","befehl":"key","args":["Escape"],"ms":399}
+{"zeit":"2026-11-19 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 09:31","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-19 09:31","befehl":"open","args":["/"],"ms":2068}
+{"zeit":"2026-11-19 09:31","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-19 09:31","befehl":"tap","args":["Blumen","wechseln","·","Zi.","304"],"ms":764}
+{"zeit":"2026-11-19 09:31","api":"GET /api/roomtasks","status":200}
+{"zeit":"2026-11-19 09:31","befehl":"api","args":["GET","/api/roomtasks"],"ms":35}
+{"zeit":"2026-11-19 09:31","api":"GET /api/roomtasks","status":200}
+{"zeit":"2026-11-19 09:31","befehl":"api","args":["GET","/api/roomtasks"],"ms":27}
+{"zeit":"2026-11-19 09:31","befehl":"key","args":["Escape"],"ms":409}
+{"zeit":"2026-11-19 09:31","befehl":"look","args":["--mehr"],"ms":162}
+{"zeit":"2026-11-19 09:31","befehl":"tap","args":["15"],"ms":817}
+{"zeit":"2026-11-19 09:31","befehl":"look","args":["--mehr"],"ms":158}
+{"zeit":"2026-11-19 09:31","befehl":"tap","args":["6"],"ms":774}
+{"zeit":"2026-11-19 09:31","befehl":"key","args":["Escape"],"ms":338}
+{"zeit":"2026-11-19 09:31","befehl":"look","args":["--mehr"],"ms":180}
+{"zeit":"2026-11-19 09:31","befehl":"tap","args":["15"],"ms":618}
+{"zeit":"2026-11-19 09:31","befehl":"look","args":["--mehr"],"ms":159}
+{"zeit":"2026-11-19 09:31","befehl":"tap","args":["6"],"ms":623}
+{"zeit":"2026-11-19 09:31","befehl":"key","args":["Escape"],"ms":341}
+{"zeit":"2026-11-19 09:31","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-19 09:31","befehl":"tap","args":["15"],"ms":622}
+{"zeit":"2026-11-19 09:31","befehl":"look","args":["--mehr"],"ms":162}
+{"zeit":"2026-11-19 09:31","befehl":"tap","args":["6"],"ms":641}
+{"zeit":"2026-11-19 09:31","befehl":"key","args":["Escape"],"ms":335}
+{"zeit":"2026-11-19 09:31","befehl":"look","args":["--mehr"],"ms":175}
+{"zeit":"2026-11-19 09:31","befehl":"tap","args":["15"],"ms":654}
+{"zeit":"2026-11-19 09:31","befehl":"look","args":["--mehr"],"ms":163}
+{"zeit":"2026-11-19 09:31","befehl":"tap","args":["6"],"ms":620}
+{"zeit":"2026-11-19 09:31","befehl":"key","args":["Escape"],"ms":339}
+{"zeit":"2026-11-19 09:31","api":"GET /api/roomtasks","status":200}
+{"zeit":"2026-11-19 09:31","befehl":"api","args":["GET","/api/roomtasks"],"ms":46}
+{"zeit":"2026-11-19 09:32","api":"GET /api/roomtasks","status":200}
+{"zeit":"2026-11-19 09:32","befehl":"api","args":["GET","/api/roomtasks","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/t.json"],"ms":41}
+{"zeit":"2026-11-19 09:34","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 12:32","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/"],"ms":2342}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["15"],"ms":674}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":["--mehr"],"ms":391}
+{"zeit":"2026-11-19 12:33","befehl":"tap","args":["1"],"ms":630}
+{"zeit":"2026-11-19 12:33","befehl":"key","args":["Escape"],"ms":335}
+{"zeit":"2026-11-19 12:33","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-19 12:33","befehl":"tap","args":["15"],"ms":592}
+{"zeit":"2026-11-19 12:33","befehl":"look","args":["--mehr"],"ms":160}
+{"zeit":"2026-11-19 12:33","befehl":"tap","args":["7"],"ms":628}
+{"zeit":"2026-11-19 12:33","befehl":"key","args":["Escape"],"ms":398}
+{"zeit":"2026-11-19 12:33","befehl":"look","args":["--mehr"],"ms":306}
+{"zeit":"2026-11-19 12:33","befehl":"tap","args":["15"],"ms":618}
+{"zeit":"2026-11-19 12:33","befehl":"look","args":["--mehr"],"ms":315}
+{"zeit":"2026-11-19 12:33","befehl":"tap","args":["6"],"ms":612}
+{"zeit":"2026-11-19 12:33","befehl":"key","args":["Escape"],"ms":339}
+{"zeit":"2026-11-19 12:33","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-19 12:33","befehl":"tap","args":["15"],"ms":619}
+{"zeit":"2026-11-19 12:33","befehl":"look","args":["--mehr"],"ms":162}
+{"zeit":"2026-11-19 12:33","befehl":"tap","args":["6"],"ms":619}
+{"zeit":"2026-11-19 12:33","befehl":"key","args":["Escape"],"ms":333}
+{"zeit":"2026-11-19 12:33","geraet":"geschlossen (Speicher)"}

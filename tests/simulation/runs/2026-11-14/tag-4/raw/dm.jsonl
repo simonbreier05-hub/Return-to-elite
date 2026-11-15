@@ -1,0 +1,72 @@
+{"zeit":"2026-11-19 06:30","befehl":"open","args":["/"],"ms":2186}
+{"zeit":"2026-11-19 06:30","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-19 06:30","befehl":"api","args":["GET","/api/notifications","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-notif.json"],"ms":25}
+{"zeit":"2026-11-19 06:30","befehl":"open","args":["/supervisor/handover"],"ms":1561}
+{"zeit":"2026-11-19 06:30","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-19 06:30","befehl":"api","args":["GET","/api/rooms","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-rooms-pre.json"],"ms":25}
+{"zeit":"2026-11-19 06:30","befehl":"tap","args":["Die Fakten hinter diesem Text zeigen ▼"],"ms":729}
+{"zeit":"2026-11-19 06:30","api":"GET /api/floor-plan","status":200}
+{"zeit":"2026-11-19 06:30","befehl":"api","args":["GET","/api/floor-plan","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-pre_api_floor-plan.json"],"ms":36}
+{"zeit":"2026-11-19 06:30","api":"GET /api/handover","status":200}
+{"zeit":"2026-11-19 06:30","befehl":"api","args":["GET","/api/handover","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-pre_api_handover.json"],"ms":66}
+{"zeit":"2026-11-19 06:31","befehl":"open","args":["/planung"],"ms":1852}
+{"zeit":"2026-11-19 06:31","befehl":"drop","args":["tests/simulation/opera/tag-4/arrivals_19-11-26.pdf","tests/simulation/opera/tag-4/departures_19-11-26.pdf","tests/simulation/opera/tag-4/forecast_19-11-26.pdf","tests/simulation/opera/tag-4/inhouse_19-11-26.pdf","tests/simulation/opera/tag-4/traces_19-11-26.pdf"],"ms":2710}
+{"zeit":"2026-11-19 06:31","befehl":"look","args":["--suche","Listen übernehmen"],"ms":178}
+{"zeit":"2026-11-19 06:31","api":"GET /api/import/plausibility","status":200}
+{"zeit":"2026-11-19 06:31","befehl":"api","args":["GET","/api/import/plausibility"],"ms":47}
+{"zeit":"2026-11-19 06:31","befehl":"tap","args":["160"],"ms":690}
+{"zeit":"2026-11-19 06:31","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-19 06:31","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-19 06:31","befehl":"api","args":["GET","/api/day-numbers","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-daynum.json"],"ms":52}
+{"zeit":"2026-11-19 06:31","api":"GET /api/planung/house","status":200}
+{"zeit":"2026-11-19 06:31","befehl":"api","args":["GET","/api/planung/house","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-house.json"],"ms":27}
+{"zeit":"2026-11-19 06:31","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-19 06:31","befehl":"api","args":["GET","/api/rooms","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-rooms.json"],"ms":63}
+{"zeit":"2026-11-19 06:31","api":"GET /api/import/status","status":200}
+{"zeit":"2026-11-19 06:31","befehl":"api","args":["GET","/api/import/status","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-impstatus.json"],"ms":30}
+{"zeit":"2026-11-19 07:00","befehl":"open","args":["/planung"],"ms":1880}
+{"zeit":"2026-11-19 07:00","befehl":"look","args":["--suche","Weiter"],"ms":175}
+{"zeit":"2026-11-19 07:00","api":"GET /api/planung/team","status":200}
+{"zeit":"2026-11-19 07:00","befehl":"api","args":["GET","/api/planung/team","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-team.json"],"ms":317}
+{"zeit":"2026-11-19 07:00","befehl":"tap","args":["160"],"ms":752}
+{"zeit":"2026-11-19 07:00","befehl":"look","args":["--mehr"],"ms":183}
+{"zeit":"2026-11-19 07:00","befehl":"tap","args":["153"],"ms":637}
+{"zeit":"2026-11-19 07:00","befehl":"tap","args":["154"],"ms":626}
+{"zeit":"2026-11-19 07:00","befehl":"tap","args":["155"],"ms":615}
+{"zeit":"2026-11-19 07:00","befehl":"tap","args":["156"],"ms":617}
+{"zeit":"2026-11-19 07:00","befehl":"tap","args":["161"],"ms":618}
+{"zeit":"2026-11-19 07:00","befehl":"look","args":["--mehr"],"ms":185}
+{"zeit":"2026-11-19 07:00","befehl":"tap","args":["167"],"ms":615}
+{"zeit":"2026-11-19 07:00","befehl":"look","args":["--mehr"],"ms":179}
+{"zeit":"2026-11-19 07:00","befehl":"tap","args":["194"],"ms":615}
+{"zeit":"2026-11-19 07:00","befehl":"look","args":["--suche","Plan erstellen"],"ms":170}
+{"zeit":"2026-11-19 07:00","befehl":"tap","args":["154"],"ms":625}
+{"zeit":"2026-11-19 07:00","api":"GET /api/autoplan","status":200}
+{"zeit":"2026-11-19 07:00","befehl":"api","args":["GET","/api/autoplan","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-autoplan.json"],"ms":36}
+{"zeit":"2026-11-19 07:00","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-19 07:01","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-19 07:30","api":"GET /api/autoplan","status":200}
+{"zeit":"2026-11-19 07:30","befehl":"api","args":["GET","/api/autoplan","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-autoplan.json"],"ms":19}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":["--suche","Liste je"],"ms":168}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":["--suche","Aylin"],"ms":170}
+{"zeit":"2026-11-19 07:30","befehl":"tap","args":["11"],"ms":710}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":["--suche","310"],"ms":171}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":["--suche","312"],"ms":171}
+{"zeit":"2026-11-19 07:30","befehl":"tap","args":["12"],"ms":620}
+{"zeit":"2026-11-19 07:30","befehl":"tap","args":["13"],"ms":621}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":["--suche","Maria"],"ms":166}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":["--suche","ausgewählt"],"ms":164}
+{"zeit":"2026-11-19 07:30","befehl":"tap","args":["88"],"ms":766}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":["--suche","Maria Silva"],"ms":171}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":["--suche","316"],"ms":171}
+{"zeit":"2026-11-19 07:30","befehl":"tap","args":["31"],"ms":620}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":["--suche","Joanna Kowalska"],"ms":172}
+{"zeit":"2026-11-19 07:30","befehl":"tap","args":["87"],"ms":657}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":[],"ms":177}
+{"zeit":"2026-11-19 07:30","befehl":"look","args":["--suche","Plan prüfen"],"ms":162}
+{"zeit":"2026-11-19 07:30","befehl":"tap","args":["98"],"ms":656}
+{"zeit":"2026-11-19 07:31","befehl":"tap2","args":["2"],"ms":1461}
+{"zeit":"2026-11-19 07:31","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-19 07:31","befehl":"api","args":["GET","/api/rooms","--speichern","tests/simulation/runs/2026-11-14/tag-4/raw/dm-rooms-0731.json"],"ms":73}
+{"zeit":"2026-11-19 07:31","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-19 08:01","geraet":"geschlossen (Speicher)"}

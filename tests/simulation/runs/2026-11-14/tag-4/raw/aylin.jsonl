@@ -1,0 +1,124 @@
+{"zeit":"2026-11-19 08:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-19 08:01","befehl":"open","args":["/"],"ms":1878}
+{"zeit":"2026-11-19 08:01","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-19 08:01","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-19 08:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/aylin.json"],"ms":32}
+{"zeit":"2026-11-19 08:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 08:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-19 08:02","befehl":"look","args":["--suche","314"],"ms":2183}
+{"zeit":"2026-11-19 08:02","befehl":"tap","args":["10"],"ms":678}
+{"zeit":"2026-11-19 08:02","befehl":"tap","args":["Reinigung starten"],"ms":678}
+{"zeit":"2026-11-19 08:02","befehl":"key","args":["Escape"],"ms":341}
+{"zeit":"2026-11-19 08:03","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 08:03","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-19 08:03","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/aylin.json"],"ms":42}
+{"zeit":"2026-11-19 09:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 09:30","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-19 09:30","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/aylin.json"],"ms":50}
+{"zeit":"2026-11-19 09:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 09:32","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-19 09:32","befehl":"open","args":["/"],"ms":1829}
+{"zeit":"2026-11-19 09:32","befehl":"look","args":["--suche","314"],"ms":169}
+{"zeit":"2026-11-19 09:32","befehl":"tap","args":["9"],"ms":689}
+{"zeit":"2026-11-19 09:32","befehl":"tap","args":["Als rein markieren"],"ms":683}
+{"zeit":"2026-11-19 09:32","befehl":"key","args":["Escape"],"ms":363}
+{"zeit":"2026-11-19 09:32","befehl":"open","args":["/"],"ms":1628}
+{"zeit":"2026-11-19 09:32","befehl":"look","args":["--suche","318"],"ms":164}
+{"zeit":"2026-11-19 09:32","befehl":"tap","args":["10"],"ms":697}
+{"zeit":"2026-11-19 09:32","befehl":"tap","args":["Reinigung starten"],"ms":647}
+{"zeit":"2026-11-19 09:32","befehl":"key","args":["Escape"],"ms":337}
+{"zeit":"2026-11-19 09:32","befehl":"open","args":["/"],"ms":1547}
+{"zeit":"2026-11-19 09:32","befehl":"look","args":["--suche","318"],"ms":159}
+{"zeit":"2026-11-19 09:32","befehl":"tap","args":["9"],"ms":706}
+{"zeit":"2026-11-19 09:32","befehl":"tap","args":["Als rein markieren"],"ms":659}
+{"zeit":"2026-11-19 09:32","befehl":"key","args":["Escape"],"ms":337}
+{"zeit":"2026-11-19 09:32","befehl":"open","args":["/"],"ms":1633}
+{"zeit":"2026-11-19 09:32","befehl":"look","args":["--suche","319"],"ms":169}
+{"zeit":"2026-11-19 09:32","befehl":"tap","args":["10"],"ms":686}
+{"zeit":"2026-11-19 09:32","befehl":"tap","args":["Reinigung starten"],"ms":648}
+{"zeit":"2026-11-19 09:32","befehl":"key","args":["Escape"],"ms":330}
+{"zeit":"2026-11-19 09:32","befehl":"open","args":["/"],"ms":1657}
+{"zeit":"2026-11-19 09:32","befehl":"look","args":["--suche","319"],"ms":167}
+{"zeit":"2026-11-19 09:32","befehl":"tap","args":["9"],"ms":740}
+{"zeit":"2026-11-19 09:32","befehl":"tap","args":["Als rein markieren"],"ms":679}
+{"zeit":"2026-11-19 09:32","befehl":"key","args":["Escape"],"ms":330}
+{"zeit":"2026-11-19 09:32","befehl":"open","args":["/"],"ms":1685}
+{"zeit":"2026-11-19 09:33","befehl":"look","args":["--suche","328"],"ms":162}
+{"zeit":"2026-11-19 09:33","befehl":"tap","args":["10"],"ms":702}
+{"zeit":"2026-11-19 09:33","befehl":"tap","args":["Reinigung starten"],"ms":654}
+{"zeit":"2026-11-19 09:33","befehl":"key","args":["Escape"],"ms":341}
+{"zeit":"2026-11-19 09:35","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 09:35","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-19 09:35","befehl":"inbox","args":[],"ms":1902}
+{"zeit":"2026-11-19 09:35","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-19 09:35","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/aylin.json"],"ms":42}
+{"zeit":"2026-11-19 09:35","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 09:35","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-19 09:35","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/n-aylin.json"],"ms":22}
+{"zeit":"2026-11-19 12:31","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 12:31","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-19 12:31","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/aylin.json"],"ms":37}
+{"zeit":"2026-11-19 12:31","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 12:31","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-19 12:31","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/n-aylin.json"],"ms":20}
+{"zeit":"2026-11-19 12:31","befehl":"look","args":[],"ms":174}
+{"zeit":"2026-11-19 12:32","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/"],"ms":1969}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":["--suche","328"],"ms":171}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["9"],"ms":668}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["Pausieren"],"ms":660}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["4"],"ms":610}
+{"zeit":"2026-11-19 12:32","befehl":"key","args":["Escape"],"ms":347}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/"],"ms":1600}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":["--suche","328"],"ms":157}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["9"],"ms":718}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["Fortsetzen"],"ms":675}
+{"zeit":"2026-11-19 12:32","befehl":"key","args":["Escape"],"ms":389}
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/"],"ms":1708}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":["--suche","328"],"ms":167}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["9"],"ms":877}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["Als rein markieren"],"ms":744}
+{"zeit":"2026-11-19 12:32","befehl":"key","args":["Escape"],"ms":348}
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/"],"ms":1882}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":["--suche","308"],"ms":181}
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/"],"ms":1742}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":["--suche","308"],"ms":293}
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/"],"ms":1698}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":["--suche","309"],"ms":168}
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/"],"ms":1730}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":["--suche","309"],"ms":159}
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/"],"ms":1595}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":["--suche","325"],"ms":174}
+{"zeit":"2026-11-19 12:33","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 12:35","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-19 12:35","befehl":"open","args":["/"],"ms":1919}
+{"zeit":"2026-11-19 12:35","befehl":"look","args":["--suche","308"],"ms":163}
+{"zeit":"2026-11-19 12:35","befehl":"tap","args":["10"],"ms":684}
+{"zeit":"2026-11-19 12:35","befehl":"tap","args":["Reinigung starten"],"ms":667}
+{"zeit":"2026-11-19 12:35","befehl":"key","args":["Escape"],"ms":341}
+{"zeit":"2026-11-19 12:35","befehl":"open","args":["/"],"ms":1702}
+{"zeit":"2026-11-19 12:35","befehl":"look","args":["--suche","308"],"ms":164}
+{"zeit":"2026-11-19 12:35","befehl":"tap","args":["9"],"ms":728}
+{"zeit":"2026-11-19 12:35","befehl":"tap","args":["Als rein markieren"],"ms":665}
+{"zeit":"2026-11-19 12:35","befehl":"key","args":["Escape"],"ms":339}
+{"zeit":"2026-11-19 12:35","befehl":"open","args":["/"],"ms":1638}
+{"zeit":"2026-11-19 12:35","befehl":"look","args":["--suche","309"],"ms":162}
+{"zeit":"2026-11-19 12:35","befehl":"tap","args":["10"],"ms":697}
+{"zeit":"2026-11-19 12:35","befehl":"tap","args":["Reinigung starten"],"ms":670}
+{"zeit":"2026-11-19 12:35","befehl":"key","args":["Escape"],"ms":337}
+{"zeit":"2026-11-19 12:35","befehl":"open","args":["/"],"ms":1669}
+{"zeit":"2026-11-19 12:35","befehl":"look","args":["--suche","309"],"ms":176}
+{"zeit":"2026-11-19 12:35","befehl":"tap","args":["9"],"ms":723}
+{"zeit":"2026-11-19 12:35","befehl":"tap","args":["Als rein markieren"],"ms":644}
+{"zeit":"2026-11-19 12:35","befehl":"key","args":["Escape"],"ms":342}
+{"zeit":"2026-11-19 12:35","befehl":"open","args":["/"],"ms":1804}
+{"zeit":"2026-11-19 12:35","befehl":"look","args":["--suche","325"],"ms":161}
+{"zeit":"2026-11-19 12:35","befehl":"tap","args":["10"],"ms":704}
+{"zeit":"2026-11-19 12:35","befehl":"tap","args":["Reinigung starten"],"ms":664}
+{"zeit":"2026-11-19 12:35","befehl":"key","args":["Escape"],"ms":343}
+{"zeit":"2026-11-19 12:37","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 12:38","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-19 12:38","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/aylin.json"],"ms":40}
+{"zeit":"2026-11-19 12:38","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-19 12:38","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/n-aylin.json"],"ms":26}

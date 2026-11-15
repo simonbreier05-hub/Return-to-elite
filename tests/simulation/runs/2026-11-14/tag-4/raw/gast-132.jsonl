@@ -1,0 +1,12 @@
+{"zeit":"2026-11-19 08:00","befehl":"open-guest","args":[],"ms":1825}
+{"zeit":"2026-11-19 08:00","befehl":"tap","args":["6"],"ms":731}
+{"zeit":"2026-11-19 08:00","befehl":"tap","args":["1"],"ms":632}
+{"zeit":"2026-11-19 08:00","befehl":"tap","args":["6"],"ms":611}
+{"zeit":"2026-11-19 08:01","befehl":"key","args":["Escape"],"ms":328}
+{"zeit":"2026-11-19 08:01","api":"POST /api/guest/r/Vgfyl6voF19c6c0GENgbJA/green","status":200,"gesendet":{}}
+{"zeit":"2026-11-19 08:01","befehl":"api","args":["POST","/api/guest/r/Vgfyl6voF19c6c0GENgbJA/green","{}"],"ms":25}
+{"zeit":"2026-11-19 08:01","api":"GET /api/guest/r/Vgfyl6voF19c6c0GENgbJA/status","status":200}
+{"zeit":"2026-11-19 08:01","befehl":"api","args":["GET","/api/guest/r/Vgfyl6voF19c6c0GENgbJA/status"],"ms":37}
+{"zeit":"2026-11-19 08:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-19 09:31","befehl":"open-guest","args":[],"ms":1719}
+{"zeit":"2026-11-19 09:31","geraet":"geschlossen (Speicher)"}

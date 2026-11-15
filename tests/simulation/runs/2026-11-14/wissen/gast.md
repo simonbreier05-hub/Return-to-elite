@@ -23,3 +23,9 @@
 - Ärger: Status bleibt "Eingegangen" (231 nach 1 h gereinigt), Uhrzeit 13:00 nicht sichtbar; bei Personalmangel (136) erfahre ich nicht, dass heute nicht gereinigt wird, und "Sofort" weckt falsche Erwartung.
 - Wunsch: Hinweis "heute eingeschränkt gereinigt, Nachmittag/Zeitfenster"; Bearbeiter/Status/Uhrzeit sichtbar; Gastsprache.
 - Angst: gültiger Code eines anderen Zimmers erlaubt Schreiben; Foto geht an Technik, ich sehe nicht an wen.
+
+## Feedback Tag 4 - Gast
+- Alle Wünsche (Green Option, DND, Reinigung ab 13/sofort, Mangel mit Foto) in 2-4 Tipps; Screen weiter nur DE/EN, ohne Namen.
+- Ärger: Green Option nicht rücknehmbar und ohne Satz "Zimmer wird trotzdem gereinigt" nach der Wahl; DND-Gast (122) erfährt nicht, dass nicht gereinigt wurde.
+- Wunsch: Green Option zurücknehmen; Hinweis zum Reinigungsstand; Gastsprache (es/ar/fr/zh).
+- Angst: Foto geht an unbekannte Stelle; gültiger Code eines anderen Zimmers erlaubt Schreiben.

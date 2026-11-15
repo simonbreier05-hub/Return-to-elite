@@ -80,3 +80,17 @@
 - Zeit gespart: Direktknöpfe „Prüfen & freigeben“, Schnellwahl bei Ablehnung, bulk-assign, Lesebestätigung (Zahl).
 - Wunsch: Engpass-Zeile „Personal reicht nicht: Bedarf N Min, Kapazität M Min“ + Vorschlag, was liegen bleibt; Knopf „Heute nicht reinigen“ (Bleiber, mit Grund, Meldung an FO/Gast) + Sammelliste; Stufe der Kraft und Suite-Warnung im Zuteilen-Dialog; Foto im Mangel-Dialog; Wechsel-Freigabe mit freier-Zimmer-Suche.
 - Angst: Gast vor ungereinigtem Zimmer ohne Vorwarnung, Ein-Tipp-Krankmeldung, Level-1-Kraft in Suiten ohne Warnung, bewusst verschwiegene Rückstände beim Schichtwechsel.
+## Tag 4, 08:00
+- Morgen-Befund „freigegeben obwohl nie gereinigt“: sichtbar nur im Zimmerlogbuch (`api GET /api/rooms/<Nr>/detail` -> logbook, letzter Eintrag IN_PROGRESS statt CLEAN). Übergabe/Kacheln/Tageszahlen zeigen nichts; Zimmer ohne Tagesplan-Eintrag fehlen in /api/day-numbers rows und /api/lists/supervisor, stehen nur in /api/rooms + Grundriss/Etagenfilter-Kachel.
+- Sammel-Korrektur: Ids aus `api GET /api/rooms --speichern <Datei>`, dann `api POST /api/rooms/<id>/status {"status":"DIRTY"}` (0,5 s je Zimmer, auch für fremde Etagen mit dem Gerät der zuständigen Sup) und `api POST /api/rooms/bulk-assign {roomIds,attendantId}`. Direktknopf Warteschlange: `look --suche "<Zi> wartet"`, `tap <Nr+1>`.
+## Tag 4, 12:30
+- DND_REMINDER geht rollenweit an beide Sups (targetUserId null). Alte Gästeanfragen: GET /api/guest-requests, PATCH /api/guest-requests/<id> {"status":"DONE"}. Mängel-Fotos: defects[].photoPath in /api/rooms, GET /api/uploads/... 200; UI zeigt kein Bild. Check-out zurücknehmen gibt es nicht (518).
+- Die 26 nachträglich Unrein gesetzten Zimmer sind in keiner Zahl; Fortschritt nur per api /api/rooms (status je Zimmer).
+## Feedback Tag 4
+- Würde ich damit arbeiten? Der ruhige Tag lief gut, aber nur weil ich per api gearbeitet habe; Oberfläche allein reicht für Sammelkorrekturen nicht.
+- Größter Ärger: 26 gestern nie gereinigte Zimmer standen „Geprüft“, ohne Hinweis in Übergabe/Kacheln/Zahlen; nach der Korrektur fehlen sie in den Tageszahlen und in meiner Liste, um 12:30 war noch keines begonnen und niemand merkt es.
+- Größter zweiter Ärger: FO-Fehl-Check-out (518) nicht erkennbar und nicht rücknehmbar; DND-Erinnerung kommt bei beiden Sups statt bei der zuständigen.
+- Zeit gespart: Direktknöpfe „Prüfen & freigeben“, bulk-assign, Ein-Tipp „Erledigt“ in Gästeanfragen.
+- Wunsch: Morgen-Check „Zimmer ‚Geprüft‘ ohne Reinigung seit gestern“ als Warnkachel mit Sammelknopf „alle auf Unrein + zuteilen“.
+- Wunsch: nachträgliche Zimmer in Tageszahlen/Supervisor-Liste aufnehmen (Zähler „x von 26“); Wäsche-Symbol in Warteschlange; Foto im Mangel-Fenster; „Check-out zurücknehmen“; Gästeanfragen „alte schließen“.
+- Angst: Gast zieht in ein Zimmer, das nie gereinigt wurde; stille Fehler ohne Zähler; Ein-Tipp-Krankmeldung.

@@ -1,0 +1,7 @@
+{"zeit":"2026-11-19 12:32","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/"],"ms":1919}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":[],"ms":173}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["8"],"ms":789}
+{"zeit":"2026-11-19 12:32","befehl":"tap2","args":["10"],"ms":1118}
+{"zeit":"2026-11-19 12:32","befehl":"key","args":["Escape"],"ms":342}
+{"zeit":"2026-11-19 12:33","geraet":"geschlossen (Speicher)"}

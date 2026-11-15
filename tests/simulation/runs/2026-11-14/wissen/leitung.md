@@ -28,3 +28,9 @@
 
 ## Tag 3 Notizen
 - 06:30: Drop + "Listen übernehmen" wie Tag 2 (gestrige Listen waren schon weg, kein "Veraltet"). Danach Auswertung: `api GET /api/planung/house|day-numbers|rooms --speichern`; `rooms.json` = {rooms:[…]} (credit, isAntiAllergic, status). Suiten = Credit >= 1,5 bei Abreise/Turn. `api GET /api/planung/team` zeigt `selected` (Vorauswahl vom Vortag, Krank-Status nicht sichtbar). Vorzeitig Abgereiste: Zimmer EMPTY/INSPECTED, kein needsReview-Hinweis.
+
+## Feedback Tag 3 (nachgetragen Tag 4, 06:30)
+- Rueckblick in der App: Meldungsliste (50) vom 18.11. = 62x/23x Routine (ROOM_RELEASED, HOUSEMAN_TASK_DONE ...), dazu je 1-3 RELEASE_QUEUE_BACKLOG/ETA_AT_RISK; keine Meldung zu den 2-3 Krankmeldungen, zu "Personal reicht nicht (5 statt 8)" oder zu wachsendem Rueckstand. Nicht "dringend".
+- Uebergabe (/supervisor/handover, englisch) steht heute frueh noch auf Stand gestern: 106/143 freigegeben (74 %), 26 nicht begonnen, 3 in Arbeit, 8 warten auf Pruefung, ETA-Risiko 524/218/401 - ohne Hinweis "Stand von gestern 16:30". Die Zahlen sind richtig, aber erst NACH dem Tag lesbar; wer am 18.11. ab 07:30 nicht hinsah, erfuhr nichts.
+- Antwort: Nein - der DM haette von der App nicht rechtzeitig erfahren, dass der Tag kippt. Es fehlt eine DM-Warnung "Fortschritt liegt hinter Plan" (z. B. 10:00 weniger als 30 % fertig bei 85 Zimmern/4 Kraeften) und "Krankmeldung/Personal reicht nicht" als Meldung an den DM.
+- Wunsch: Tagesfortschritt-Kachel mit Soll/Ist je Stunde im DM-Haus und eine kritische Meldung, sobald Ist < Soll um mehr als 2 Stunden Arbeit; Uebergabe nach 16:30 mit "offene Zimmer fuer morgen" (26 DIRTY) in deutscher App-Sprache.

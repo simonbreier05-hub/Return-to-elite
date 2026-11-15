@@ -48,3 +48,20 @@
 ## Tag 3 12:05
 - joanna: DND-Erinnerung 136 um 12:00 mit Ton + dringendem Pop-up (erscheint beim nächsten `open`/inbox). Stand: 10 erledigt/13 offen (532 läuft).
 - Tag 3 14:30: Offline-Test ok (Banner, beides nachgeholt). Chat: Fußleiste „Nachrichten“ > „Verstanden“ > „# Housekeeping“; Eingabe Nr. per `look` (Index 7), „Senden“. Ablehnung (Nacharbeit) kommt auch nach Fertigmeldung: Zimmer „Reinigung starten“ dann „Als rein markieren“.
+
+## Feedback Tag 3
+- Würde ich gern damit arbeiten? Bei 23 Zimmern nicht gern: Last hoch, keine Zeit-Anzeige, trotzdem Fertig/Start schnell; WLAN-Abbruch wird sauber nachgeholt.
+- Größter Ärger: 126/127 als nackte Nummern ohne Art; 219 Allergiker ohne Hinweis; Nacharbeit 431 erst nach dem Fertigmelden ohne Pop-up; Zimmerwechsel 514 nur als „neue Notiz“ bei einem schon freigegebenen Zimmer.
+- Zeit gespart: Offline-Warteliste, Pause mit Grund in zwei Tipps.
+- Wunsch: Allergiker/„federfrei“ deutsch in der Zeile. Wunsch: „gestern nicht gereinigt“-Marker. Wunsch: Zimmerwechsel als eigene Meldung mit Ziel-Zimmer.
+- Angst: Allergiker-Zimmer falsch bezogen; fremde Etagen ohne Erklärung; Schichtende ohne Übergabe der offenen Zimmer.
+
+## Tag 4 08:00 (Ablösung-Info)
+- elena 6 (Wäsche 323), joanna 13 (Wäsche 316/414/431; 3 nackte 526/529/533). Stand 08:03: elena 323 läuft (Fenster mit "Hinweise"), joanna 301 läuft. Elena wird 09:00 krank.
+
+## Feedback Tag 4
+- Würde ich gern damit arbeiten? Ruhiger Tag ja (joanna 13 Zimmer, davon 3 Suiten ohne Warnung trotz Einschränkung), elena krank: nur Glockeneinträge "genommen", kein "Dienst beendet".
+- Größter Ärger: Altzimmer 526/529/533 sind Suiten ohne Art, 0 Credits, 60-80 min je; Wäschewechsel nur als Symbol, beim Fertigmelden keine Bestätigung.
+- Zeit gespart: Zwei-Tipp-Fertig, Rückgängig-Fenster, Anreisen schon CLEAN.
+- Wunsch: Suite-Marker + Sollzeit auch bei Altzimmern. Wunsch: "Dein Dienst ist beendet" für elena. Wunsch: Wäsche-Text/Bestätigung.
+- Angst: Wäsche vergessen und trotzdem gebucht; Suiten bei "keine Suiten"-Einschränkung.

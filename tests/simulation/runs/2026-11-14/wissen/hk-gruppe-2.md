@@ -39,3 +39,20 @@
 
 ## Tag 3 12:05
 - Stand: lucia 9 erledigt/8 offen (228 läuft). Nummern per `look --suche <Zimmer>` (Treffer-Zeile), dann tap, dann „Als rein markieren“/„Reinigung starten“.
+
+## Feedback Tag 3
+- Würde ich gern damit arbeiten? Nur mit besserer Last-Anzeige: nach Senas Ausfall wuchs meine Liste von 16 auf 23 (6 Abreisen von Maria dazu), ich habe es nur in der Glocke gesehen.
+- Größter Ärger: Level-1 sieht Suiten/anspruchsvolle Zimmer nirgends; Gastwunsch „jetzt reinigen“ (231) ohne Pop-up/Markierung; neue Abreisen landen hinten statt nach Plan.
+- Zeit gespart: Zwei-Tipp-Fertig, Nacharbeit mit Grund und dringendem Pop-up (222).
+- Wunsch: Hinweis „anspruchsvolles Zimmer/Hilfe holen“. Wunsch: Pop-up bei neu zugeteilten Zimmern mit Art. Wunsch: Anzeige „Dein Dienst ist beendet“ für sena.
+- Angst: Level 1 allein in Suite/VIP-Turn; Sena erfährt Krankmeldung nur an leerer Liste.
+
+## Tag 4 08:00 (Ablösung-Info)
+- aylin 14 (8 nach Plan + 6 nackte 308/309/325/330/332/425), lucia 13 (Wäsche 222/119/220), grace 17 (Wäsche 530/535; App englisch, Knopf "Start cleaning"; 136 trägt Altlast-Gastwünsche von Tag 3). Stand 08:03: aylin 314, lucia 222, grace 136 laufen.
+
+## Feedback Tag 4
+- Würde ich gern damit arbeiten? Ja an diesem ruhigen Tag; gegenüber Tag 3 (16 auf 23 Zimmer) kaum Stress, aber ungleich: lucia 15, aylin 14, grace 17 (7 Altzimmer), fatima/elena kaum was.
+- Größter Ärger: grace 136 stand mit Gastwünschen von gestern auf Priorität 91; 518 wurde um 09:30 "ausgecheckt" gemeldet, obwohl der Gast bis 11:00 blieb, ohne Korrektur.
+- Zeit gespart: Zwei-Tipp-Fertig, Pause am laufenden Zimmer (Grund "Pause"), DND-Hinweis 12:30 mit klarem Text.
+- Wunsch: Pause mit Dauer/Endzeit. Wunsch: Altzimmer mit Art und Credits. Wunsch: Korrekturmeldung bei falschem Check-out.
+- Angst: Zimmer vor Gastabreise betreten; Level-1 mit 3 Junior Suiten ohne Warnung.

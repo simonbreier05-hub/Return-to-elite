@@ -1,0 +1,8 @@
+{"zeit":"2026-11-19 08:01","befehl":"open-guest","args":[],"ms":1656}
+{"zeit":"2026-11-19 08:01","befehl":"tap","args":["3"],"ms":686}
+{"zeit":"2026-11-19 08:01","befehl":"tap","args":["3"],"ms":593}
+{"zeit":"2026-11-19 08:01","befehl":"tap","args":["3"],"ms":599}
+{"zeit":"2026-11-19 08:01","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-19 08:01","befehl":"fill","args":["4","13:00"],"ms":233}
+{"zeit":"2026-11-19 08:01","befehl":"tap","args":["5"],"ms":580}
+{"zeit":"2026-11-19 08:01","geraet":"geschlossen (Speicher)"}

@@ -62,3 +62,15 @@
 - Ausflug erfassen schnell (5 Felder); Konflikt Ausflug vs. Reinigung (221: Reinigung ab 13, Ausflug 14-18) nicht sichtbar.
 - Wunsch: Ausflug bearbeiten/löschen; Hinweis ans Housekeeping "Gast außer Haus bis 18:00".
 - Angst: Ausflüge nicht korrigierbar.
+
+## Feedback Tag 4 - FO
+- Würde ungern so arbeiten: 26 Check-outs wieder einzeln; mit gefilterter Ansicht traf tap2 die falsche Zeile (518 statt 111) und der Fehl-Check-out lässt sich nicht zurücknehmen (kein Knopf, DELETE 405).
+- Größter Ärger: kein "Check-out rückgängig"; Nummern aus look --suche sind global, nicht zeilenweise.
+- Zeit gespart: Rush 205 in 3 Tipps, Anreise 102 sagt klar "Zimmer noch nicht freigegeben", Einchecken gesperrt.
+- Wunsch: Mehrfach-Check-out; "Check-out zurücknehmen" mit Rückfrage; Rückfrage bei Check-out vor Abreisezeit; Warnung Late C/O vs. Anreise.
+- Angst: versehentlicher Check-out eines Gastes, der noch im Zimmer ist (Housekeeping geht rein).
+
+## Feedback Tag 4 - Concierge
+- Ausflug 226 in 5 Feldern erfasst (13:30-17:30); weiter kein Bearbeiten/Löschen, Konflikt mit "Reinigung ab 13" nicht sichtbar.
+- Wunsch: Hinweis ans HK "Gast außer Haus bis 17:30"; Ausflug änderbar.
+- Angst: falscher Ausflug nicht korrigierbar.

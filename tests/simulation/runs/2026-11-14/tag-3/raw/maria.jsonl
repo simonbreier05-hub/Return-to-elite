@@ -223,3 +223,4 @@
 {"zeit":"2026-11-18 16:30","befehl":"look","args":["--suche","330"],"ms":161}
 {"zeit":"2026-11-18 16:30","befehl":"tap","args":["10"],"ms":734}
 {"zeit":"2026-11-18 16:30","befehl":"tap","args":["Als rein markieren"],"ms":700}
+{"zeit":"2026-11-18 16:30","befehl":"key","args":["Escape"],"ms":352}

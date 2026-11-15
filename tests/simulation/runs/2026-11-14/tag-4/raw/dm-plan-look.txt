@@ -1,0 +1,194 @@
+── dm · 2026-11-19 07:01 · /planung · FENSTER offen
+Tagesplan
+Listen
+Schließen
+Donnerstag, 19. November 2026
+Vorschlag
+bestätigen bis 08:00
+Live ▸ 0/70
+Freigabe ▸ 13
+Turn
+2
+Deep clean
+26
+Tidy
+27
+Linen change
+15
+Traces/Sonder
+96
+Σ Credits
+70,5
+zugeteilt
+70/70
+Team heute · 8 mit Zimmern
+Aylin Kaya
+10 · 10,5
+Ausgewogen
+Elena Popescu
+6 · 6,0
+Ausgewogen
+Fatima Benali
+6 · 6,0
+Ausgewogen
+Grace Okafor
+10 · 10,0
+Ausgewogen
+Joanna Kowalska
+9 · 9,0
+Niedrig
+Lucia Ferrari
+10 · 10,0
+Ausgewogen
+Maria Silva
+9 · 9,0
+Niedrig
+Petra Novak
+10 · 10,0
+Ausgewogen
+Verfügbar (0)
+–
+Vorschlag bereit · 0 Hinweise
+Etagen
+Liste je Zimmermädchen
+Mehrere Zimmer wählen
+1
+3 Linen
+5 Tidy
+6 Deep
+Grace Okafor
+5,0
+Lucia Ferrari
+5,0
+Maria Silva
+4,0
+Ø 4,7 je Kraft
+Niedrig
+2
+1 Turn
+4 Linen
+8 Tidy
+8 Deep
+Fatima Benali
+4,0
+Lucia Ferrari
+5,0
+Maria Silva
+5,0
++1
+Ø 5,3 je Kraft
+Niedrig
+3
+4 Linen
+9 Tidy
+2 Deep
+Aylin Kaya
+7,0
+Elena Popescu
+2,0
+Fatima Benali
+2,0
++2
+Ø 3,0 je Kraft
+Niedrig
+4
+2 Linen
+5 Tidy
+5 Deep
+Elena Popescu
+4,0
+Joanna Kowalska
+8,0
+Ø 6,0 je Kraft
+Niedrig
+5
+1 Turn
+2 Linen
+5 Deep
+Aylin Kaya
+3,5
+Grace Okafor
+5,0
+Ø 4,3 je Kraft
+Ausgewogen
+HEUTE FÄLLIGER WÄSCHEWECHSEL
+15
+112
+Als gewechselt markieren
+119
+Als gewechselt markieren
+132
+Als gewechselt markieren
+207
+Als gewechselt markieren
+217
+Als gewechselt markieren
+220
+Als gewechselt markieren
+222
+Als gewechselt markieren
+310
+Als gewechselt markieren
+312
+Als gewechselt markieren
+316
+Als gewechselt markieren
+323
+Als gewechselt markieren
+414
+Als gewechselt markieren
+431
+Als gewechselt markieren
+530
+Als gewechselt markieren
+535
+Als gewechselt markieren
+Plan prüfen und bestätigen
+Bedienelemente (47):
+[0] knopf "Listen"
+[1] knopf "Schließen"
+[2] knopf "Aylin Kaya, 10 Zimmer, 10,5 Cr., Ausgewogen"
+[3] knopf "Elena Popescu, 6 Zimmer, 6,0 Cr., Ausgewogen"
+[4] knopf "Fatima Benali, 6 Zimmer, 6,0 Cr., Ausgewogen"
+[5] knopf "Grace Okafor, 10 Zimmer, 10,0 Cr., Ausgewogen"
+[6] knopf "Joanna Kowalska, 9 Zimmer, 9,0 Cr., Niedrig"
+[7] knopf "Lucia Ferrari, 10 Zimmer, 10,0 Cr., Ausgewogen"
+[8] knopf "Maria Silva, 9 Zimmer, 9,0 Cr., Niedrig"
+[9] knopf "Petra Novak, 10 Zimmer, 10,0 Cr., Ausgewogen"
+[10] knopf "Etagen" (aktiv)
+[11] knopf "Liste je Zimmermädchen"
+[12] knopf "Mehrere Zimmer wählen"
+[13] knopf "1 3 Linen 5 Tidy 6 Deep"
+[14] knopf "Grace Okafor, 5 Zimmer, 5,0 Cr."
+[15] knopf "Lucia Ferrari, 5 Zimmer, 5,0 Cr."
+[16] knopf "Maria Silva, 4 Zimmer, 4,0 Cr."
+[17] knopf "2 1 Turn 4 Linen 8 Tidy 8 Deep"
+[18] knopf "Fatima Benali, 4 Zimmer, 4,0 Cr."
+[19] knopf "Lucia Ferrari, 5 Zimmer, 5,0 Cr."
+[20] knopf "Maria Silva, 5 Zimmer, 5,0 Cr."
+[21] knopf "3 4 Linen 9 Tidy 2 Deep"
+[22] knopf "Aylin Kaya, 7 Zimmer, 7,0 Cr."
+[23] knopf "Elena Popescu, 2 Zimmer, 2,0 Cr."
+[24] knopf "Fatima Benali, 2 Zimmer, 2,0 Cr."
+[25] knopf "4 2 Linen 5 Tidy 5 Deep"
+[26] knopf "Elena Popescu, 4 Zimmer, 4,0 Cr."
+[27] knopf "Joanna Kowalska, 8 Zimmer, 8,0 Cr."
+[28] knopf "5 1 Turn 2 Linen 5 Deep"
+[29] knopf "Aylin Kaya, 3 Zimmer, 3,5 Cr."
+[30] knopf "Grace Okafor, 5 Zimmer, 5,0 Cr."
+[31] knopf "Als gewechselt markieren"
+[32] knopf "Als gewechselt markieren"
+[33] knopf "Als gewechselt markieren"
+[34] knopf "Als gewechselt markieren"
+[35] knopf "Als gewechselt markieren"
+[36] knopf "Als gewechselt markieren"
+[37] knopf "Als gewechselt markieren"
+[38] knopf "Als gewechselt markieren"
+[39] knopf "Als gewechselt markieren"
+[40] knopf "Als gewechselt markieren"
+[41] knopf "Als gewechselt markieren"
+[42] knopf "Als gewechselt markieren"
+[43] knopf "Als gewechselt markieren"
+[44] knopf "Als gewechselt markieren"
+[45] knopf "Als gewechselt markieren"
+[46] knopf "Plan prüfen und bestätigen"

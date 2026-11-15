@@ -40,3 +40,9 @@
 - Hausmann: Traces vom Vortag (7) fehlen, Einmal-Aufgabe nur als Wiederkehrend (Altlast); nichts für Allergiker-Zimmer. Erledigen per api schnell.
 - Wunsch: Erledigt = Notiz Pflicht und Frage "Zimmer wieder in Betrieb?"; Einmal-Aufgabe für Hausmann; Technik kann Mangel melden.
 - Angst: Zimmer bleibt versehentlich gesperrt, Gast sitzt im defekten Zimmer ohne Info.
+
+## Feedback Tag 4 - Hausmann / Techniker
+- Hausmann: Liste klar, 1 Tipp "Erledigt" reicht, aber tap2 schaltet zurück auf offen (Toggle). 304 "Blumen wechseln" steht als Rest von gestern drin, ohne Datum.
+- Techniker: Mangel 320 mit Foto sofort sichtbar; ich setze belegte Zimmer nicht außer Betrieb (Knopf war diesmal gesperrt); "Bestätigen" = Annehmen+Start in einem Tipp.
+- Wunsch: Datum/Fälligkeit an Aufgaben; Rückfrage vor Erledigt-Toggle; Hinweis an FO "Reparatur erst nach Abreise".
+- Angst: belegtes Zimmer außer Betrieb mit Gast darin; Erledigt ohne Notiz.

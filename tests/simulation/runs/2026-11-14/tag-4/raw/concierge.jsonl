@@ -1,0 +1,9 @@
+{"zeit":"2026-11-19 12:32","befehl":"open","args":["/concierge"],"ms":1872}
+{"zeit":"2026-11-19 12:32","befehl":"look","args":[],"ms":160}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["10"],"ms":687}
+{"zeit":"2026-11-19 12:32","befehl":"fill","args":["1","226"],"ms":233}
+{"zeit":"2026-11-19 12:32","befehl":"fill","args":["3","13:30"],"ms":238}
+{"zeit":"2026-11-19 12:32","befehl":"fill","args":["4","17:30"],"ms":234}
+{"zeit":"2026-11-19 12:32","befehl":"fill","args":["5","Spreewald"],"ms":244}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["7"],"ms":601}
+{"zeit":"2026-11-19 12:32","geraet":"geschlossen (Speicher)"}

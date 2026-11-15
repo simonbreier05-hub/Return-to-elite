@@ -50,3 +50,20 @@ Aufruf: `node scripts/simulation/ui.mjs <person> <befehl>`. Immer VOR jedem tap 
 ## Tag 3 12:05
 - Pause petra: Fenster laufendes Zimmer „Pausieren“ → „Pause“ (Index 4) → später „Fortsetzen“. Keine Dauer/Endzeit sichtbar. Stand 12:06: maria 5 erledigt/17 offen (312 läuft), petra 10/11 (530 läuft).
 - Tag 3 13:00: Hilfsfunktion nicht parallel mit Fertig-Schritt mischen (Gerät überlappt). Glocke: Knopf „N neue Meldungen Öffnen“. Entfernte Zimmer nur als Glocken-Eintrag „Zimmer entfernt“.
+
+## Feedback Tag 3
+- Würde ich gern damit arbeiten? An einem Engpass-Tag nein: 23–25 Zimmer, davon 17 Abreisen, und die App sagt nur „über dem üblichen Wert von 10–12/Tag“, nie „schaffst du nicht“.
+- Größter Ärger: Suite 304 (140 min) ist eine Zeile wie jede andere, ohne Sollzeit; Zimmer wurden mir um 13:00 weggenommen nur als Glocken-Eintrag, ohne Pop-up.
+- Zeit gespart: Zwei-Tipp-Fertig, Reihenfolge der App; Pause am Zimmer in zwei Tipps (petra).
+- Wunsch: Restzeit-/Prognosezeile „noch N Zimmer, ca. X Std, Schicht bis 16:30“. Wunsch: Suite-Marker + Sollzeit im Fenster. Wunsch: Pause mit Dauer/Endzeit in der Liste.
+- Angst: Zimmer ohne Rücksprache weg, Last unbemerkt zu hoch; Level-1 (petra) mit 21 Zimmern und Suiten ohne Hilfshinweis.
+
+## Tag 4 08:00 (Ablösung-Info)
+- Schnellster Weg Wäsche/Green/Last: `api GET /api/lists/housekeeper --speichern <Datei>` (Felder `laundry`, `green`, `kind`, `credits`); Hemd ist nur ein Symbol (kein Text, nicht in `look`). 14 Hemden sichtbar + 132 Green (maria, kein Hemd mehr) = 15. maria 12 (112/310/312 Wäsche), petra 14 (207/217), fatima 9. 08:02 Meldung "N Zimmer wurden dir zugeteilt" = Handzuteilungen ohne Tagesplan (nackte Nummern, 0 Credits).
+
+## Feedback Tag 4
+- Würde ich gern damit arbeiten? An einem ruhigen Tag ja: 9-14 Zimmer, Zwei-Tipp-Start/Fertig, Rückgängig 8 Minuten nach Fertig; fühlt sich anders als der Engpass-Tag 3 (23-25 Zimmer) ruhig an.
+- Größter Ärger: Hemd-Symbol ohne Text, keine Wäsche-Bestätigung beim Fertigmelden; Altzimmer von gestern als nackte Nummern (fatima 105/109 = Suiten, 0 Credits) und "Zimmer 9" bei "5 Credits" ohne Erklärung.
+- Zeit gespart: Reihenfolge der App, Pause am Zimmer in zwei Tipps (Pause, Fortsetzen).
+- Wunsch: Text "Bettwäsche + Handtücher wechseln" am Hemd. Wunsch: Altzimmer mit Art/Suite/Sollzeit anzeigen. Wunsch: Rush klar als "Rush" melden.
+- Angst: Vergessener Wäschewechsel wird trotzdem als erledigt gebucht; Zimmer ohne Rücksprache ergänzt (Last 5 -> 9).

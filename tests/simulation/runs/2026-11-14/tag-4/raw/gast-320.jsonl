@@ -1,0 +1,6 @@
+{"zeit":"2026-11-19 12:32","befehl":"open-guest","args":[],"ms":1587}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["4"],"ms":686}
+{"zeit":"2026-11-19 12:32","befehl":"fill","args":["8","La douche fuit"],"ms":234}
+{"zeit":"2026-11-19 12:32","befehl":"upload","args":["tests/simulation/assets/mangel.png"],"ms":1567}
+{"zeit":"2026-11-19 12:32","befehl":"tap","args":["10"],"ms":623}
+{"zeit":"2026-11-19 12:32","geraet":"geschlossen (Speicher)"}

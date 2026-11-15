@@ -1,0 +1,33 @@
+── dm · 2026-11-19 07:30 · /planung · FENSTER offen
+Plan prüfen und bestätigen
+70 von 70 Zimmern zugeteilt
+Aylin Kaya
+⚠
+8 Zimmer · 8,5 / 9,6–12,6
+Elena Popescu
+6 Zimmer · 6 / 5,6–8,6
+Fatima Benali
+⚠
+5 Zimmer · 5 / 5,6–8,6
+Grace Okafor
+10 Zimmer · 10 / 9,6–12,6
+Joanna Kowalska
+10 Zimmer · 10 / 9,6–12,6
+Lucia Ferrari
+10 Zimmer · 10 / 9,6–12,6
+Maria Silva
+11 Zimmer · 11 / 9,6–12,6
+Petra Novak
+10 Zimmer · 10 / 9,6–12,6
+Aylin Kaya wird voraussichtlich nicht vor Schichtende fertig (geschätzt 7:46 h, Schicht 7:30 h).
+Grace Okafor wird voraussichtlich nicht vor Schichtende fertig (geschätzt 9:56 h, Schicht 7:30 h).
+Joanna Kowalska wird voraussichtlich nicht vor Schichtende fertig (geschätzt 9:53 h, Schicht 7:30 h).
+Lucia Ferrari wird voraussichtlich nicht vor Schichtende fertig (geschätzt 9:51 h, Schicht 7:30 h).
+Maria Silva wird voraussichtlich nicht vor Schichtende fertig (geschätzt 12:24 h, Schicht 7:30 h).
+Maria Silva arbeitet auf 3 Etagen (1, 2, 3). Erlaubt sind 2.
+Petra Novak wird voraussichtlich nicht vor Schichtende fertig (geschätzt 9:54 h, Schicht 7:30 h).
+Mehr Kräfte als nötig: benötigt werden 7 Housekeeper bei 11 Zimmern je Vollze …[gekürzt: mehr mit `look --mehr` oder `look --suche <Wort>`]
+Bedienelemente (3):
+[0] knopf "Schließen"
+[1] knopf "Abbrechen"
+[2] knopf "Jetzt bestätigen"
