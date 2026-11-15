@@ -33,3 +33,10 @@
 - Allergiker-Zimmer 219: keine Ausstattungs-Aufgabe. 17 Aufgaben bis 11:00 erledigt (per Aufruf).
 ## Feedback Tag 3 (Vormittag) - Techniker
 - inbox leer, Liste nur 3 erledigte Auftraege von gestern; keine Opera-Technik-Traces (3 Soll). 13:00 Gast-Mangel 322 steht an.
+
+## Feedback Tag 3 - Technik/Hausmann
+- Gast-Mangel mit Foto kam sofort, Foto im Fenster sichtbar: gut. Außer Betrieb mit Datum in 3 Schritten, aber belegtes Zimmer ohne Rückfrage/Warnung.
+- Ärger: "Bestaetigen" (Annehmen) und "Als erledigt markieren" sind zwei ähnliche Knöpfe; Erledigt geht ohne Notiz ("optional"); nach Erledigt bleibt Zimmer 322 außer Betrieb bis 17:00, nichts setzt es zurück, Auftrag und Zimmerstatus widersprechen sich.
+- Hausmann: Traces vom Vortag (7) fehlen, Einmal-Aufgabe nur als Wiederkehrend (Altlast); nichts für Allergiker-Zimmer. Erledigen per api schnell.
+- Wunsch: Erledigt = Notiz Pflicht und Frage "Zimmer wieder in Betrieb?"; Einmal-Aufgabe für Hausmann; Technik kann Mangel melden.
+- Angst: Zimmer bleibt versehentlich gesperrt, Gast sitzt im defekten Zimmer ohne Info.

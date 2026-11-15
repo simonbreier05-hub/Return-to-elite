@@ -66,3 +66,17 @@
 - Zimmer 126/127 standen morgens „freigegeben“ obwohl gestern nicht gereinigt; Verlauf nur per api, Alt-Zuteilungen von gestern hängen an den Zimmern. Wunsch: beim Morgen-Init Zimmer mit letztem Eintrag DIRTY nicht auf INSPECTED setzen, oder Hinweis „Letzte Reinigung: gestern 09:00“.
 - „Nicht im Service“ ohne Grund und ohne Gast-/FO-Meldung; Zähler stimmen (zu reinigen −1), FO sieht nur „OUT_OF_SERVICE“. Wunsch: Grund-Auswahl („Personalmangel, Gast informiert“) + Meldung an FO + Marker „nachholen“.
 - Queue weiter ohne ETA/VIP-Sortierung (VIP 337 ETA sprang auf 10:00 und stand hinten); Suiten-Abnahme ohne Checkliste/Foto. Zeit gespart: Direktknopf „Prüfen & freigeben“, bulk-assign per api. Angst: Ein-Tipp-Krankmeldung, unsichtbare Überlast, Gast steht vor ungereinigtem Zimmer.
+## Tag 3, 12:10
+- Glocke: Knopf „Benachrichtigungen (50)“, Liste chronologisch absteigend, Deckel 50; Check-outs „Ausgecheckt · 10:00“ je Zimmer einzeln. api mit `--speichern <Datei>` für lange Antworten. Queue-Abnahme per api: `api POST /api/rooms/<id>/status {"status":"INSPECTED"}` (Ids aus /api/lists/supervisor, status CLEAN) ~0,7 s je Zimmer.
+- Sammelmeldung „heute nicht gereinigt“: keine Funktion; Behelf Chat `/chat` -> Datenschutz „Verstanden“ -> „# Front Office“ (Nr. per look --suche) -> fill Textfeld -> Senden (nächste Nr.).
+## Tag 3, 14:30
+- Mangel-Dialog (Hinweis „Mangel gemeldet“) hat nur Kategorie/Text/Zeit, kein Foto; Zimmerfenster „MÄNGEL“-Abschnitt ebenfalls. DM-Chat: /chat -> Direktnachricht-Eintrag (Felix Ott) -> Textfeld (Nr. via look --suche „Nachricht“) -> Nr+1 = Senden. Nummern in /chat nach Datenschutz „Verstanden“ anders als ohne Dialog.
+- Zimmer-Notiz vom FO zu 514 nur per api detail lesbar (notes[].body); freie Zimmer: api /api/rooms filtern (INSPECTED, VACANT, arrivals leer).
+## Feedback Tag 3
+- Würde ich damit arbeiten? Mit 4 Kräften nur mit Krücken: Zuteilen und Abnehmen sind schnell, aber der Engpass selbst wird von der App nicht geführt.
+- Größter Ärger: Marias Last waren am Ende nur Suiten (17 Zimmer, ca. 1080 Min gegen ca. 260 Min Restschicht), die App zeigt nur „Überlast“ ohne Hochrechnung, ohne Zielzimmer und ohne Warnung bei Level 1 + Suite; ich musste rechnen und per api verteilen.
+- „Nicht im Service“ ohne Grund und ohne Meldung an FO/Gast; 323 stand weiter bei der kranken Sena; „heute nicht gereinigt“ als Sammelliste an FO/DM gibt es nicht (nur Chat-Text), Übergabe ist englischer Fließtext.
+- Gast-Mangel 322 ohne Foto beim Supervisor, belegtes Zimmer „Außer Betrieb“ ohne Rückholhinweis; Zimmerwechsel nur als Notiz/Chat, keine Freigabe, keine freie-Zimmer-Suche.
+- Zeit gespart: Direktknöpfe „Prüfen & freigeben“, Schnellwahl bei Ablehnung, bulk-assign, Lesebestätigung (Zahl).
+- Wunsch: Engpass-Zeile „Personal reicht nicht: Bedarf N Min, Kapazität M Min“ + Vorschlag, was liegen bleibt; Knopf „Heute nicht reinigen“ (Bleiber, mit Grund, Meldung an FO/Gast) + Sammelliste; Stufe der Kraft und Suite-Warnung im Zuteilen-Dialog; Foto im Mangel-Dialog; Wechsel-Freigabe mit freier-Zimmer-Suche.
+- Angst: Gast vor ungereinigtem Zimmer ohne Vorwarnung, Ein-Tipp-Krankmeldung, Level-1-Kraft in Suiten ohne Warnung, bewusst verschwiegene Rückstände beim Schichtwechsel.

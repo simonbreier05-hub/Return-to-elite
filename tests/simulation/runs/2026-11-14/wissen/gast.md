@@ -17,3 +17,9 @@
 ## Feedback Tag 3 (Vormittag) - Gast
 - 136/221/231: Wuensche in 2-4 Tipps, aber Screen weiter nur DE/EN ohne Namen; Status nach 1 h noch "Eingegangen" obwohl Zimmer 231 schon gereinigt ist; 13-Uhr-Zeit nicht sichtbar.
 - Angst: Wer einen gueltigen Code eines anderen Zimmers kennt, kann dort schreiben (DND bei 221 per Versehen gesetzt, zurueckgenommen); falscher Code zeigt nichts (gut).
+
+## Feedback Tag 3 - Gast
+- Wünsche (DND, Reinigung sofort/ab 13, Mangel mit Foto, DND zurück) in 2-4 Tipps; Screen weiter nur DE/EN, ohne Namen.
+- Ärger: Status bleibt "Eingegangen" (231 nach 1 h gereinigt), Uhrzeit 13:00 nicht sichtbar; bei Personalmangel (136) erfahre ich nicht, dass heute nicht gereinigt wird, und "Sofort" weckt falsche Erwartung.
+- Wunsch: Hinweis "heute eingeschränkt gereinigt, Nachmittag/Zeitfenster"; Bearbeiter/Status/Uhrzeit sichtbar; Gastsprache.
+- Angst: gültiger Code eines anderen Zimmers erlaubt Schreiben; Foto geht an Technik, ich sehe nicht an wen.

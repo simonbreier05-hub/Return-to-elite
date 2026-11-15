@@ -1,0 +1,22 @@
+{"zeit":"2026-11-18 13:00","befehl":"open","args":["/"],"ms":1931}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["10"],"ms":802}
+{"zeit":"2026-11-18 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 13:01","befehl":"fill","args":["1","221"],"fehler":"Element [1] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-18 13:01","befehl":"fill","args":["3","14:00"],"fehler":"Element [3] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-18 13:01","befehl":"fill","args":["4","18:00"],"fehler":"Element [4] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-18 13:01","befehl":"fill","args":["5","Museumsinsel"],"fehler":"Element [5] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["7"],"fehler":"Element [7] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-18 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["10"],"fehler":"Element [10] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-18 13:01","befehl":"fill","args":["1","221"],"fehler":"Element [1] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":263}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["10"],"ms":723}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":160}
+{"zeit":"2026-11-18 13:01","befehl":"fill","args":["1","221"],"ms":246}
+{"zeit":"2026-11-18 13:01","befehl":"fill","args":["3","14:00"],"ms":237}
+{"zeit":"2026-11-18 13:01","befehl":"fill","args":["4","18:00"],"ms":240}
+{"zeit":"2026-11-18 13:01","befehl":"fill","args":["5","Museumsinsel"],"ms":237}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["7"],"ms":610}
+{"zeit":"2026-11-18 13:02","geraet":"geschlossen (Speicher)"}

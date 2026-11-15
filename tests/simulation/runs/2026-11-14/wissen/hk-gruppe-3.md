@@ -47,3 +47,4 @@
 
 ## Tag 3 12:05
 - joanna: DND-Erinnerung 136 um 12:00 mit Ton + dringendem Pop-up (erscheint beim nächsten `open`/inbox). Stand: 10 erledigt/13 offen (532 läuft).
+- Tag 3 14:30: Offline-Test ok (Banner, beides nachgeholt). Chat: Fußleiste „Nachrichten“ > „Verstanden“ > „# Housekeeping“; Eingabe Nr. per `look` (Index 7), „Senden“. Ablehnung (Nacharbeit) kommt auch nach Fertigmeldung: Zimmer „Reinigung starten“ dann „Als rein markieren“.

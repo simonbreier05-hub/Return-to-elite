@@ -177,3 +177,50 @@
 {"zeit":"2026-11-18 12:05","befehl":"look","args":[],"ms":579}
 {"zeit":"2026-11-18 12:05","befehl":"fill","args":["1","Gast 323 an Rezeption: moechte heute Nachmittag gereinigt werden, bitte Supervisor prüfen"],"ms":228}
 {"zeit":"2026-11-18 12:05","befehl":"tap","args":["Senden"],"ms":611}
+{"zeit":"2026-11-18 13:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-18 13:00","befehl":"open","args":["/"],"ms":2031}
+{"zeit":"2026-11-18 13:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-18 13:00","befehl":"open","args":["/chat"],"ms":1706}
+{"zeit":"2026-11-18 13:00","befehl":"tap","args":["1"],"ms":1102}
+{"zeit":"2026-11-18 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 13:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-18 13:00","befehl":"tap","args":["11"],"fehler":"Element [11] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-18 13:00","befehl":"back","args":[],"ms":1040}
+{"zeit":"2026-11-18 13:00","befehl":"look","args":[],"ms":160}
+{"zeit":"2026-11-18 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 13:02","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-18 13:02","befehl":"open","args":["/chat"],"ms":2010}
+{"zeit":"2026-11-18 13:02","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-18 13:02","befehl":"tap","args":["1"],"ms":657}
+{"zeit":"2026-11-18 13:02","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-18 13:02","befehl":"tap","args":["11"],"ms":629}
+{"zeit":"2026-11-18 13:02","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-18 13:02","befehl":"tap","args":["12"],"ms":601}
+{"zeit":"2026-11-18 13:02","befehl":"fill","args":["17","Verstanden, 136 hat selbst Reinigung sofort bestellt, 323 war an der Rezeption; Gaeste 123/124/132/221/229/237 informiere ich bei Kontakt"],"fehler":"elementHandle.fill: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m    - fill(\"Verstanden, 136 hat selbst Reinigung sofort bestellt, 323 war an der Rezeption; Gaeste 123/124/132/221/229/237 informiere ich bei Kontakt\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, "}
+{"zeit":"2026-11-18 14:30","befehl":"open","args":["/front-office"],"ms":1974}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":173}
+{"zeit":"2026-11-18 14:30","befehl":"tap","args":["5"],"ms":702}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-18 14:30","befehl":"fill","args":["6","514"],"ms":237}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-18 14:30","befehl":"tap","args":["7"],"ms":634}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-18 14:30","befehl":"fill","args":["1","VIP-Gast 514 wuenscht anderes Zimmer (Zimmerwechsel), bitte Supervisor klaeren"],"ms":238}
+{"zeit":"2026-11-18 14:30","befehl":"tap","args":["Senden"],"ms":667}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-18 14:30","befehl":"tap","args":["0"],"ms":641}
+{"zeit":"2026-11-18 14:30","api":"POST /api/chat/channels","status":405}
+{"zeit":"2026-11-18 14:30","befehl":"api","args":["POST","/api/chat/channels"],"ms":36}
+{"zeit":"2026-11-18 14:30","befehl":"open","args":["/chat"],"ms":5222}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-18 14:30","befehl":"tap","args":["12"],"ms":701}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":173}
+{"zeit":"2026-11-18 14:30","befehl":"fill","args":["16","514 VIP-Bleiber will Zimmerwechsel, Notiz am Zimmer liegt. Bitte freigeben/zuweisen."],"ms":278}
+{"zeit":"2026-11-18 14:30","befehl":"tap","args":["17"],"ms":613}
+{"zeit":"2026-11-18 14:30","api":"GET /api/rooms?q=533","status":200}
+{"zeit":"2026-11-18 14:30","befehl":"api","args":["GET","/api/rooms?q=533","--speichern","C:/Users/AP10/AppData/Local/Temp/r533.json"],"ms":52}
+{"zeit":"2026-11-18 14:30","api":"POST /api/rooms/cmwgo9t03004b09rw8rxuj73l/checkout","status":200}
+{"zeit":"2026-11-18 14:30","befehl":"api","args":["POST","/api/rooms/cmwgo9t03004b09rw8rxuj73l/checkout"],"ms":252}
+{"zeit":"2026-11-18 14:31","geraet":"geschlossen (Speicher)"}

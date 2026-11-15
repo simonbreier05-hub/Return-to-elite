@@ -1,0 +1,11 @@
+{"zeit":"2026-11-18 13:00","befehl":"open-guest","args":[],"ms":1682}
+{"zeit":"2026-11-18 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 13:00","befehl":"tap","args":["4"],"fehler":"Element [4] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-18 13:00","befehl":"open-guest","args":[],"ms":1567}
+{"zeit":"2026-11-18 13:00","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-18 13:00","befehl":"tap","args":["4"],"ms":885}
+{"zeit":"2026-11-18 13:00","befehl":"fill","args":["8","Shower is dripping"],"ms":255}
+{"zeit":"2026-11-18 13:00","befehl":"upload","args":["tests/simulation/assets/mangel.png"],"ms":1562}
+{"zeit":"2026-11-18 13:00","befehl":"look","args":[],"ms":156}
+{"zeit":"2026-11-18 13:00","befehl":"tap","args":["10"],"ms":650}
+{"zeit":"2026-11-18 13:01","geraet":"geschlossen (Speicher)"}

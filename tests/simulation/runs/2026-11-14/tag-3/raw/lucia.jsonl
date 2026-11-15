@@ -148,3 +148,108 @@
 {"zeit":"2026-11-18 12:05","befehl":"open","args":["/attendant"],"ms":1452}
 {"zeit":"2026-11-18 12:05","befehl":"look","args":[],"ms":166}
 {"zeit":"2026-11-18 12:06","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 13:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 13:00","befehl":"open","args":["/"],"ms":2134}
+{"zeit":"2026-11-18 13:00","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-18 13:00","befehl":"look","args":[],"ms":160}
+{"zeit":"2026-11-18 13:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-18 13:00","befehl":"look","args":["--suche","Glocke"],"ms":170}
+{"zeit":"2026-11-18 13:00","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-18 13:00","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Zimmer zugeteilt 1 Zimmer wurden dir zugeteilt: 323. ✕"}}
+{"zeit":"2026-11-18 13:00","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-18 13:00","befehl":"tap","args":["32 neue Meldungen Öffnen"],"ms":772}
+{"zeit":"2026-11-18 13:00","befehl":"key","args":["Escape"],"ms":356}
+{"zeit":"2026-11-18 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 13:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":["--suche","228"],"fehler":"page.waitForTimeout: Target page, context or browser has been closed"}
+{"zeit":"2026-11-18 13:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":[],"fehler":"Cannot read properties of undefined (reading 'unicode')"}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["Als rein markieren"],"fehler":"Nichts Sichtbares mit „Als rein markieren“ gefunden."}
+{"zeit":"2026-11-18 13:01","befehl":"key","args":["Escape"],"ms":333}
+{"zeit":"2026-11-18 13:01","befehl":"open","args":["/attendant"],"ms":1793}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":["--suche","229"],"ms":174}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["11"],"ms":1017}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["Reinigung starten"],"ms":703}
+{"zeit":"2026-11-18 13:01","befehl":"key","args":["Escape"],"ms":336}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":["--suche","229"],"ms":171}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["10"],"ms":700}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["Als rein markieren"],"ms":643}
+{"zeit":"2026-11-18 13:01","befehl":"key","args":["Escape"],"ms":338}
+{"zeit":"2026-11-18 13:01","befehl":"open","args":["/attendant"],"ms":1825}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":["--suche","237"],"ms":186}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["11"],"ms":986}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["Reinigung starten"],"ms":694}
+{"zeit":"2026-11-18 13:01","befehl":"key","args":["Escape"],"ms":348}
+{"zeit":"2026-11-18 13:01","befehl":"open","args":["/attendant"],"ms":1612}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":172}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":175}
+{"zeit":"2026-11-18 13:02","befehl":"look","args":["--suche","228"],"ms":170}
+{"zeit":"2026-11-18 13:02","befehl":"tap","args":["9"],"ms":721}
+{"zeit":"2026-11-18 13:02","befehl":"tap","args":["Als rein markieren"],"ms":714}
+{"zeit":"2026-11-18 13:02","befehl":"key","args":["Escape"],"ms":344}
+{"zeit":"2026-11-18 13:02","befehl":"open","args":["/attendant"],"ms":1670}
+{"zeit":"2026-11-18 13:02","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-18 14:30","befehl":"open","args":["/attendant"],"ms":1655}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-18 14:30","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-18 14:30","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-18 14:30","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Lukas Hoffmann Bitte Wäschewagen bis 16:15 zurück in den Office-Raum ✕"}}
+{"zeit":"2026-11-18 14:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 14:31","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 14:31","befehl":"open","args":["/attendant"],"ms":1882}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":[],"ms":157}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":["--suche","237"],"ms":170}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["9"],"ms":712}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["Als rein markieren"],"ms":698}
+{"zeit":"2026-11-18 14:31","befehl":"key","args":["Escape"],"ms":336}
+{"zeit":"2026-11-18 14:31","befehl":"open","args":["/attendant"],"ms":1647}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":[],"ms":175}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":["--suche","323"],"ms":163}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["10"],"ms":703}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["Reinigung starten"],"ms":698}
+{"zeit":"2026-11-18 14:31","befehl":"key","args":["Escape"],"ms":340}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":["--suche","323"],"ms":166}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["9"],"ms":625}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["Als rein markieren"],"ms":669}
+{"zeit":"2026-11-18 14:31","befehl":"key","args":["Escape"],"ms":358}
+{"zeit":"2026-11-18 14:31","befehl":"open","args":["/attendant"],"ms":1736}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":[],"ms":165}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":["--suche","104"],"ms":162}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["10"],"ms":693}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["Reinigung starten"],"ms":688}
+{"zeit":"2026-11-18 14:31","befehl":"key","args":["Escape"],"ms":368}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":["--suche","104"],"ms":159}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["9"],"ms":607}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["Als rein markieren"],"ms":673}
+{"zeit":"2026-11-18 14:31","befehl":"key","args":["Escape"],"ms":336}
+{"zeit":"2026-11-18 14:31","befehl":"open","args":["/attendant"],"ms":1651}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":["--suche","105"],"ms":161}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["10"],"ms":713}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["Reinigung starten"],"ms":676}
+{"zeit":"2026-11-18 14:31","befehl":"key","args":["Escape"],"ms":369}
+{"zeit":"2026-11-18 14:32","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 14:33","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 14:33","befehl":"open","args":["/attendant"],"ms":1857}
+{"zeit":"2026-11-18 14:33","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-18 14:33","befehl":"open","args":["/attendant"],"ms":1644}
+{"zeit":"2026-11-18 14:33","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-18 14:34","befehl":"open","args":["/attendant"],"ms":1614}
+{"zeit":"2026-11-18 14:34","befehl":"tap","args":["Nachrichten"],"ms":760}
+{"zeit":"2026-11-18 14:34","befehl":"tap","args":["Verstanden"],"ms":616}
+{"zeit":"2026-11-18 14:34","befehl":"look","args":[],"ms":172}
+{"zeit":"2026-11-18 14:34","befehl":"tap","args":["Housekeeping"],"ms":646}
+{"zeit":"2026-11-18 14:35","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-18 14:35","befehl":"fill","args":["9","Verstanden, 16:15 Wagen zurueck."],"fehler":"elementHandle.fill: Error: Input of type \"checkbox\" cannot be filled\nCall log:\n\u001b[2m    - fill(\"Verstanden, 16:15 Wagen zurueck.\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"}
+{"zeit":"2026-11-18 14:35","befehl":"tap","args":["Senden"],"ms":5598}
+{"zeit":"2026-11-18 14:35","befehl":"open","args":["/attendant"],"ms":1530}
+{"zeit":"2026-11-18 14:35","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-18 14:35","befehl":"look","args":["--suche","514"],"ms":174}
+{"zeit":"2026-11-18 14:35","befehl":"open","args":["/chat"],"ms":1586}
+{"zeit":"2026-11-18 14:35","befehl":"tap","args":["Housekeeping"],"ms":730}
+{"zeit":"2026-11-18 14:35","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-18 14:36","befehl":"fill","args":["7","Verstanden, Wagen 16:15 zurueck."],"ms":253}
+{"zeit":"2026-11-18 14:36","befehl":"tap","args":["Senden"],"ms":642}

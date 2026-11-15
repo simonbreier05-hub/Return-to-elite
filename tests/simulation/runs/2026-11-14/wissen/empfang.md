@@ -49,3 +49,16 @@
 ## Feedback Tag 3 (Vormittag) - Concierge
 - Vormittag keine Aufgabe; Ausflug 221 (14:00-18:00) steht an, Gast 221 hat Reinigung ab 13 Uhr gewuenscht (Konflikt Ausflug/Reinigung nicht sichtbar).
 - Tag 3 12:05: Zimmer "Nicht im Service" belegt (323): FO-Zimmerfenster zeigt nur Status + HK + Notizfeld; keine Begründung, kein Angebot-Knopf. Realistisch: Notiz + Chat an Supervisor.
+
+## Feedback Tag 3 - FO
+- Würde ungern so arbeiten: Check-outs (31) wieder einzeln, Mehrfachauswahl fehlt; Zimmerwechsel nur Notiz + Chat.
+- Größter Ärger: belegtes Zimmer "Nicht im Service" ohne Grund; Supervisor-Liste "heute nicht gereinigt" lag 51 min ungelesen (kein Pop-up beobachtet) und ist nach Stunden veraltet; Gäste informieren kann ich nur per Anruf.
+- Zeit gespart: Schnellsuche mit Zimmerfenster, Rush/Late C/O in 2 Tipps.
+- Wunsch: "DND aufheben" für FO; Früh-Markierung meldet ans HK; Mehrfach-Check-out; Zimmerwechsel; Hinweis "heute nicht gereinigt" je Zimmer im FO-Fenster mit Grund und Nachmittagszeit.
+- Wunsch: Warnung Late C/O vs. Anreise; Markierung für Früh-Abreiser.
+- Angst: VIP in ein ungeprüftes/belegtes Zimmer einchecken; Gäste mit falscher Reinigungszusage.
+
+## Feedback Tag 3 - Concierge
+- Ausflug erfassen schnell (5 Felder); Konflikt Ausflug vs. Reinigung (221: Reinigung ab 13, Ausflug 14-18) nicht sichtbar.
+- Wunsch: Ausflug bearbeiten/löschen; Hinweis ans Housekeeping "Gast außer Haus bis 18:00".
+- Angst: Ausflüge nicht korrigierbar.

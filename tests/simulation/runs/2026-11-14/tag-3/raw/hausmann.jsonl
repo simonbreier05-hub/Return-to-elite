@@ -73,3 +73,10 @@
 {"zeit":"2026-11-18 12:06","befehl":"api","args":["PATCH","/api/traces/cmwi3juca00h709a85rglm4d0","{\"status\":\"DONE\"}"],"ms":171}
 {"zeit":"2026-11-18 12:06","api":"PATCH /api/traces/cmwi3jucf00h909a8w5qgrrrb","status":200,"gesendet":{"status":"DONE"}}
 {"zeit":"2026-11-18 12:06","befehl":"api","args":["PATCH","/api/traces/cmwi3jucf00h909a8w5qgrrrb","{\"status\":\"DONE\"}"],"ms":170}
+{"zeit":"2026-11-18 14:31","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-18 14:31","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/hm2.json"],"ms":59}
+{"zeit":"2026-11-18 14:31","api":"PATCH /api/traces/cmwi3juim00il09a86w2lfixr","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 14:31","befehl":"api","args":["PATCH","/api/traces/cmwi3juim00il09a86w2lfixr","{\"status\":\"DONE\"}"],"ms":163}
+{"zeit":"2026-11-18 14:31","api":"GET /api/room-tasks","status":404}
+{"zeit":"2026-11-18 14:31","befehl":"api","args":["GET","/api/room-tasks"],"ms":29}
+{"zeit":"2026-11-18 14:32","geraet":"geschlossen (Speicher)"}

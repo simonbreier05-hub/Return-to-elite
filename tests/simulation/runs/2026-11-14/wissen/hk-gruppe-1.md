@@ -49,3 +49,4 @@ Aufruf: `node scripts/simulation/ui.mjs <person> <befehl>`. Immer VOR jedem tap 
 
 ## Tag 3 12:05
 - Pause petra: Fenster laufendes Zimmer „Pausieren“ → „Pause“ (Index 4) → später „Fortsetzen“. Keine Dauer/Endzeit sichtbar. Stand 12:06: maria 5 erledigt/17 offen (312 läuft), petra 10/11 (530 läuft).
+- Tag 3 13:00: Hilfsfunktion nicht parallel mit Fertig-Schritt mischen (Gerät überlappt). Glocke: Knopf „N neue Meldungen Öffnen“. Entfernte Zimmer nur als Glocken-Eintrag „Zimmer entfernt“.

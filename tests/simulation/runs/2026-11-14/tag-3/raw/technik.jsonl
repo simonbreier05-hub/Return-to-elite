@@ -3,3 +3,32 @@
 {"zeit":"2026-11-18 09:00","befehl":"inbox","args":[],"ms":0}
 {"zeit":"2026-11-18 09:00","befehl":"look","args":[],"ms":158}
 {"zeit":"2026-11-18 09:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 13:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 13:01","befehl":"open","args":["/"],"ms":1855}
+{"zeit":"2026-11-18 13:01","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":157}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":175}
+{"zeit":"2026-11-18 13:01","befehl":"tap","args":["8"],"ms":821}
+{"zeit":"2026-11-18 13:01","befehl":"fill","args":["7","2026-11-18T17:00"],"ms":245}
+{"zeit":"2026-11-18 13:01","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-18 13:02","befehl":"tap2","args":["8"],"ms":1078}
+{"zeit":"2026-11-18 13:02","api":"GET /api/rooms?q=322","status":200}
+{"zeit":"2026-11-18 13:02","befehl":"api","args":["GET","/api/rooms?q=322"],"ms":44}
+{"zeit":"2026-11-18 14:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 14:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 14:30","befehl":"open","args":["/"],"ms":1991}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["8"],"ms":888}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-18 14:31","befehl":"tap2","args":["10"],"ms":1035}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["10"],"ms":602}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":[],"ms":157}
+{"zeit":"2026-11-18 14:31","befehl":"tap2","args":["2"],"ms":1055}
+{"zeit":"2026-11-18 14:31","api":"GET /api/rooms?q=322","status":200}
+{"zeit":"2026-11-18 14:31","befehl":"api","args":["GET","/api/rooms?q=322"],"ms":48}
+{"zeit":"2026-11-18 14:31","befehl":"look","args":[],"ms":173}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["3"],"ms":588}
+{"zeit":"2026-11-18 14:31","befehl":"fill","args":["4","Duschkopf getauscht"],"ms":240}
+{"zeit":"2026-11-18 14:31","befehl":"tap","args":["Senden"],"ms":652}
+{"zeit":"2026-11-18 14:31","geraet":"geschlossen (Speicher)"}
