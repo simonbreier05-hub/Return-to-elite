@@ -37,3 +37,10 @@
 - Zeit gespart: Anreisezeit im Fenster, klare Farben, Pause mit Grund in zwei Tipps.
 - Wunsch: Hinweis „nicht reinigen“ in der Listenzeile + Start sperren/warnen. Wunsch: Hinweis erledigt sich beim Check-out. Wunsch: Vorzeitig abgereist = Zeile wird „Abreise“ und heute reinigbar. Wunsch: Pause mit Dauer in der Liste.
 - Angst: Falsch gereinigtes Zimmer mit Gast, VIP-Fehler, Zimmer 424/429-Hinweis „für morgen“ verwirrt.
+
+## Tag 3 08:00 (Ablösung-Info)
+- joanna 17 Zimmer (19 Credits), hat 218 (Turn, Allergie-Hinweis nur im Fenster, englisch) und 219; 301 läuft (Hemd). Stand 08:03.
+
+## Feedback Tag 3 (Vormittag)
+- joanna: 126/127 (gestern ungereinigt) kamen als nackte Nummern ohne Gast, Art oder Hinweis auf Etage 1 (nicht meine Etagen). 219 (Allergiker) ohne Hinweis, 218 nur englisch im Fenster. Wunsch: Zeile „Allergiker/federfrei“ deutsch + Marker in der Liste; „gestern nicht gereinigt“ als Hinweis.
+- Mit 23 Zimmern nach Senas Ausfall ist die Last hoch; keine Zeit-Anzeige.

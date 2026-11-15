@@ -12,3 +12,8 @@
 - Gut: Anreise-Gast (105) vor Check-in sieht nur "nicht verfügbar", keine fremden Daten.
 - Wunsch: Gastsprache anwenden; Wunschzeit und Bearbeiter im Status sichtbar; Mangelstatus ("Behoben").
 - Angst: Foto im Mangel geht an Technik; Gast sieht nicht, wer es sieht.
+- Tag 3: in Git Bash vor `open /g/...` `export MSYS_NO_PATHCONV=1` (sonst wird /g/ zu g:/). Fremder/falscher Code -> "Zurzeit nicht verfuegbar", api 404 "Not available.". Gueltiger Code eines anderen Zimmers erlaubt Schreiben (nicht tun!). DND zuruecknehmen: Knopf "Bitte nicht stoeren ist aktiv" -> Zuruecknehmen.
+
+## Feedback Tag 3 (Vormittag) - Gast
+- 136/221/231: Wuensche in 2-4 Tipps, aber Screen weiter nur DE/EN ohne Namen; Status nach 1 h noch "Eingegangen" obwohl Zimmer 231 schon gereinigt ist; 13-Uhr-Zeit nicht sichtbar.
+- Angst: Wer einen gueltigen Code eines anderen Zimmers kennt, kann dort schreiben (DND bei 221 per Versehen gesetzt, zurueckgenommen); falscher Code zeigt nichts (gut).

@@ -29,3 +29,10 @@
 - Zeit gespart: Fertigmelden in zwei Tipps, VIP/Anreise im Fenster, Nacharbeit mit Grund.
 - Wunsch: Ton/Pop-up bei Ablehnung. Wunsch: Nach Krankmeldung „Dein Dienst ist beendet“. Wunsch: Wenn ich fertig bin, Angebot „Kollegin helfen“ statt Stillstand.
 - Angst: Zimmer ohne Rücksprache wegzunehmen, alte Gast-Notizen, Nachricht unbemerkt.
+
+## Tag 3 08:00 (Ablösung-Info)
+- lucia 16 Zimmer (19,5 Credits), sena 15 (17,25). Hemd bei 131 (lucia), 124 (sena). Zimmerart/Suite nirgends sichtbar. Start: `tap "<Zeilentext>"` dann `tap "Reinigung starten"`. Stand 08:03: lucia 222 läuft (Service Now-Wunsch von gestern 10:02 als Altlast im Fenster), sena 112 läuft.
+
+## Feedback Tag 3 (Vormittag)
+- lucia (Level 1): Gast-Wunsch „jetzt reinigen“ (231) kam nur als „neuer Gastwunsch“ ohne Pop-up; die Zeile ist nicht markiert. Nacharbeit 222 mit Grund und dringendem Pop-up war gut.
+- sena (krank 09:00): Ihr Handy zeigt nur „Zimmer von deiner Liste genommen“ (9 Meldungen), kein „Dein Dienst ist beendet“. Level-1-Kräfte sehen Suiten nirgends als solche; ich merke es erst an den Credits. Wunsch: Hinweis „anspruchsvolles Zimmer / Hilfe holen“.

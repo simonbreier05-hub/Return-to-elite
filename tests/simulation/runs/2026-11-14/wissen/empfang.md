@@ -39,3 +39,12 @@
 - Ärger: Housekeeping nicht direkt erreichbar (Chat nur Einzelpersonen: Supervisoren, DM, Technik, FO, Hausmann; kein Abteilungskanal).
 - Wunsch: Reinigungsstand des Zimmers direkt in der Ausflugszeile, Hinweis an HK "Gast außer Haus bis 18:00".
 - Angst: Ausflug nicht bearbeitbar/löschbar bei Planänderung.
+- Tag 3 08:00: FO zeigt keine Markierung fuer Fruehabreiser (126/127/424/429/525); Status nur per api GET /api/rooms?q=<Nr>. Kachel "Zimmer bereit 0/26" widerspricht Zeilen "Gereinigt - wird geprueft".
+
+## Feedback Tag 3 (Vormittag) - FO
+- 31 Check-outs wieder einzeln; Zeilenposition der Knoepfe nur ueber Rechnen aus look --mehr zu finden. Wunsch: Mehrfachauswahl "Ausgecheckt".
+- Aergernis: Rush/Fruehanreise 337 meldet nichts ans Housekeeping, 337 hatte keine Kraft; 208 Anreise 14:45 vor Vorgast-Late-C/O 15:00 ohne Warnung.
+- Gast-DND kann das FO nicht aufheben (403); bei Gast-Anruf muss ich den Supervisor bitten. Wunsch: "DND aufheben" fuer FO mit Rueckfrage.
+- Angst: 126/127/424/429/525 (Fruehabreiser) im FO nicht markiert; Anreisenliste zeigt "Unbekannt ... Eingecheckt" Zeilen (524, 532).
+## Feedback Tag 3 (Vormittag) - Concierge
+- Vormittag keine Aufgabe; Ausflug 221 (14:00-18:00) steht an, Gast 221 hat Reinigung ab 13 Uhr gewuenscht (Konflikt Ausflug/Reinigung nicht sichtbar).

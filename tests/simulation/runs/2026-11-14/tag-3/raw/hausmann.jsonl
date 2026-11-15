@@ -1,0 +1,62 @@
+{"zeit":"2026-11-18 08:02","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-18 08:02","befehl":"open","args":["/"],"ms":1688}
+{"zeit":"2026-11-18 08:02","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-18 08:02","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/hm.json"],"ms":19}
+{"zeit":"2026-11-18 08:03","befehl":"open","args":["/"],"ms":1537}
+{"zeit":"2026-11-18 08:03","api":"GET /api/roomtasks","status":200}
+{"zeit":"2026-11-18 08:03","befehl":"api","args":["GET","/api/roomtasks"],"ms":41}
+{"zeit":"2026-11-18 08:03","api":"GET /api/roomtasks","status":200}
+{"zeit":"2026-11-18 08:03","befehl":"api","args":["GET","/api/roomtasks"],"ms":21}
+{"zeit":"2026-11-18 08:03","befehl":"look","args":["--suche","304"],"ms":168}
+{"zeit":"2026-11-18 08:03","api":"GET /api/roomtasks","status":200}
+{"zeit":"2026-11-18 08:03","befehl":"api","args":["GET","/api/roomtasks","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/rt.json"],"ms":20}
+{"zeit":"2026-11-18 08:03","api":"PATCH /api/traces/cmwi3jub100gt09a82fdleifh","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 08:03","befehl":"api","args":["PATCH","/api/traces/cmwi3jub100gt09a82fdleifh","{\"status\":\"DONE\"}"],"ms":98}
+{"zeit":"2026-11-18 08:03","api":"PATCH /api/traces/cmwi3jug100i509a8espff9bj","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 08:03","befehl":"api","args":["PATCH","/api/traces/cmwi3jug100i509a8espff9bj","{\"status\":\"DONE\"}"],"ms":110}
+{"zeit":"2026-11-18 08:03","api":"PATCH /api/traces/cmwi3juaf00gn09a843dxigj2","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 08:03","befehl":"api","args":["PATCH","/api/traces/cmwi3juaf00gn09a843dxigj2","{\"status\":\"DONE\"}"],"ms":110}
+{"zeit":"2026-11-18 08:03","api":"PATCH /api/traces/cmwi3jubt00h109a8e0x2jc8j","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 08:03","befehl":"api","args":["PATCH","/api/traces/cmwi3jubt00h109a8e0x2jc8j","{\"status\":\"DONE\"}"],"ms":107}
+{"zeit":"2026-11-18 09:00","befehl":"open","args":["/"],"ms":1487}
+{"zeit":"2026-11-18 09:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-18 09:00","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-18 09:00","befehl":"look","args":["--mehr"],"ms":159}
+{"zeit":"2026-11-18 09:00","befehl":"look","args":["--mehr"],"ms":161}
+{"zeit":"2026-11-18 09:00","befehl":"net","args":["15"],"ms":0}
+{"zeit":"2026-11-18 09:00","befehl":"fill","args":["39","229"],"ms":251}
+{"zeit":"2026-11-18 09:00","befehl":"fill","args":["40","Babybett aufbauen"],"ms":230}
+{"zeit":"2026-11-18 09:00","befehl":"fill","args":["41","30"],"ms":230}
+{"zeit":"2026-11-18 09:00","befehl":"tap","args":["42"],"ms":620}
+{"zeit":"2026-11-18 09:00","api":"PATCH /api/traces/cmwi3ju9q00gf09a8rd4r7tvi","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 09:00","befehl":"api","args":["PATCH","/api/traces/cmwi3ju9q00gf09a8rd4r7tvi","{\"status\":\"DONE\"}"],"ms":129}
+{"zeit":"2026-11-18 09:00","api":"PATCH /api/traces/cmwi3jua300gj09a8pwmm6o1f","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 09:00","befehl":"api","args":["PATCH","/api/traces/cmwi3jua300gj09a8pwmm6o1f","{\"status\":\"DONE\"}"],"ms":137}
+{"zeit":"2026-11-18 09:00","api":"PATCH /api/traces/cmwi3jud300hh09a8sxjr5gzy","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 09:00","befehl":"api","args":["PATCH","/api/traces/cmwi3jud300hh09a8sxjr5gzy","{\"status\":\"DONE\"}"],"ms":181}
+{"zeit":"2026-11-18 09:00","api":"PATCH /api/traces/cmwi3ju9f00gb09a8owakxgpb","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 09:00","befehl":"api","args":["PATCH","/api/traces/cmwi3ju9f00gb09a8owakxgpb","{\"status\":\"DONE\"}"],"ms":216}
+{"zeit":"2026-11-18 09:00","api":"PATCH /api/traces/cmwi3juat00gr09a8xhfppiyw","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 09:00","befehl":"api","args":["PATCH","/api/traces/cmwi3juat00gr09a8xhfppiyw","{\"status\":\"DONE\"}"],"ms":116}
+{"zeit":"2026-11-18 09:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 10:03","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-18 10:03","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/hm5.json"],"ms":18}
+{"zeit":"2026-11-18 10:03","api":"PATCH /api/traces/cmwi3jucp00hd09a8uh0xqxwf","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 10:03","befehl":"api","args":["PATCH","/api/traces/cmwi3jucp00hd09a8uh0xqxwf","{\"status\":\"DONE\"}"],"ms":117}
+{"zeit":"2026-11-18 10:03","api":"PATCH /api/traces/cmwi3juep00hr09a82lyyjmy0","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 10:03","befehl":"api","args":["PATCH","/api/traces/cmwi3juep00hr09a82lyyjmy0","{\"status\":\"DONE\"}"],"ms":154}
+{"zeit":"2026-11-18 10:03","api":"PATCH /api/traces/cmwi3ju9700g909a8vfjmwmn3","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 10:03","befehl":"api","args":["PATCH","/api/traces/cmwi3ju9700g909a8vfjmwmn3","{\"status\":\"DONE\"}"],"ms":150}
+{"zeit":"2026-11-18 10:03","api":"PATCH /api/traces/cmwi3jugi00ib09a8xrompm0n","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 10:03","befehl":"api","args":["PATCH","/api/traces/cmwi3jugi00ib09a8xrompm0n","{\"status\":\"DONE\"}"],"ms":157}
+{"zeit":"2026-11-18 11:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 11:01","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-18 11:01","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/hm6.json"],"ms":20}
+{"zeit":"2026-11-18 11:01","api":"PATCH /api/traces/cmwi3juf700hv09a8d7kw0y6g","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 11:01","befehl":"api","args":["PATCH","/api/traces/cmwi3juf700hv09a8d7kw0y6g","{\"status\":\"DONE\"}"],"ms":133}
+{"zeit":"2026-11-18 11:01","api":"PATCH /api/traces/cmwi3jug600i709a8rukmad7n","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 11:01","befehl":"api","args":["PATCH","/api/traces/cmwi3jug600i709a8rukmad7n","{\"status\":\"DONE\"}"],"ms":157}
+{"zeit":"2026-11-18 11:01","api":"PATCH /api/traces/cmwi3jugb00i909a89q2qutpg","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 11:01","befehl":"api","args":["PATCH","/api/traces/cmwi3jugb00i909a89q2qutpg","{\"status\":\"DONE\"}"],"ms":173}
+{"zeit":"2026-11-18 11:01","api":"PATCH /api/traces/cmwi3jufk00hz09a8ygpfal2z","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-18 11:01","befehl":"api","args":["PATCH","/api/traces/cmwi3jufk00hz09a8ygpfal2z","{\"status\":\"DONE\"}"],"ms":167}

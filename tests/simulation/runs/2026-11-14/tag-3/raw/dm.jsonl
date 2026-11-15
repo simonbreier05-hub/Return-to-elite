@@ -1,0 +1,99 @@
+{"zeit":"2026-11-18 06:30","befehl":"open","args":["/planung"],"ms":1768}
+{"zeit":"2026-11-18 06:30","befehl":"drop","args":["tests/simulation/opera/tag-3/forecast_18-11-26.pdf","tests/simulation/opera/tag-3/departures_18-11-26.pdf","tests/simulation/opera/tag-3/arrivals_18-11-26.pdf","tests/simulation/opera/tag-3/inhouse_18-11-26.pdf","tests/simulation/opera/tag-3/traces_18-11-26.pdf"],"ms":2651}
+{"zeit":"2026-11-18 06:30","befehl":"look","args":["--suche","gelesen"],"ms":163}
+{"zeit":"2026-11-18 06:30","befehl":"look","args":["--suche","Hinweis"],"ms":164}
+{"zeit":"2026-11-18 06:30","befehl":"look","args":["--suche","übernehmen"],"ms":157}
+{"zeit":"2026-11-18 06:30","befehl":"tap","args":["Listen übernehmen"],"ms":768}
+{"zeit":"2026-11-18 06:30","api":"GET /api/planung/house","status":200}
+{"zeit":"2026-11-18 06:30","befehl":"api","args":["GET","/api/planung/house","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/house.json"],"ms":86}
+{"zeit":"2026-11-18 06:30","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-18 06:30","befehl":"api","args":["GET","/api/day-numbers","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/dn.json"],"ms":32}
+{"zeit":"2026-11-18 06:30","api":"GET /api/import/plausibility","status":200}
+{"zeit":"2026-11-18 06:30","befehl":"api","args":["GET","/api/import/plausibility"],"ms":29}
+{"zeit":"2026-11-18 06:30","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-18 06:30","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/rooms.json"],"ms":46}
+{"zeit":"2026-11-18 06:31","api":"GET /api/planung/house","status":200}
+{"zeit":"2026-11-18 06:31","befehl":"api","args":["GET","/api/planung/house","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/house.json"],"ms":26}
+{"zeit":"2026-11-18 06:31","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-18 06:31","befehl":"api","args":["GET","/api/day-numbers","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/dn.json"],"ms":29}
+{"zeit":"2026-11-18 06:31","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-18 06:31","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/rooms.json"],"ms":53}
+{"zeit":"2026-11-18 06:31","api":"GET /api/traces","status":404}
+{"zeit":"2026-11-18 06:31","befehl":"api","args":["GET","/api/traces"],"ms":28}
+{"zeit":"2026-11-18 06:32","api":"GET /api/lists/overview","status":200}
+{"zeit":"2026-11-18 06:32","befehl":"api","args":["GET","/api/lists/overview","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/ov.json"],"ms":75}
+{"zeit":"2026-11-18 06:32","api":"GET /api/rooms/cmwgo9s1i001309rwq2o37ut7/detail","status":200}
+{"zeit":"2026-11-18 06:32","befehl":"api","args":["GET","/api/rooms/cmwgo9s1i001309rwq2o37ut7/detail"],"ms":41}
+{"zeit":"2026-11-18 06:32","api":"GET /api/import/status","status":200}
+{"zeit":"2026-11-18 06:32","befehl":"api","args":["GET","/api/import/status"],"ms":18}
+{"zeit":"2026-11-18 06:32","api":"GET /api/housekeepers","status":200}
+{"zeit":"2026-11-18 06:32","befehl":"api","args":["GET","/api/housekeepers","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/hk2.json"],"ms":16}
+{"zeit":"2026-11-18 06:32","api":"GET /api/planung/team","status":200}
+{"zeit":"2026-11-18 06:32","befehl":"api","args":["GET","/api/planung/team","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/team.json"],"ms":158}
+{"zeit":"2026-11-18 06:33","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-18 06:33","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/nt.json"],"ms":37}
+{"zeit":"2026-11-18 07:00","befehl":"open","args":["/planung"],"ms":1697}
+{"zeit":"2026-11-18 07:00","befehl":"tap","args":["Weiter: Team"],"ms":695}
+{"zeit":"2026-11-18 07:00","befehl":"look","args":["--mehr"],"ms":166}
+{"zeit":"2026-11-18 07:00","befehl":"tap","args":["153"],"ms":592}
+{"zeit":"2026-11-18 07:00","befehl":"tap","args":["154"],"ms":605}
+{"zeit":"2026-11-18 07:00","befehl":"tap","args":["155"],"ms":578}
+{"zeit":"2026-11-18 07:00","befehl":"tap","args":["156"],"ms":605}
+{"zeit":"2026-11-18 07:00","befehl":"tap","args":["161"],"ms":603}
+{"zeit":"2026-11-18 07:00","befehl":"look","args":["--mehr"],"ms":161}
+{"zeit":"2026-11-18 07:00","befehl":"tap","args":["Weiter: Etagen"],"ms":618}
+{"zeit":"2026-11-18 07:00","befehl":"look","args":["--mehr"],"ms":180}
+{"zeit":"2026-11-18 07:00","befehl":"tap","args":["Weiter: Plan"],"ms":623}
+{"zeit":"2026-11-18 07:00","befehl":"tap","args":["Plan erstellen"],"ms":611}
+{"zeit":"2026-11-18 07:00","befehl":"look","args":[],"ms":184}
+{"zeit":"2026-11-18 07:00","befehl":"tap","args":["Vorschlag bereit"],"ms":625}
+{"zeit":"2026-11-18 07:01","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-18 07:01","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/rooms3.json"],"ms":34}
+{"zeit":"2026-11-18 07:01","befehl":"look","args":["--suche","passt nicht","--mehr"],"ms":171}
+{"zeit":"2026-11-18 07:01","api":"GET /api/autoplan/propose","status":405}
+{"zeit":"2026-11-18 07:01","befehl":"api","args":["GET","/api/autoplan/propose","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/prop.json"],"ms":9}
+{"zeit":"2026-11-18 07:01","api":"GET /api/autoplan/proposal","status":404}
+{"zeit":"2026-11-18 07:01","befehl":"api","args":["GET","/api/autoplan/proposal","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/prop.json"],"ms":11}
+{"zeit":"2026-11-18 07:01","api":"GET /api/autoplan","status":200}
+{"zeit":"2026-11-18 07:01","befehl":"api","args":["GET","/api/autoplan","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/prop.json"],"ms":14}
+{"zeit":"2026-11-18 07:30","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-18 07:30","befehl":"tap","args":["Liste je Zimmermädchen"],"ms":655}
+{"zeit":"2026-11-18 07:30","befehl":"look","args":["--suche","304"],"ms":174}
+{"zeit":"2026-11-18 07:30","befehl":"look","args":["--mehr"],"ms":175}
+{"zeit":"2026-11-18 07:30","befehl":"tap","args":["91"],"ms":608}
+{"zeit":"2026-11-18 07:30","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-18 07:30","befehl":"tap","args":["117"],"ms":634}
+{"zeit":"2026-11-18 07:30","befehl":"tap","args":["101E1 · 2"],"ms":619}
+{"zeit":"2026-11-18 07:30","befehl":"tap","args":["430E4 · 1.8"],"ms":632}
+{"zeit":"2026-11-18 07:30","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-18 07:30","befehl":"tap","args":["116"],"ms":617}
+{"zeit":"2026-11-18 07:30","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-18 07:30","befehl":"tap","args":["124E1 · 1 · 🧺"],"ms":626}
+{"zeit":"2026-11-18 07:30","befehl":"tap","args":["323E3 · 1"],"ms":634}
+{"zeit":"2026-11-18 07:30","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-18 07:31","befehl":"tap","args":["114"],"ms":5565}
+{"zeit":"2026-11-18 07:31","befehl":"look","args":["--mehr"],"ms":162}
+{"zeit":"2026-11-18 07:31","befehl":"look","args":["--mehr"],"ms":183}
+{"zeit":"2026-11-18 07:31","befehl":"look","args":["--mehr"],"ms":168}
+{"zeit":"2026-11-18 07:31","befehl":"tap","args":["114"],"ms":5563}
+{"zeit":"2026-11-18 07:31","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-18 07:31","befehl":"shot","args":["s1"],"ms":417}
+{"zeit":"2026-11-18 07:31","befehl":"net","args":["6"],"ms":0}
+{"zeit":"2026-11-18 07:32","befehl":"scroll","args":["500"],"ms":335}
+{"zeit":"2026-11-18 07:32","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-18 07:32","befehl":"tap","args":["114"],"ms":657}
+{"zeit":"2026-11-18 07:32","befehl":"look","args":["--mehr"],"ms":177}
+{"zeit":"2026-11-18 07:32","befehl":"tap","args":["425E4 · 1.5"],"ms":650}
+{"zeit":"2026-11-18 07:32","befehl":"tap","args":["428E4 · 1.5"],"ms":622}
+{"zeit":"2026-11-18 07:32","befehl":"scroll","args":["600"],"ms":331}
+{"zeit":"2026-11-18 07:32","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-18 07:32","befehl":"tap","args":["115"],"ms":659}
+{"zeit":"2026-11-18 07:32","befehl":"look","args":["--mehr"],"ms":180}
+{"zeit":"2026-11-18 07:32","befehl":"tap","args":["Plan prüfen und bestätigen"],"ms":644}
+{"zeit":"2026-11-18 07:32","befehl":"look","args":["--mehr"],"ms":163}
+{"zeit":"2026-11-18 07:32","befehl":"tap2","args":["2"],"ms":1259}
+{"zeit":"2026-11-18 07:32","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-18 07:32","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/rooms4.json"],"ms":37}
+{"zeit":"2026-11-18 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 09:01","befehl":"inbox","args":[],"ms":2136}
+{"zeit":"2026-11-18 09:02","geraet":"geschlossen (Speicher)"}

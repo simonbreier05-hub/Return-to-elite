@@ -1,0 +1,5 @@
+{"zeit":"2026-11-18 09:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-18 09:00","befehl":"open","args":["/"],"ms":1674}
+{"zeit":"2026-11-18 09:00","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-18 09:00","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-18 09:01","geraet":"geschlossen (Speicher)"}

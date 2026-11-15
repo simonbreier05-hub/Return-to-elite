@@ -1,0 +1,20 @@
+{"zeit":"2026-11-18 08:01","befehl":"open-guest","args":[],"ms":1589}
+{"zeit":"2026-11-18 08:01","befehl":"tap","args":["2"],"ms":616}
+{"zeit":"2026-11-18 08:01","befehl":"tap","args":["4"],"ms":586}
+{"zeit":"2026-11-18 08:01","befehl":"tap","args":["5"],"ms":585}
+{"zeit":"2026-11-18 08:01","befehl":"net","args":["6"],"ms":0}
+{"zeit":"2026-11-18 08:01","befehl":"api","args":["GET","G:/r/lTjg9ksN61pCklEZDJ8xjQ"],"fehler":"apiRequestContext.fetch: Invalid URL"}
+{"zeit":"2026-11-18 08:01","befehl":"open","args":["G:/r/lTjg9ksN61pCklEZDJ8xjR"],"fehler":"page.goto: net::ERR_FILE_NOT_FOUND at g:/r/lTjg9ksN61pCklEZDJ8xjR\nCall log:\n\u001b[2m  - navigating to \"g:/r/lTjg9ksN61pCklEZDJ8xjR\", waiting until \"domcontentloaded\"\u001b[22m\n"}
+{"zeit":"2026-11-18 08:01","befehl":"open","args":["G:/r/ED0naYL_Y6WJ1lgWgsWtBQ"],"fehler":"page.goto: net::ERR_FILE_NOT_FOUND at g:/r/ED0naYL_Y6WJ1lgWgsWtBQ\nCall log:\n\u001b[2m  - navigating to \"g:/r/ED0naYL_Y6WJ1lgWgsWtBQ\", waiting until \"domcontentloaded\"\u001b[22m\n"}
+{"zeit":"2026-11-18 08:01","api":"GET /api/guest/r/ED0naYL_Y6WJ1lgWgsWtBQ/status","status":200}
+{"zeit":"2026-11-18 08:01","befehl":"api","args":["GET","/api/guest/r/ED0naYL_Y6WJ1lgWgsWtBQ/status"],"ms":20}
+{"zeit":"2026-11-18 08:01","api":"POST /api/guest/r/ED0naYL_Y6WJ1lgWgsWtBQ/dnd","status":201,"gesendet":{"window":"UNTIL_FURTHER"}}
+{"zeit":"2026-11-18 08:01","befehl":"api","args":["POST","/api/guest/r/ED0naYL_Y6WJ1lgWgsWtBQ/dnd","{\"window\":\"UNTIL_FURTHER\"}"],"ms":162}
+{"zeit":"2026-11-18 08:01","api":"GET /api/guest/r/lTjg9ksN61pCklEZDJ8xjR/status","status":404}
+{"zeit":"2026-11-18 08:01","befehl":"api","args":["GET","/api/guest/r/lTjg9ksN61pCklEZDJ8xjR/status"],"ms":21}
+{"zeit":"2026-11-18 08:01","befehl":"open","args":["G:/r/136"],"fehler":"page.goto: net::ERR_FILE_NOT_FOUND at g:/r/136\nCall log:\n\u001b[2m  - navigating to \"g:/r/136\", waiting until \"domcontentloaded\"\u001b[22m\n"}
+{"zeit":"2026-11-18 08:01","befehl":"open","args":["/g/r/lTjg9ksN61pCklEZDJ8xjR"],"ms":1457}
+{"zeit":"2026-11-18 08:01","befehl":"open","args":["/g/r/136"],"ms":1276}
+{"zeit":"2026-11-18 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-18 10:02","befehl":"open-guest","args":[],"ms":1511}
+{"zeit":"2026-11-18 11:00","geraet":"geschlossen (Speicher)"}

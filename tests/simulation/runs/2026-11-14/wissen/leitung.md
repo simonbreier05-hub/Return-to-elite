@@ -25,3 +25,6 @@
 - Zeit gespart: Listenimport + Zahlenabgleich, Live-Listen je Kraft mit Zimmer und Credits.
 - Wünsche: (1) DM-Meldung „Gast wartet > 30 min / VIP-Zimmer nicht bereit“; (2) Krankmeldung und Frühabreise als DM-Meldung + in die Übergabe; (3) Übergabe in App-Sprache, im DM-Menü, mit offenen Punkten (Umzug 430→326); (4) Fairness-Ansicht je Kraft: Zimmer, Credits, Minuten, Vortag, Krankstunden.
 - Angst: Notiz mit Freitext/Mitarbeiternamen wandert unkontrolliert in die Übergabe; veraltete Umverteilungsvorschläge könnten versehentlich bestätigt werden.
+
+## Tag 3 Notizen
+- 06:30: Drop + "Listen übernehmen" wie Tag 2 (gestrige Listen waren schon weg, kein "Veraltet"). Danach Auswertung: `api GET /api/planung/house|day-numbers|rooms --speichern`; `rooms.json` = {rooms:[…]} (credit, isAntiAllergic, status). Suiten = Credit >= 1,5 bei Abreise/Turn. `api GET /api/planung/team` zeigt `selected` (Vorauswahl vom Vortag, Krank-Status nicht sichtbar). Vorzeitig Abgereiste: Zimmer EMPTY/INSPECTED, kein needsReview-Hinweis.

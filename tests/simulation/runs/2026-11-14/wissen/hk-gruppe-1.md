@@ -38,3 +38,11 @@ Aufruf: `node scripts/simulation/ui.mjs <person> <befehl>`. Immer VOR jedem tap 
 - Zeit gespart: Start/Fertig in zwei Tipps, „Reinigung ab 13:00“ ganz hinten, Banner „Aktionen warten“.
 - Wunsch: Notiz offline mit in die Warteliste. Wunsch: Pop-up für Chat-Nachricht von der Leitung bei allen. Wunsch: Hinweis „gleiche Kraft wie gestern“ bei Bleibern.
 - Angst: Notiz weg, ohne dass ich es merke; Fehler bei Gästen durch alte Notizen.
+
+## Tag 3 08:00 (Ablösung-Info)
+- maria 22 Zimmer (33,75 Credits), petra 15 (16). Start: Zimmer antippen (`tap "<Nr> <Gast> <Art> DE"`), dann `tap "Reinigung starten"`. Hemd-Symbol nur im Screenshot sichtbar (`look` zeigt es nicht): `scroll`, `shot`. Last-Hinweis: nur graue Zeile „über dem üblichen Wert von 10–12/Tag“. Fenster 304: kein Suite-Hinweis.
+- Stand 08:03: maria 224 läuft, petra 201 läuft.
+
+## Feedback Tag 3 (Vormittag)
+- maria (25 Zimmer, 33,75+ Credits): Ich sehe nur „über dem üblichen Wert von 10–12/Tag“ — nirgends Stunden oder „das schaffst du nicht“. Die Suite 304 (140 min) ist eine Zeile wie jede andere an Platz 14, ohne Suite-Hinweis, ohne Sollzeit; ich musste sie selbst vorziehen.
+- petra (Level 1): 15 Zimmer, später 19, ohne zu sehen, was schwer ist. Wunsch: Suite-/Zeit-Marker an der Zeile und „Sollzeit 140 min“ im Fenster. Rush heißt nur „Priorität geändert“.

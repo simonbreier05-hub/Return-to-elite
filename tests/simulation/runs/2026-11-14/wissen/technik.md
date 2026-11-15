@@ -26,3 +26,10 @@
 - Ärger: Opera-Technik-Traces fehlen; Erledigen geht ohne Notiz (Dialog "optional"); "Außer Betrieb" ohne Grundfeld; nach Erledigt bleibt Zimmer außer Betrieb bis 16:00, kein Wiedereinsetzen-Knopf.
 - Wunsch: Notiz Pflicht oder Rückfrage; Zimmer nach Erledigt automatisch/auf Knopf wieder in Betrieb; Grund-Feld bei OOO.
 - Angst: Zimmer bleibt vergessen gesperrt, VIP-Zimmer fehlt im Verkauf.
+- Tag 3: Hausmann-Liste = Traces mit Datum heute; Traces mit Datum 17.11 (Gast schon im Haus) fehlen (7 von 30). Soll-Abgleich: opera/tag-3/traces_18-11-26.json (dept HM, resolved false) gegen api GET /api/lists/houseman --speichern. RoomTasks: api GET /api/roomtasks --speichern <Datei> (grosse Antwort).
+
+## Feedback Tag 3 (Vormittag) - Hausmann
+- Liste 24 statt 30: 7 Traces mit gestrigem Datum fehlen (208, 224, 226, 229x2, 237, 523) ohne Hinweis; nur "Wiederkehrend" anlegbar, keine Einmal-Aufgabe (229 Babybett musste auf 30 Tage). Wunsch: Einmal-Aufgabe + Meldung bei nachgetragenen Aufgaben.
+- Allergiker-Zimmer 219: keine Ausstattungs-Aufgabe. 17 Aufgaben bis 11:00 erledigt (per Aufruf).
+## Feedback Tag 3 (Vormittag) - Techniker
+- inbox leer, Liste nur 3 erledigte Auftraege von gestern; keine Opera-Technik-Traces (3 Soll). 13:00 Gast-Mangel 322 steht an.
