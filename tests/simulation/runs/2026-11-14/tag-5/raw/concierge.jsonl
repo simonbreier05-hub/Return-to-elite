@@ -6,3 +6,17 @@
 {"zeit":"2026-11-20 13:01","befehl":"fill","args":["5","Stadtrundfahrt"],"ms":229}
 {"zeit":"2026-11-20 13:01","befehl":"tap","args":["7"],"ms":595}
 {"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:11","befehl":"open","args":["/"],"ms":9021}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":[],"ms":160}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["Stadtrundfahrt"],"ms":633}
+{"zeit":"2026-11-20 13:11","befehl":"key","args":["Escape"],"ms":325}
+{"zeit":"2026-11-20 13:11","befehl":"open","args":["/chat"],"ms":2491}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["1"],"ms":614}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["12"],"ms":590}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["6"],"ms":603}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-20 13:11","befehl":"fill","args":["15","Hallo Housekeeping: Zimmer 212 ist von 14:00 bis 18:00 auf Stadtrundfahrt, bitte in dieser Zeit reinigen."],"ms":231}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["16"],"ms":600}
+{"zeit":"2026-11-20 13:12","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","befehl":"inbox","args":[],"ms":1735}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}

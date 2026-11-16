@@ -42,3 +42,56 @@
 {"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}
 {"zeit":"2026-11-20 13:01","api":"GET /api/lists/housekeeper","status":200}
 {"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/aylin.json"],"ms":43}
+{"zeit":"2026-11-20 13:06","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:06","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/aylin.json"],"ms":21}
+{"zeit":"2026-11-20 13:06","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:09","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:09","befehl":"open","args":["/"],"ms":1738}
+{"zeit":"2026-11-20 13:09","befehl":"look","args":["--mehr"],"ms":158}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["426 Ms. Test 172 Bleiber DE"],"ms":658}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["Reinigung starten"],"ms":616}
+{"zeit":"2026-11-20 13:09","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-20 13:09","befehl":"tap2","args":["8"],"ms":993}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["0"],"ms":590}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9soo003b09rw2sflmeph/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9soo003b09rw2sflmeph/status","{\"status\":\"IN_PROGRESS\"}"],"ms":171}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9soo003b09rw2sflmeph/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9soo003b09rw2sflmeph/status","{\"status\":\"CLEAN\"}"],"ms":122}
+{"zeit":"2026-11-20 13:10","api":"POST /api/rooms/cmwgo9t1n004f09rw900bc04x/status","status":403,"gesendet":{"status":"INSPECTED"}}
+{"zeit":"2026-11-20 13:10","befehl":"api","args":["POST","/api/rooms/cmwgo9t1n004f09rw900bc04x/status","{\"status\":\"INSPECTED\"}"],"ms":19}
+{"zeit":"2026-11-20 13:10","api":"POST /api/rooms/cmwgo9t1n004f09rw900bc04x/inspect","status":404,"gesendet":{}}
+{"zeit":"2026-11-20 13:10","befehl":"api","args":["POST","/api/rooms/cmwgo9t1n004f09rw900bc04x/inspect","{}"],"ms":15}
+{"zeit":"2026-11-20 13:10","api":"POST /api/room-changes","status":404,"gesendet":{"fromRoom":"315","toRoom":"219"}}
+{"zeit":"2026-11-20 13:10","befehl":"api","args":["POST","/api/room-changes","{\"fromRoom\":\"315\",\"toRoom\":\"219\"}"],"ms":9}
+{"zeit":"2026-11-20 13:10","befehl":"open","args":["/"],"ms":1505}
+{"zeit":"2026-11-20 13:10","befehl":"look","args":["--suche","Zimmerwechsel"],"ms":162}
+{"zeit":"2026-11-20 13:10","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:10","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Nacharbeit Zimmer 338 (Etage 3): Nacharbeit angefordert — bitte Hinweis im Zimmer lesen. ✕"}}
+{"zeit":"2026-11-20 13:10","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-20 13:11","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:13","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:13","befehl":"open","args":["/chat"],"ms":1658}
+{"zeit":"2026-11-20 13:13","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-20 13:13","befehl":"tap","args":["Verstanden"],"ms":645}
+{"zeit":"2026-11-20 13:13","befehl":"look","args":[],"ms":157}
+{"zeit":"2026-11-20 13:13","befehl":"tap","args":["6"],"ms":591}
+{"zeit":"2026-11-20 13:13","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-20 13:13","befehl":"fill","args":["7","Verstanden, Wagen kommt bis 16:15 zurück."],"ms":236}
+{"zeit":"2026-11-20 13:13","befehl":"tap","args":["Senden"],"ms":614}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 16:30","befehl":"inbox","args":[],"ms":1943}
+{"zeit":"2026-11-20 16:30","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 16:30","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/aylin.json"],"ms":50}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:31","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 16:31","befehl":"open","args":["/"],"ms":1693}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":[],"ms":155}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["338 Mr. Test 221 Abreise DE"],"ms":645}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["0"],"ms":595}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["338 Mr. Test 221 Abreise DE"],"ms":626}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["Reinigung starten"],"ms":612}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":[],"ms":156}
+{"zeit":"2026-11-20 16:31","befehl":"tap2","args":["8"],"ms":999}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["0"],"ms":592}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":[],"ms":170}

@@ -107,3 +107,25 @@
 - Wunsch 3: Foto, Grund und echte Dauer bei Mängeln/Außer Betrieb sichtbar; Warteschlange nach ETA/VIP sortiert; Art ändern/Check-out zurück für Bleiber.
 - Angst: Ein-Tipp-Krankmeldung/Ablehnen ohne Rückfrage, nie gereinigte Zimmer als "Geprüft", belegtes Zimmer freigegeben/Gast im Zimmer.
 - Gut: Mehrfachzuteilung, Direktknöpfe "Prüfen & freigeben", Schnellwahl bei Nacharbeit, Chat mit Gelesen-Zahl, Notizen/Traces je Zimmer.
+## Tag 5, 16:30
+- Übergabe /supervisor/handover: englischer Auto-Text (Zeitraum 4/8/12 Std), "Needs a decision" nennt Nacharbeit und Außer-Betrieb-Zimmer, aber keine Krankmeldung, keinen Zimmerwechsel, keine Gründe. Kein Freitextfeld für eigene Übergabe.
+## Feedback Tag 5
+- Würde ich gern damit arbeiten? Ja für den Normalfall: Abnehmen und Zurückschicken mit Grund laufen, die Kraft bekommt Ton und Pop-up.
+- Größter Ärger: Ausnahmen des Tages (Zimmerwechsel 315/219, Krankmeldung Lucia, Sperren 424/517/320, Mangel 337) sind weder in den Zählern noch in der Übergabe; Übergabe ist englisch und ohne Gründe.
+- Ärger 2: Als Supervisor kann ich keinen Mangel melden (112) und sehe bei "In Arbeit" weder Start noch Minuten vs. Sollzeit.
+- Zeit gespart: Direktknopf "Prüfen & freigeben", Schnellwahl bei Nacharbeit, Mehrfachzuteilung.
+- Wunsch: deutsche Übergabe mit Freitext + Auto-Punkten (Krank, Wechsel, Sperren mit Grund/Dauer).
+- Wunsch: Knopf "Mangel melden" mit Foto; "Zurück in Betrieb" im Grundriss-Fenster; Start/Minuten im Zimmerfenster.
+- Angst: Spätschicht erfährt von Lucias Ausfall/Zimmerwechsel nichts; gesperrtes oder nie gereinigtes Zimmer wird verkauft.
+## Gesamt-Feedback Woche (Supervisor)
+- Würde ich gern damit arbeiten? Ja, der Alltag (Zuteilen, Abnehmen, Chat) trägt; Ausnahmen und Sammelaktionen nur mit api-Krücken. Note 3.
+- Ärgernis 1: Ausnahmen nicht abgebildet: Zimmerwechsel ohne Freigabe, Bleiber/Check-out nicht änderbar, belegtes Zimmer "Geprüft", Sperren ohne Grund/Dauer/Zähler.
+- Ärgernis 2: Keine Engpass-Führung: nur "Überlast", keine Hochrechnung; Krankmeldung und Ablehnen mit 1 Tipp ohne Rückfrage; kein Rückblick auf nie gereinigte "Geprüft"-Zimmer (Tag 4: 26 Zimmer).
+- Ärgernis 3: Information fehlt: kein Foto bei Mängeln, keine Start/Sollzeit, Lesebestätigung nur als Zahl, Übergabe englisch und ohne Krankmeldung/Wechsel.
+- Zeit gespart: Direktknöpfe "Prüfen & freigeben", Schnellwahl-Gründe, Mehrfachzuteilung/bulk-assign, Chat mit Gelesen-Zahl.
+- Wunsch 1: Zimmerwechsel mit Zielwahl, Freigabe und Meldung an FO/HK.
+- Wunsch 2: Engpass-Hochrechnung und Krankmeldung mit Rückfrage + Verteilvorschlag.
+- Wunsch 3: Mangel melden (Supervisor) mit Foto sichtbar; Sperren mit Grund/Dauer und "Zurück in Betrieb"; Sperren in Zählern.
+- Wunsch 4: Warteschlange nach ETA/VIP sortiert; Start/Minuten vs. Sollzeit je Zimmer.
+- Wunsch 5: deutsche Übergabe mit Freitext, Krank/Wechsel/Sperren; Lesebestätigung mit Namen.
+- Angst: stille Fehler (nie gereinigtes Zimmer geprüft, Gast im Zimmer freigegeben), Ein-Tipp-Krankmeldung, Spätschicht ohne Info.

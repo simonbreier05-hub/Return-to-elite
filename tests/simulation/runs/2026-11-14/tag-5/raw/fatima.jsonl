@@ -66,3 +66,39 @@
 {"zeit":"2026-11-20 13:01","api":"GET /api/lists/housekeeper","status":200}
 {"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/fatima.json"],"ms":43}
 {"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:06","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:06","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/fatima.json"],"ms":22}
+{"zeit":"2026-11-20 13:06","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:08","api":"POST /api/rooms/cmwgo9sc5002509rw48xwm6bq/assign","status":403,"gesendet":{"attendantId":"cmwgo9rs7000209rwkugggsxi","confirmStarted":false}}
+{"zeit":"2026-11-20 13:08","befehl":"api","args":["POST","/api/rooms/cmwgo9sc5002509rw48xwm6bq/assign","{\"attendantId\":\"cmwgo9rs7000209rwkugggsxi\",\"confirmStarted\":false}"],"ms":7}
+{"zeit":"2026-11-20 13:08","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:09","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:09","befehl":"open","args":["/"],"ms":1652}
+{"zeit":"2026-11-20 13:09","befehl":"look","args":["--mehr"],"ms":168}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["337 Frau Test 220 Bleiber DE"],"ms":640}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["0"],"ms":593}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["226 Herr Test 177 Bleiber · Reinigung ab 13:00 DE"],"ms":608}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["Reinigung starten"],"ms":610}
+{"zeit":"2026-11-20 13:09","befehl":"look","args":[],"ms":160}
+{"zeit":"2026-11-20 13:09","befehl":"tap2","args":["8"],"ms":980}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["0"],"ms":594}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9sc5002509rw48xwm6bq/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9sc5002509rw48xwm6bq/status","{\"status\":\"IN_PROGRESS\"}"],"ms":170}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9sc5002509rw48xwm6bq/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9sc5002509rw48xwm6bq/status","{\"status\":\"CLEAN\"}"],"ms":117}
+{"zeit":"2026-11-20 13:10","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:12","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:12","befehl":"open","args":["/chat"],"ms":1702}
+{"zeit":"2026-11-20 13:12","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-20 13:12","befehl":"tap","args":["Verstanden"],"ms":634}
+{"zeit":"2026-11-20 13:12","befehl":"look","args":[],"ms":155}
+{"zeit":"2026-11-20 13:12","befehl":"tap","args":["6"],"ms":594}
+{"zeit":"2026-11-20 13:12","befehl":"look","args":[],"ms":157}
+{"zeit":"2026-11-20 13:12","befehl":"fill","args":["7","Verstanden, Wagen kommt bis 16:15 zurück."],"ms":230}
+{"zeit":"2026-11-20 13:12","befehl":"tap","args":["Senden"],"ms":603}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 16:30","befehl":"inbox","args":[],"ms":2053}
+{"zeit":"2026-11-20 16:30","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 16:30","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/fatima.json"],"ms":21}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}

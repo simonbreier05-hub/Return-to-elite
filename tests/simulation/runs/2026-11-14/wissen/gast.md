@@ -36,3 +36,16 @@
 - Wünsche: (1) Gastsprache wirklich anwenden (en/fr/es/zh/ar, heute nur DE/EN, Screen blieb Deutsch); (2) Status mit Wunschzeit/Bearbeiter, Mangelstatus „Behoben“; (3) nach Zimmerwechsel alter Code ungültig, neuer Code zeigt Aufenthalt (315 blieb aktiv, 219 „nicht verfügbar“).
 - Angst: gültiger Code eines fremden Zimmers erlaubt Schreiben; Foto geht an unbekannte Stelle.
 - Gut: DND zurücknehmbar, Datenschutz vor Check-in, kein Name/Altersangabe im Screen.
+
+## Feedback Tag 5 - Gast
+- DND setzen/zurücknehmen und Wünsche in 2-4 Tipps; 212 zeigt jetzt die Uhrzeit 13:00, 337 meldet „Erledigt“ - gut.
+- Ärger: 212/318 bleiben bis Abend „Eingegangen“ trotz Reinigung; Screen weiter nur Deutsch; 315-Code unverändert nach Zimmerwechsel; Langtext ohne Limit.
+- Gut: Anreise-Gast 111 und fremde Adressen sehen nichts Fremdes (404). Doppel-Tipp sendet nur einmal.
+- Angst: gültiger Code eines fremden Zimmers erlaubt Schreiben.
+
+## Gesamt-Feedback Woche - Gast
+- Gern: Wünsche (DND, Reinigung, Mangel mit Foto) in 2-4 Tipps, klare Bestätigung, Datenschutz vor Check-in.
+- Ärger: Gastsprache wird nie angewendet (nur DE/EN, kein Name); Status bleibt „Eingegangen“; Green Option nicht rücknehmbar; nach Zimmerwechsel bleibt alter Code aktiv, neuer „nicht verfügbar“.
+- Zeit gespart: DND-Zurücknehmen, Mangel-Foto.
+- Wünsche: Gastsprache; Status mit Wunschzeit/Bearbeiter und „Behoben“; Hinweis bei eingeschränkter Reinigung; Codes beim Zimmerwechsel umhängen; Textlänge begrenzen.
+- Angst: fremder gültiger Code schreibt in fremdes Zimmer; Foto geht an unbekannte Stelle.

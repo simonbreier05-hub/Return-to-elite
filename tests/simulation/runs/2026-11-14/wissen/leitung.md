@@ -48,3 +48,25 @@
 - Fehl-Uploads: Erkennen und Sperren klappt, aber "Zeile ohne zwei Datumswerte" (x48) und "Pflichtspalte room" sagen nicht, welche Spalte fehlt. Vortag-Arrivals liessen sich uebernehmen und verloren danach die Kennzeichnung "Veraltet".
 - Wieder in Betrieb setzen geht nur versteckt (Service-Uebersicht -> Zimmer -> "Auf Unrein setzen"), nicht in der Zimmersuche. Beim erneuten Oeffnen von /planung geht der Entwurf samt Handzuteilung verloren (Plan erstellen = neu) - ich musste 229 -> Maria wiederholen.
 - Bestaetigt 07:30 (vor 08:00); 229 Maria, 322 Petra, 426 Aylin blieben erhalten. Dialog weiter widerspruechlich (6 Kraefte "nicht vor Schichtende fertig" bei 8-9 Zimmern, zugleich "mehr Kraefte als noetig").
+
+## Feedback Tag 5
+- Abends (16:30) ist das Haus fertig (57/57, 139 von 141 freigegeben), aber ich habe keinen Platz, an dem ich "alles Wichtige des Tages" in 30 Sekunden lese: Meldungsglocke = 50 Routine-Zeilen, juengste 13:11, Krankmeldung Lucia/Rush/Sperren schon herausgefallen; `inbox` leer.
+- Groesster Aerger: 424, 517, 334 (gesperrt) stehen nirgends auf Start, Board oder Grundriss - nur als Zahl in der englischen Uebergabe oder per Zimmersuche; 320 ist trotz erledigtem Mangel bis 17:00 gesperrt, Gast im Zimmer.
+- Zahlen widersprechen sich: Start "Gereinigt 57 von 57" (inkl. 2 nicht abgenommene) vs Board 139/141 vs Uebergabe 140/142; Start "Offene Defekte 0" vs Board "Mängel 7"; Etage 3 "29 von 31" vs Liste "19 von 19".
+- Uebergabe: englisch, Kopfzeile "nothing outstanding" trotz 4 Sperren; ohne Krankmeldung, Zimmerwechsel 315->219, Rush; Freitext-Notiz (122, 1000+ Zeichen) wird 1:1 uebernommen.
+- Zeit gespart: Zimmersuche (Nummer -> Detail mit Sperrdauer und Technik-Notiz), Board-Kachel "Heute nicht gereinigt" mit Name der Kraft, Import-Seite am Tagesende sauber (alle 5 Stand heute).
+- Wuensche: (1) Kachel "Gesperrte Zimmer" mit Grund, Dauer, Gast drin ja/nein und Knopf "Wieder in Betrieb"; (2) Uebergabe deutsch, im DM-Menue, mit Krank, Wechsel, Rush, Sperren; (3) EINE Zahlenbasis ("freigegeben von verkaufbar") ueberall; (4) Meldungsliste nach Rolle gefiltert, "wichtig" oben; (5) Importverlauf (wer/wann/Datei, Vortag/Duplikat vermerkt).
+- Angst: ein Fruehdienst, der morgens nur die englische "House complete"-Zeile liest und die vier gesperrten Zimmer samt Krankmeldung uebersieht.
+
+## Gesamt-Feedback Woche (Duty Manager)
+- Gern damit arbeiten? Ja, mit Vorbehalt: Morgens (Import, Vorschlag, Plan vor 08:00 bestaetigt, Handzuteilungen bleiben) ist es stark; ab 08:00 bin ich als DM fast blind, abends noch mehr.
+- Aerger 1: Meldungen - an allen Tagen dasselbe: Routine (Hausmann, Ausgecheckt) ohne Prioritaet, Deckel 50; Krankmeldung, Rush, Sperren, Personal-Engpass erreichen den DM nicht gezielt (kein Ton, `inbox` leer).
+- Aerger 2: Uebergabe unter /supervisor/handover, englisch, ohne DM-Menuepunkt, laesst Krank/Wechsel/Rush/VIP weg und meldet "nothing outstanding" trotz offener Punkte.
+- Aerger 3: Zahlen und Sperren - Start/Board/Grundriss rechnen je anders (Offen, Defekte, gereinigt vs freigegeben); gesperrte Zimmer und Zimmer mit Gast in gesperrtem Zimmer (322/426/320) bleiben unsichtbar; Wiederinbetriebnahme versteckt.
+- Zeit gespart: Listenimport (5 PDF in ~15 s, Fehl-Uploads gesperrt), Vorschlag mit Credits je Kraft, Handzuteilung in 2 Tipps, Zimmersuche.
+- Wunsch 1: DM-Meldung "Fortschritt hinter Plan" und "Krankmeldung/Personal reicht nicht" mit Ton.
+- Wunsch 2: Kachel "Gesperrte Zimmer / Gast im gesperrten Zimmer" mit Knopf "Wieder in Betrieb".
+- Wunsch 3: Uebergabe auf Deutsch im DM-Menue, mit offenen Punkten fuer morgen.
+- Wunsch 4: Warnung "N Zimmer seit gestern nicht gereinigt" beim Import + "Auschecken rueckgaengig" mit Protokoll.
+- Wunsch 5: Entwurf samt Handzuteilung bleibt beim Verlassen erhalten, eine einheitliche Zahlenbasis, Importverlauf.
+- Angst: Gast versehentlich ausgecheckt ohne Rueckgaengig; Freitext/Mitarbeiternamen wandern in die Uebergabe; Vortagsliste verliert nach Uebernehmen das "Veraltet" und wird unbemerkt Grundlage.

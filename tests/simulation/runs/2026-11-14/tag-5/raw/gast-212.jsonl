@@ -4,3 +4,8 @@
 {"zeit":"2026-11-20 08:01","befehl":"fill","args":["4","13:00"],"ms":231}
 {"zeit":"2026-11-20 08:01","befehl":"tap","args":["5"],"ms":597}
 {"zeit":"2026-11-20 08:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:08","befehl":"open-guest","args":[],"ms":1457}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["Alle Anfragen anzeigen"],"ms":629}
+{"zeit":"2026-11-20 13:09","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:31","befehl":"open-guest","args":[],"ms":1581}
+{"zeit":"2026-11-20 16:31","geraet":"geschlossen (Speicher)"}

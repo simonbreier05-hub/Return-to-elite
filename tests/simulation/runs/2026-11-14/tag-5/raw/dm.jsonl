@@ -171,3 +171,71 @@
 {"zeit":"2026-11-20 07:30","api":"GET /api/rooms","status":200}
 {"zeit":"2026-11-20 07:30","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/rooms5d.json"],"ms":72}
 {"zeit":"2026-11-20 08:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","befehl":"inbox","args":[],"ms":2277}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-20 16:30","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/n.json"],"ms":83}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:31","befehl":"open","args":["/"],"ms":2096}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["Nachrichten (12)"],"ms":656}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["Benachrichtigungen"],"ms":5550}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["13"],"ms":585}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["15"],"ms":606}
+{"zeit":"2026-11-20 16:31","api":"GET /api/chat/channels/cmwgool8x000209jsatl5zskl/messages","status":200}
+{"zeit":"2026-11-20 16:31","befehl":"api","args":["GET","/api/chat/channels/cmwgool8x000209jsatl5zskl/messages","--speichern","C:/Users/AP10/AppData/Local/Temp/hk.json"],"ms":17}
+{"zeit":"2026-11-20 16:31","befehl":"open","args":["/"],"ms":1835}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["Benachrichtigungen"],"ms":709}
+{"zeit":"2026-11-20 16:31","befehl":"open","args":["/"],"ms":1643}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["Zimmer"],"ms":673}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-20 16:31","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-20 16:31","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/r.json"],"ms":34}
+{"zeit":"2026-11-20 16:31","befehl":"open","args":["/floor-plan"],"ms":1883}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":["--suche","424"],"ms":159}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":["--suche","517"],"ms":162}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":["--suche","320"],"ms":164}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":["--suche","426"],"ms":161}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":["--suche","322"],"ms":178}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":["--suche","334"],"ms":163}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":[],"ms":174}
+{"zeit":"2026-11-20 16:32","befehl":"tap","args":["3"],"ms":631}
+{"zeit":"2026-11-20 16:32","befehl":"open","args":["/board"],"ms":1300}
+{"zeit":"2026-11-20 16:32","befehl":"open","args":["/supervisor"],"ms":1639}
+{"zeit":"2026-11-20 16:32","befehl":"look","args":["--mehr"],"ms":166}
+{"zeit":"2026-11-20 16:32","befehl":"look","args":[],"ms":172}
+{"zeit":"2026-11-20 16:32","befehl":"tap","args":["15"],"ms":653}
+{"zeit":"2026-11-20 16:32","befehl":"open","args":["/supervisor"],"ms":1594}
+{"zeit":"2026-11-20 16:32","befehl":"tap","args":["38"],"ms":629}
+{"zeit":"2026-11-20 16:32","befehl":"tap","args":["1"],"ms":600}
+{"zeit":"2026-11-20 16:32","befehl":"key","args":["Escape"],"ms":322}
+{"zeit":"2026-11-20 16:32","befehl":"open","args":["/duty-manager"],"ms":1593}
+{"zeit":"2026-11-20 16:32","befehl":"tap","args":["Zimmer suchen…"],"ms":671}
+{"zeit":"2026-11-20 16:32","befehl":"look","args":[],"ms":172}
+{"zeit":"2026-11-20 16:32","befehl":"fill","args":["8","424"],"ms":228}
+{"zeit":"2026-11-20 16:32","befehl":"look","args":["--suche","424"],"ms":175}
+{"zeit":"2026-11-20 16:32","befehl":"key","args":["Enter"],"ms":335}
+{"zeit":"2026-11-20 16:32","befehl":"key","args":["Escape"],"ms":326}
+{"zeit":"2026-11-20 16:32","befehl":"open","args":["/duty-manager"],"ms":1529}
+{"zeit":"2026-11-20 16:32","befehl":"fill","args":["8","517"],"fehler":"elementHandle.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m    - fill(\"517\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"}
+{"zeit":"2026-11-20 16:32","befehl":"key","args":["Enter"],"ms":337}
+{"zeit":"2026-11-20 16:32","befehl":"key","args":["Escape"],"ms":320}
+{"zeit":"2026-11-20 16:32","befehl":"open","args":["/duty-manager"],"ms":1523}
+{"zeit":"2026-11-20 16:32","befehl":"fill","args":["8","334"],"fehler":"elementHandle.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m    - fill(\"334\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"}
+{"zeit":"2026-11-20 16:32","befehl":"key","args":["Enter"],"ms":327}
+{"zeit":"2026-11-20 16:32","befehl":"key","args":["Escape"],"ms":323}
+{"zeit":"2026-11-20 16:32","befehl":"open","args":["/duty-manager"],"ms":1556}
+{"zeit":"2026-11-20 16:32","befehl":"fill","args":["8","426"],"fehler":"elementHandle.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m    - fill(\"426\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"}
+{"zeit":"2026-11-20 16:32","befehl":"key","args":["Enter"],"ms":339}
+{"zeit":"2026-11-20 16:32","befehl":"key","args":["Escape"],"ms":314}
+{"zeit":"2026-11-20 16:33","befehl":"open","args":["/duty-manager"],"ms":1623}
+{"zeit":"2026-11-20 16:33","befehl":"fill","args":["8","322"],"fehler":"elementHandle.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m    - fill(\"322\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"}
+{"zeit":"2026-11-20 16:33","befehl":"key","args":["Enter"],"ms":330}
+{"zeit":"2026-11-20 16:33","api":"GET /api/handover","status":200}
+{"zeit":"2026-11-20 16:33","befehl":"api","args":["GET","/api/handover"],"ms":49}
+{"zeit":"2026-11-20 16:33","befehl":"open","args":["/supervisor/handover"],"ms":1481}
+{"zeit":"2026-11-20 16:33","api":"GET /api/handover","status":200}
+{"zeit":"2026-11-20 16:33","befehl":"api","args":["GET","/api/handover","--speichern","C:/Users/AP10/AppData/Local/Temp/ho.json"],"ms":44}
+{"zeit":"2026-11-20 16:33","befehl":"open","args":["/planung"],"ms":1571}
+{"zeit":"2026-11-20 16:33","api":"GET /api/import/plausibility","status":200}
+{"zeit":"2026-11-20 16:33","befehl":"api","args":["GET","/api/import/plausibility"],"ms":33}
+{"zeit":"2026-11-20 16:33","befehl":"look","args":["--mehr"],"ms":178}

@@ -68,3 +68,10 @@
 
 ## Tag 5 08:00 (Ablösung-Info)
 - elena 5 (301, 323, 525 fertig; 531, 535 offen), joanna 8 (402, 412, 421 fertig; 521, 414 Turn, 417, 524, 530 offen). Elena Zimmer 531/535 noch offen.
+
+## Feedback Tag 5
+- Würde ich gern damit arbeiten? Ja bei 6-8 Zimmern; WLAN-Abbruch: Fertig/Start werden nachgeholt, Banner „N Aktionen warten“ ist gut.
+- Größter Ärger: Notiz offline geht still verloren (nur Konsolenfehler); 315 (Zimmerwechsel) bei Elena startbar mit Gast, keine Wechsel-Meldung.
+- Zeit gespart: Zwei-Tipp-Fertig, Offline-Warteliste.
+- Wunsch: Notiz in die Warteliste; Zimmerwechsel als eigene Meldung mit Ziel; Fremdzimmer-Suche ohne Gastname/VIP.
+- Angst: Gastname und VIP/Anreise eines fremden Zimmers (229) sichtbar; Zimmer mit Gast betreten.

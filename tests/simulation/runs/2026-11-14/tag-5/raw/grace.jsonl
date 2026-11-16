@@ -61,3 +61,57 @@
 {"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}
 {"zeit":"2026-11-20 13:01","api":"GET /api/lists/housekeeper","status":200}
 {"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/grace.json"],"ms":37}
+{"zeit":"2026-11-20 13:06","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:06","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/grace.json"],"ms":35}
+{"zeit":"2026-11-20 13:06","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-20 13:06","befehl":"look","args":[],"ms":178}
+{"zeit":"2026-11-20 13:06","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:06","befehl":"open","args":["/"],"ms":1679}
+{"zeit":"2026-11-20 13:06","befehl":"look","args":["--mehr"],"ms":166}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["8"],"ms":645}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["1"],"ms":595}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["4"],"ms":575}
+{"zeit":"2026-11-20 13:06","befehl":"look","args":[],"ms":260}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["7"],"ms":592}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["0"],"ms":592}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["Messages"],"ms":631}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["Understood"],"ms":612}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["4"],"ms":601}
+{"zeit":"2026-11-20 13:06","befehl":"fill","args":["5","Verstanden, Wagen kommt bis 16:15 zurück."],"ms":240}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["Send"],"ms":601}
+{"zeit":"2026-11-20 13:08","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:08","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:08","befehl":"open","args":["/"],"ms":1654}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["212 Herr Test 237 Stayover · Clean from 13:00 DE"],"ms":660}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["0"],"ms":603}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["122 Mr. Test 213 Stayover DE"],"ms":603}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["7"],"ms":599}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["0"],"ms":610}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["129 Mrs. Test 118 Departure DE"],"ms":607}
+{"zeit":"2026-11-20 13:09","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-20 13:09","befehl":"tap2","args":["9"],"ms":988}
+{"zeit":"2026-11-20 13:09","befehl":"tap","args":["0"],"ms":609}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9s0h000z09rwye45sxjh/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9s0h000z09rwye45sxjh/status","{\"status\":\"CLEAN\"}"],"ms":127}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9s7s001q09rwm0rzzap7/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9s7s001q09rwm0rzzap7/status","{\"status\":\"IN_PROGRESS\"}"],"ms":156}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9s7s001q09rwm0rzzap7/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9s7s001q09rwm0rzzap7/status","{\"status\":\"CLEAN\"}"],"ms":109}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9sh1002m09rwro8btwtb/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9sh1002m09rwro8btwtb/status","{\"status\":\"IN_PROGRESS\"}"],"ms":283}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9sh1002m09rwro8btwtb/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9sh1002m09rwro8btwtb/status","{\"status\":\"CLEAN\"}"],"ms":134}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9sap002009rwnphbc544/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9sap002009rwnphbc544/status","{\"status\":\"IN_PROGRESS\"}"],"ms":161}
+{"zeit":"2026-11-20 13:09","api":"POST /api/rooms/cmwgo9sap002009rwnphbc544/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:09","befehl":"api","args":["POST","/api/rooms/cmwgo9sap002009rwnphbc544/status","{\"status\":\"CLEAN\"}"],"ms":178}
+{"zeit":"2026-11-20 13:09","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 13:09","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Room changed Room 122 (floor 1): new note. ✕"}}
+{"zeit":"2026-11-20 13:09","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 13:09","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Room changed Room 122 (floor 1): new note. ✕"}}
+{"zeit":"2026-11-20 13:09","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 16:30","befehl":"inbox","args":[],"ms":1800}
+{"zeit":"2026-11-20 16:30","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 16:30","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/grace.json"],"ms":22}
+{"zeit":"2026-11-20 16:31","geraet":"geschlossen (Speicher)"}

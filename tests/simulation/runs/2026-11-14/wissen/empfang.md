@@ -87,3 +87,22 @@
 - Wünsche: (1) Ausflug bearbeiten/löschen; (2) Hinweis ans Housekeeping „Gast außer Haus bis 18:00“; (3) Reinigungsstand in der Ausflugszeile.
 - Angst: falscher Ausflug nicht korrigierbar; Konflikt „Reinigung ab 13“ vs. Ausflug unsichtbar.
 - Gut: Phasen (geplant/außer Haus), kaum Gastdaten sichtbar, Rechtegrenzen greifen (403).
+
+## Feedback Tag 5 - FO / Concierge
+- FO: Check-outs (16+) wieder einzeln; Rush und Late C/O gut. 431 steht „Ausgecheckt“, Zimmer aber noch belegt; 229/414 standen mit Gast drin „freigegeben“.
+- FO: Zimmerwechsel 315→219 bis Schichtende nicht vollzogen, beide Zimmer in keiner Liste; 424/517 und abgelaufene Sperre 320 sehe ich nicht.
+- Wunsch: Warnliste „gesperrte Zimmer + Grund“; Zimmerwechsel-Funktion. Angst: belegtes/gesperrtes Zimmer vergeben.
+- Concierge: Ausflug weiter nicht änderbar; HK nicht erreichbar, Nachricht nur „Zugestellt“.
+
+## Gesamt-Feedback Woche - Front Office (Felix Ott)
+- Würde ungern so arbeiten, solange Check-outs einzeln laufen (bis 62 am Tag) und Nummern springen; Anreise-Liste, Rush und Late C/O sind schnell.
+- Ärger: Check-out nicht rückgängig; „freigegeben“ bei belegtem Zimmer (523, 532, 229, 414); Zimmerwechsel nur Notiz+Chat und nie vollzogen; Frühabreiser und Sperren unsichtbar; Gast-DND nicht aufhebbar.
+- Zeit gespart: Anreise-Liste mit Uhrzeit/VIP, Rush in 2-3 Tipps, Schnellsuche.
+- Wünsche: Mehrfach-Check-out; Check-out zurücknehmen; Zimmerwechsel mit Freigabe; Warnung Late C/O vs. Anreise; Liste gesperrter Zimmer mit Grund; „DND aufheben“.
+- Angst: VIP in belegtes/gesperrtes Zimmer einchecken; versehentlicher Check-out.
+
+## Gesamt-Feedback Woche - Concierge (Claire Dubois)
+- Ausflug erfassen gern: 5 Felder, schnell, Phasen sichtbar. Kaum Gastdaten, Rechtegrenzen greifen.
+- Ärger: Ausflug nicht änderbar/löschbar; Housekeeping nicht direkt erreichbar, nur Einzel-Chat, kein „Gelesen“.
+- Wünsche: Ausflug bearbeiten; automatischer Hinweis ans HK „Gast außer Haus“; Reinigungsstand in der Ausflugszeile.
+- Angst: falscher Ausflug bleibt stehen; Konflikt Reinigung/Ausflug unsichtbar.

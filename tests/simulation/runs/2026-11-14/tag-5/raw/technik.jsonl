@@ -60,3 +60,76 @@
 {"zeit":"2026-11-20 13:01","befehl":"fill","args":["0","Dichtung am Duschkopf getauscht, Dusche dicht"],"ms":248}
 {"zeit":"2026-11-20 13:01","befehl":"tap","args":["2"],"ms":660}
 {"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:05","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:05","befehl":"open","args":["/"],"ms":1739}
+{"zeit":"2026-11-20 13:06","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["1"],"fehler":"elementHandle.click: Target page, context or browser has been closed"}
+{"zeit":"2026-11-20 13:06","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:06","befehl":"open","args":["/"],"ms":1686}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["1"],"ms":5649}
+{"zeit":"2026-11-20 13:06","befehl":"key","args":["Escape"],"ms":324}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["Zimmer"],"ms":616}
+{"zeit":"2026-11-20 13:06","befehl":"look","args":[],"ms":182}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["16"],"ms":588}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["1"],"ms":589}
+{"zeit":"2026-11-20 13:06","befehl":"fill","args":["1","424"],"fehler":"elementHandle.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m    - fill(\"424\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"}
+{"zeit":"2026-11-20 13:06","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-20 13:06","befehl":"look","args":[],"ms":157}
+{"zeit":"2026-11-20 13:06","befehl":"fill","args":["2","424"],"ms":243}
+{"zeit":"2026-11-20 13:06","befehl":"look","args":["--suche","424"],"ms":162}
+{"zeit":"2026-11-20 13:06","befehl":"tap","args":["3"],"ms":607}
+{"zeit":"2026-11-20 13:06","befehl":"key","args":["Escape"],"ms":324}
+{"zeit":"2026-11-20 13:06","api":"GET /api/rooms?q=424","status":200}
+{"zeit":"2026-11-20 13:06","befehl":"api","args":["GET","/api/rooms?q=424"],"ms":19}
+{"zeit":"2026-11-20 13:07","befehl":"open","args":["/engineering"],"ms":1537}
+{"zeit":"2026-11-20 13:07","befehl":"tap","args":["10"],"ms":649}
+{"zeit":"2026-11-20 13:07","befehl":"key","args":["Escape"],"ms":330}
+{"zeit":"2026-11-20 13:07","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-20 13:07","befehl":"tap","args":["9"],"ms":590}
+{"zeit":"2026-11-20 13:07","befehl":"key","args":["Escape"],"ms":326}
+{"zeit":"2026-11-20 13:07","befehl":"tap","args":["Zi. 320"],"ms":606}
+{"zeit":"2026-11-20 13:07","befehl":"fill","args":["7","2026-11-20T17:00"],"ms":245}
+{"zeit":"2026-11-20 13:07","befehl":"tap2","args":["8"],"ms":1029}
+{"zeit":"2026-11-20 13:07","befehl":"tap","args":["Als erledigt markieren"],"ms":610}
+{"zeit":"2026-11-20 13:07","befehl":"tap","args":["2"],"ms":601}
+{"zeit":"2026-11-20 13:07","api":"GET /api/rooms?q=320","status":200}
+{"zeit":"2026-11-20 13:07","befehl":"api","args":["GET","/api/rooms?q=320"],"ms":23}
+{"zeit":"2026-11-20 13:07","befehl":"key","args":["Escape"],"ms":327}
+{"zeit":"2026-11-20 13:07","befehl":"open","args":["/floor-plan"],"ms":1424}
+{"zeit":"2026-11-20 13:07","befehl":"tap","args":["1"],"ms":630}
+{"zeit":"2026-11-20 13:07","befehl":"fill","args":["2","119"],"ms":217}
+{"zeit":"2026-11-20 13:07","befehl":"look","args":["--suche","119"],"ms":167}
+{"zeit":"2026-11-20 13:07","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-20 13:07","befehl":"open","args":["/"],"ms":1481}
+{"zeit":"2026-11-20 13:07","befehl":"tap","args":["3"],"ms":673}
+{"zeit":"2026-11-20 13:07","befehl":"look","args":["--mehr"],"ms":160}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["0"],"ms":593}
+{"zeit":"2026-11-20 13:08","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["0"],"ms":673}
+{"zeit":"2026-11-20 13:08","befehl":"fill","args":["1","112"],"fehler":"elementHandle.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m    - fill(\"112\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"}
+{"zeit":"2026-11-20 13:08","befehl":"look","args":["--suche","112"],"ms":169}
+{"zeit":"2026-11-20 13:08","befehl":"fill","args":["1","119"],"fehler":"elementHandle.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m    - fill(\"119\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"}
+{"zeit":"2026-11-20 13:08","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-20 13:08","befehl":"look","args":[],"ms":171}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["0"],"ms":577}
+{"zeit":"2026-11-20 13:08","befehl":"fill","args":["1","119"],"ms":229}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["1"],"ms":573}
+{"zeit":"2026-11-20 13:08","befehl":"look","args":["--suche","119"],"ms":164}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["119 Rein · zu prüfen"],"fehler":"Nichts Sichtbares mit „119 Rein · zu prüfen“ gefunden."}
+{"zeit":"2026-11-20 13:08","befehl":"key","args":["Escape"],"ms":333}
+{"zeit":"2026-11-20 13:08","befehl":"look","args":[],"ms":176}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["0"],"ms":584}
+{"zeit":"2026-11-20 13:08","befehl":"fill","args":["1","119"],"ms":232}
+{"zeit":"2026-11-20 13:08","befehl":"tap","args":["2"],"ms":595}
+{"zeit":"2026-11-20 13:08","api":"GET /api/rooms?q=119","status":200}
+{"zeit":"2026-11-20 13:08","befehl":"api","args":["GET","/api/rooms?q=119"],"ms":29}
+{"zeit":"2026-11-20 13:08","befehl":"key","args":["Escape"],"ms":325}
+{"zeit":"2026-11-20 13:08","api":"POST /api/rooms/cmwgo9rzr000w09rwajr5wj2g/defects","status":400,"gesendet":{"category":"PLUMBING","description":"Waschbecken tropft (Technik Meldung 119)"}}
+{"zeit":"2026-11-20 13:08","befehl":"api","args":["POST","/api/rooms/cmwgo9rzr000w09rwajr5wj2g/defects","{\"category\":\"PLUMBING\",\"description\":\"Waschbecken tropft (Technik Meldung 119)\"}"],"ms":12}
+{"zeit":"2026-11-20 13:08","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 16:30","befehl":"inbox","args":[],"ms":1873}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 16:30","befehl":"open","args":["/engineering"],"ms":1723}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}

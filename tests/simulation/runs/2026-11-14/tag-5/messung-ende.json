@@ -1,0 +1,412 @@
+{
+ "tag": 5,
+ "date": "2026-11-20",
+ "phase": "ende",
+ "gemessenUm": "2026-11-20 16:34:59",
+ "import": {
+  "abreisen": [
+   20,
+   20
+  ],
+  "turns": [
+   4,
+   4
+  ],
+  "anreisen": [
+   30,
+   30
+  ],
+  "bleiber": [
+   38,
+   38
+  ],
+  "waeschewechsel": [
+   4,
+   4
+  ],
+  "vip": [
+   12,
+   null
+  ],
+  "lateCheckout": [
+   3,
+   2
+  ],
+  "offeneTraces": [
+   99,
+   43
+  ]
+ },
+ "waescheAbweichung": {
+  "nurApp": [],
+  "nurSoll": []
+ },
+ "uploads": [
+  "06:22 FORECAST APPLIED (14 Zeilen, 0 Befunde)",
+  "06:22 DEPARTURES APPLIED (48 Zeilen, 1 Befunde)",
+  "06:22 ARRIVALS APPLIED (30 Zeilen, 1 Befunde)",
+  "06:22 TRACES APPLIED (43 Zeilen, 1 Befunde)",
+  "06:23 INHOUSE APPLIED (68 Zeilen, 1 Befunde)"
+ ],
+ "plan": {
+  "vorschlaege": 3,
+  "bestaetigtUm": "07:30",
+  "vor0800": true,
+  "warnungen": {},
+  "abweichungenVorschlag": 1
+ },
+ "jeKraft": [
+  {
+   "name": "Maria Silva",
+   "typ": "VOLLZEIT",
+   "level": 3,
+   "einschraenkung": null,
+   "abwesend": false,
+   "zimmer": 9,
+   "credits": 9,
+   "mix": {
+    "Bleiber": 5,
+    "Abreise": 2,
+    "Bleiber+Wäsche": 1,
+    "Turn": 1
+   },
+   "suiten": 0,
+   "vip": 2,
+   "allergiker": 1,
+   "etagen": [
+    1,
+    2
+   ],
+   "praeferenz": [
+    1,
+    2
+   ],
+   "praeferenzTreffer": 9,
+   "fertigZimmer": 9,
+   "fertigCredits": 9
+  },
+  {
+   "name": "Aylin Kaya",
+   "typ": "VOLLZEIT",
+   "level": 2,
+   "einschraenkung": null,
+   "abwesend": false,
+   "zimmer": 8,
+   "credits": 8,
+   "mix": {
+    "Bleiber": 5,
+    "Abreise": 1,
+    "Turn": 1,
+    "Bleiber+Wäsche": 1
+   },
+   "suiten": 0,
+   "vip": 2,
+   "allergiker": 0,
+   "etagen": [
+    3,
+    4
+   ],
+   "praeferenz": [
+    3,
+    4
+   ],
+   "praeferenzTreffer": 8,
+   "fertigZimmer": 8,
+   "fertigCredits": 8
+  },
+  {
+   "name": "Petra Novak",
+   "typ": "VOLLZEIT",
+   "level": 1,
+   "einschraenkung": null,
+   "abwesend": false,
+   "zimmer": 7,
+   "credits": 7,
+   "mix": {
+    "Bleiber+Wäsche": 1,
+    "Anreise": 1,
+    "Bleiber": 3,
+    "Abreise": 2
+   },
+   "suiten": 0,
+   "vip": 0,
+   "allergiker": 0,
+   "etagen": [
+    3,
+    4
+   ],
+   "praeferenz": [
+    2,
+    3
+   ],
+   "praeferenzTreffer": 3,
+   "fertigZimmer": 8,
+   "fertigCredits": 8
+  },
+  {
+   "name": "Lucia Ferrari",
+   "typ": "VOLLZEIT",
+   "level": 1,
+   "einschraenkung": null,
+   "abwesend": true,
+   "zimmer": 2,
+   "credits": 2,
+   "mix": {
+    "Bleiber": 2
+   },
+   "suiten": 0,
+   "vip": 0,
+   "allergiker": 0,
+   "etagen": [
+    1,
+    2
+   ],
+   "praeferenz": [
+    1
+   ],
+   "praeferenzTreffer": 1,
+   "fertigZimmer": 2,
+   "fertigCredits": 2
+  },
+  {
+   "name": "Elena Popescu",
+   "typ": "TEILZEIT",
+   "level": 2,
+   "einschraenkung": null,
+   "abwesend": false,
+   "zimmer": 6,
+   "credits": 6,
+   "mix": {
+    "Abreise": 2,
+    "Bleiber": 4
+   },
+   "suiten": 0,
+   "vip": 0,
+   "allergiker": 0,
+   "etagen": [
+    3,
+    5
+   ],
+   "praeferenz": [
+    4,
+    5
+   ],
+   "praeferenzTreffer": 3,
+   "fertigZimmer": 6,
+   "fertigCredits": 6
+  },
+  {
+   "name": "Fatima Benali",
+   "typ": "AZUBI",
+   "level": 2,
+   "einschraenkung": null,
+   "abwesend": false,
+   "zimmer": 9,
+   "credits": 9,
+   "mix": {
+    "Abreise": 3,
+    "Bleiber": 5,
+    "Bleiber+Wäsche": 1
+   },
+   "suiten": 0,
+   "vip": 1,
+   "allergiker": 0,
+   "etagen": [
+    2,
+    3
+   ],
+   "praeferenz": [
+    2
+   ],
+   "praeferenzTreffer": 7,
+   "fertigZimmer": 9,
+   "fertigCredits": 9
+  },
+  {
+   "name": "Joanna Kowalska",
+   "typ": "VOLLZEIT",
+   "level": 2,
+   "einschraenkung": "NO_SUITE",
+   "abwesend": false,
+   "zimmer": 8,
+   "credits": 8,
+   "mix": {
+    "Bleiber": 4,
+    "Turn": 1,
+    "Abreise": 3
+   },
+   "suiten": 0,
+   "vip": 2,
+   "allergiker": 0,
+   "etagen": [
+    4,
+    5
+   ],
+   "praeferenz": [
+    4,
+    5
+   ],
+   "praeferenzTreffer": 8,
+   "fertigZimmer": 8,
+   "fertigCredits": 8
+  },
+  {
+   "name": "Sena Demir",
+   "typ": "VOLLZEIT",
+   "level": 1,
+   "einschraenkung": null,
+   "abwesend": true,
+   "zimmer": 0,
+   "credits": 0,
+   "mix": {},
+   "suiten": 0,
+   "vip": 0,
+   "allergiker": 0,
+   "etagen": [],
+   "praeferenz": [
+    3
+   ],
+   "praeferenzTreffer": 0,
+   "fertigZimmer": 0,
+   "fertigCredits": 0
+  },
+  {
+   "name": "Grace Okafor",
+   "typ": "EXTERN",
+   "level": 2,
+   "einschraenkung": null,
+   "abwesend": false,
+   "zimmer": 10,
+   "credits": 10,
+   "mix": {
+    "Turn": 1,
+    "Bleiber": 6,
+    "Abreise": 3
+   },
+   "suiten": 0,
+   "vip": 2,
+   "allergiker": 0,
+   "etagen": [
+    1,
+    2,
+    3
+   ],
+   "praeferenz": [],
+   "praeferenzTreffer": null,
+   "fertigZimmer": 10,
+   "fertigCredits": 10
+  }
+ ],
+ "p13": {
+  "bleiber": 38,
+  "gleicheKraft": 12,
+  "andereKraft": 5,
+  "ohneVortag": 21,
+  "vortagsKraftNichtImDienst": 0
+ },
+ "stand": {
+  "zuReinigen": 58,
+  "status": {
+   "INSPECTED": 55,
+   "CLEAN": 2,
+   "OUT_OF_ORDER": 1
+  },
+  "ohneZuteilung": []
+ },
+ "meldungen": {
+  "RELEASE_QUEUE_BACKLOG · warning · supervisor": 6,
+  "ROOM_TASK · info · houseman": 18,
+  "PLAN_CONFIRMED · info · Person": 11,
+  "GUEST_REQUEST · info · supervisor": 4,
+  "ROOM_CHANGED · warning · Person": 2,
+  "ROOM_CHANGED · info · Person": 8,
+  "GUEST_CHECKED_OUT · warning · Person": 38,
+  "ARRIVAL_PRIORITY · warning · Person": 1,
+  "REDISTRIBUTION · warning · supervisor": 2,
+  "HOUSEMAN_TASK_DONE · info · Person": 10,
+  "ROOM_ASSIGNED · info · Person": 3,
+  "ROOM_UNASSIGNED · info · Person": 3,
+  "ROOM_MOVED · warning · Person": 3,
+  "ROOM_RELEASED · info · front_office": 30,
+  "ETA_AT_RISK · warning · supervisor": 1,
+  "DND_REMINDER · warning · Person": 1,
+  "DND_REMINDER · warning · supervisor": 1,
+  "WORK_ORDER · warning · engineering": 1,
+  "TASK_MESSAGE · warning · Person": 2,
+  "WORK_ORDER_RESOLVED · info · supervisor": 2,
+  "DEFECT_FIXED · info · Person": 2,
+  "EXCURSION · info · Person": 1,
+  "ROOM_REWORK · warning · Person": 2
+ },
+ "logbuch": {
+  "DEV_LOGIN": 173,
+  "GUEST_DATA_PURGED": 1,
+  "HANDOVER_GENERATED": 5,
+  "STATUS_CHANGE": 215,
+  "IMPORT_APPLIED": 7,
+  "IMPORT_REPLACED": 2,
+  "IMPORT_LIST_DELETED": 1,
+  "NOTE_ADDED": 8,
+  "ROOM_TASK_CREATED": 18,
+  "DAY_PLAN_MERGED": 5,
+  "BOARD_STATUS_INIT": 1,
+  "DAY_PLAN_APPLIED": 5,
+  "PLANNING_TEAM_SAVED": 3,
+  "AUTOPLAN_PROPOSED": 3,
+  "AUTOPLAN_CONFIRMED": 1,
+  "GUEST_DND_REQUESTED": 1,
+  "GUEST_CLEAN_REQUESTED": 2,
+  "GUEST_CHECKED_OUT": 19,
+  "ARRIVAL_UPDATED": 1,
+  "LINEN_CHANGED": 5,
+  "HK_ABSENCE_SET": 1,
+  "REDISTRIBUTION_SUGGESTED": 2,
+  "TRACE_DONE": 10,
+  "ROOMS_BULK_ASSIGNED": 2,
+  "PMS_PUSH": 83,
+  "STATUS_CHANGE_DENIED": 27,
+  "LATE_CHECKOUT_SET": 1,
+  "ROOM_ASSIGNED": 1,
+  "DEFECT_REPORTED": 1,
+  "WORK_ORDER_UPDATED": 4,
+  "TASK_MESSAGE": 1,
+  "WORK_PAUSED": 2,
+  "WORK_RESUMED": 2,
+  "EXCURSION_LOGGED": 1,
+  "TRACE_ADDED": 1,
+  "USER_LANGUAGE_SET": 1,
+  "GUEST_DND_CANCELLED": 1
+ },
+ "datenschutz": {
+  "serverLogZeilenMitGastnamen": 0,
+  "beispielServerLog": null,
+  "socketOhneAnmeldung": {
+   "ereignisse": {
+    "notification:new": 152,
+    "roomtask:update": 29,
+    "room:update": 407,
+    "room:status": 215,
+    "import:applied": 7,
+    "import:deleted": 1,
+    "note:new": 9,
+    "arrival:update": 6,
+    "dayplan:updated": 25,
+    "planning:floors": 3,
+    "assignments:applied": 2,
+    "trace:update": 12,
+    "guestrequest:new": 3,
+    "attendant:location": 62,
+    "redistribution:new": 2,
+    "workorder:update": 5,
+    "work:pause": 4,
+    "excursion:update": 1,
+    "guestrequest:update": 1
+   },
+   "mitGastnamen": {
+    "arrival:update": 1
+   }
+  },
+  "meldungenMitGastnamen": 0,
+  "logbuchMitGastnamen": 0
+ }
+}

@@ -59,3 +59,21 @@
 - Wünsche: (1) Notiz beim Erledigen Pflicht; (2) „Zimmer wieder in Betrieb?“-Frage nach Erledigt und Grundfeld bei Außer Betrieb; (3) eigene Mängel melden und Opera-Technik-Traces in der Liste.
 - Angst: Zimmer bleibt vergessen gesperrt; Gast sitzt im defekten Zimmer ohne Info.
 - Gut: Foto sichtbar, Notizen am Auftrag für alle Beteiligten.
+
+## Feedback Tag 5 - Hausmann / Techniker
+- Hausmann: Liste klar nach Zeit; 304 Blumen weiter doppelt; keine Aufgabe zum Zimmerwechsel (Gepäck); offene Aufgaben ohne Übernacht-Hinweis.
+- Techniker: Zimmer sperren geht schnell, aber belegtes 320 ohne Rückfrage, FO erfährt nichts; Erledigt ohne Notiz; 320 blieb nach Ablauf 16:00 gesperrt; Mangel selbst melden nicht möglich.
+- Wunsch: Pflichtnotiz, Rückfrage bei belegtem Zimmer, automatisch/auf Knopf wieder in Betrieb, Meldung an FO. Angst: Gast im gesperrten Zimmer.
+
+## Gesamt-Feedback Woche - Hausmann (Hans Bauer)
+- Gern: Liste nach Uhrzeit, Erledigt in einem Tipp, automatische wiederkehrende Aufgaben.
+- Ärger: Vortags-Traces fehlten (Tag 3), 304 doppelt, Rest ohne Datum, Twin-Rückbau in belegtem Zimmer möglich.
+- Zeit gespart: Erledigt per Tipp; Kachel Offen/Erledigt.
+- Wünsche: Einmal-Aufgabe mit Datum; Mehrfach-Erledigt; „Gast noch im Zimmer“; Aufgabe bei Zimmerwechsel.
+- Angst: falsches/belegtes Zimmer betreten; fehlende Aufgaben.
+
+## Gesamt-Feedback Woche - Techniker (Erik Weber)
+- Gern: Gast-Mangel mit Foto sofort sichtbar, Ablauf klar, Notizen am Auftrag.
+- Ärger: Erledigt ohne Notiz; Zimmer bleiben gesperrt (322, 320, 424/517), kein Wiedereinsetzen; kein Grundfeld; belegtes Zimmer sperrbar; kein eigener Mangel melden; Supervisor-Mangel kam nie an.
+- Wünsche: Notiz Pflicht; Frage „wieder in Betrieb?“; Sperrgrund; Mangel melden; Opera-Technik-Traces.
+- Angst: vergessene Sperren, Gast im defekten Zimmer.

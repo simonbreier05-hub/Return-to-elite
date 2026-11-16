@@ -70,3 +70,26 @@ Aufruf: `node scripts/simulation/ui.mjs <person> <befehl>`. Immer VOR jedem tap 
 
 ## Tag 5 08:00 (Ablösung-Info)
 - maria 9, petra 8, fatima 4 (alle 4 um 08:04 fertig → „Alles erledigt – danke!“, dann von sup1 5 Zimmer von lucia bekommen). Fleißarbeit per Hilfsskript: `api GET /api/lists/housekeeper --speichern <Datei>` → Ids → `POST /api/rooms/<id>/status {"status":"IN_PROGRESS"|"CLEAN"}`. „Meine Zeiten“ = Knopf unten (Nr. per `look --suche "Meine Zeiten"`), zeigt nur „zu wenig Daten“. 219 hat keine HK.
+
+## Tag 5 13:00 (Ablösung-Info)
+- Chat-Antwort: /chat, Kanal tippen, Textfeld per `look | grep textfeld`, `fill`, `tap "Senden"`. Pause: Fenster Laufendes Zimmer „Pause“ → Grund → „Resume“/„Fortsetzen“; ohne Resume kein Fertig-Knopf. Rechte: assign/bulk/Rush/INSPECTED → 403. Suche fremdes Zimmer: `tap 0` (Suche), `fill 1 <Nr>`, Treffer antippen (look-Nr.).
+
+## Feedback Tag 5
+- Würde ich gern damit arbeiten? Ja bei 8-9 Zimmern; Start/Fertig in zwei Tipps, Reihenfolge der App, Pause in zwei Tipps und Nacharbeit mit Grund sind schnell.
+- Größter Ärger: „Alles erledigt – danke!“ steht auch, wenn ein Zimmer abgelehnt oder außer Betrieb ist (petra 320 trotz offenem Zimmer); 315 (Zimmerwechsel) kam ohne Hinweis zu elena, 219 bei niemandem.
+- Zeit gespart: Zwei-Tipp-Fertig, 212/226 „ab 13:00“ automatisch nach hinten und um 13:00 wieder vorn.
+- Wunsch: Ausflug mit Uhrzeit im Zimmerfenster. Wunsch: Warnung „Gast noch im Zimmer“ beim Start. Wunsch: Notiz offline in die Warteliste.
+- Angst: Zimmer mit Gast starten; fremde Gastnamen/VIP in der Suche; Notiz geht still verloren.
+
+## Gesamt-Feedback Woche (Housekeeper)
+- Würde ich gern damit arbeiten? Ja an normalen Tagen (8-14 Zimmer): Zwei-Tipp-Start/Fertig, Reihenfolge der App und Pause am Zimmer sind klar und schnell. An Engpass-Tagen (23-25 Zimmer) nein.
+- Ärgernis 1: Die App sagt nie „das schaffst du nicht“ – nur „über dem üblichen Wert“; keine Sollzeit, keine Suite-/Allergiker-Marker, Level 1 sieht schwere Zimmer nirgends.
+- Ärgernis 2: Veränderungen ohne Rücksprache und ohne Klartext – Zimmer weg/dazu nur als Glockeneintrag, Rush nur „Priorität geändert“, Zimmerwechsel nur Notiz, nackte Altzimmer ohne Art; Glocke mit Altlasten ohne Datum.
+- Ärgernis 3: Krank und Schichtende zeigen nur „Alles erledigt – danke!“, auch bei offenen/abgelehnten Zimmern; kein „Dein Dienst ist beendet“, keine Übergabe.
+- Zeit gespart: Zwei-Tipp-Fertig mit Rückgängig, Pause mit Grund, Offline-Warteliste für Start/Fertig, „ab 13:00“ nach hinten.
+- Wunsch 1: Restzeit-/Prognosezeile „noch N Zimmer, ca. X Std“ plus Suite-/Allergiker-/Wäsche-Marker mit Text und Sollzeit.
+- Wunsch 2: Rush, Zimmerwechsel, Ausflug und Ablehnung als eigene klare Meldung mit Ziel/Uhrzeit und Ton.
+- Wunsch 3: Warnung/Sperre beim Start, wenn Gast noch im Zimmer (Vorgast, Wechsel nicht freigegeben, Abreise nicht ausgecheckt).
+- Wunsch 4: Notiz offline in die Warteliste; Meldungen mit Datum und „alte schließen“.
+- Wunsch 5: Schichtende-Übersicht mit offenen Zimmern und Übergabe; „Dein Dienst ist beendet“ bei Krankmeldung.
+- Angst: Zimmer mit Gast betreten, Allergiker/Level 1 allein in Suite, Wäsche vergessen aber gebucht, stille Verluste, fremde Gastnamen.

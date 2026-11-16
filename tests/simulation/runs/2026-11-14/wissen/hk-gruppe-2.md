@@ -59,3 +59,10 @@
 
 ## Tag 5 08:00 (Ablösung-Info)
 - aylin 8 (318 Service Now zuerst), lucia 9 → um 08:04 nahm sup1 ihr 7 Zimmer ab (nur 135/217 bleiben, fertig), grace 8 (Englisch, „Start cleaning“; 122 DND, 102 Turn/Rush 10:00). Listen per `api GET /api/lists/housekeeper`.
+
+## Feedback Tag 5
+- Würde ich gern damit arbeiten? Ja, ruhiger Tag (aylin 8, grace 10, lucia 2 nach Krankmeldung).
+- Größter Ärger: aylins 338 wurde abgelehnt, die Kopfzeile sagte weiter „Alles erledigt“; lucias Handy zeigt nach der Krankmeldung nur „Alles erledigt – danke!“.
+- Zeit gespart: Zwei-Tipp-Fertig, Pause (grace) in zwei Tipps, 212 „ab 13:00“ nach hinten.
+- Wunsch: Ausflug (212, 14-18 Uhr) mit Uhrzeit im Zimmerfenster; „Dein Dienst ist beendet“; englische Hinweise für grace ganz übersetzt.
+- Angst: 212 gereinigt, bevor der Gast weg war, ohne Warnung.

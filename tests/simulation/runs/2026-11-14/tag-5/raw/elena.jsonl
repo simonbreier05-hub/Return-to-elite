@@ -48,3 +48,60 @@
 {"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}
 {"zeit":"2026-11-20 13:01","api":"GET /api/lists/housekeeper","status":200}
 {"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/elena.json"],"ms":36}
+{"zeit":"2026-11-20 13:06","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:06","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/elena.json"],"ms":26}
+{"zeit":"2026-11-20 13:08","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:10","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:10","befehl":"open","args":["/"],"ms":1680}
+{"zeit":"2026-11-20 13:10","befehl":"look","args":["--mehr"],"ms":168}
+{"zeit":"2026-11-20 13:10","befehl":"tap","args":["315 Frau Dr. Test 126 Bleiber DE"],"ms":645}
+{"zeit":"2026-11-20 13:10","befehl":"tap","args":["0"],"ms":590}
+{"zeit":"2026-11-20 13:10","befehl":"tap","args":["535 Mr. Test 133 Abreise DE"],"ms":600}
+{"zeit":"2026-11-20 13:10","befehl":"tap","args":["Reinigung starten"],"ms":614}
+{"zeit":"2026-11-20 13:10","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-20 13:10","befehl":"offline","args":["an"],"ms":4006}
+{"zeit":"2026-11-20 13:10","befehl":"tap2","args":["9"],"ms":8928}
+{"zeit":"2026-11-20 13:10","befehl":"tap2","args":["10"],"ms":969}
+{"zeit":"2026-11-20 13:10","befehl":"fill","args":["6","Test offline: Minibar leer"],"ms":221}
+{"zeit":"2026-11-20 13:10","befehl":"tap","args":["Senden"],"ms":587}
+{"zeit":"2026-11-20 13:10","befehl":"tap","args":["0"],"ms":601}
+{"zeit":"2026-11-20 13:10","befehl":"look","args":[],"ms":157}
+{"zeit":"2026-11-20 13:10","befehl":"tap","args":["315 Frau Dr. Test 126 Bleiber DE"],"fehler":"Nichts Sichtbares mit „315 Frau Dr. Test 126 Bleiber DE“ gefunden."}
+{"zeit":"2026-11-20 13:10","befehl":"tap","args":["Reinigung starten"],"fehler":"Nichts Sichtbares mit „Reinigung starten“ gefunden."}
+{"zeit":"2026-11-20 13:10","befehl":"tap","args":["0"],"ms":5548}
+{"zeit":"2026-11-20 13:10","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":[],"ms":160}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["315"],"fehler":"Element [315] gibt es nicht mehr — bitte erst `look`."}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["7"],"ms":589}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["7"],"ms":577}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["0"],"ms":596}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":[],"ms":161}
+{"zeit":"2026-11-20 13:11","befehl":"offline","args":["aus"],"ms":2519}
+{"zeit":"2026-11-20 13:11","befehl":"net","args":["12"],"ms":0}
+{"zeit":"2026-11-20 13:11","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-20 13:12","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 13:12","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Petra Novak Verstanden, Wagen kommt bis 16:15 zurück. ✕"}}
+{"zeit":"2026-11-20 13:12","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:13","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:13","befehl":"open","args":["/chat"],"ms":1697}
+{"zeit":"2026-11-20 13:13","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-20 13:13","befehl":"tap","args":["Verstanden"],"ms":688}
+{"zeit":"2026-11-20 13:13","befehl":"look","args":[],"ms":172}
+{"zeit":"2026-11-20 13:13","befehl":"tap","args":["6"],"ms":603}
+{"zeit":"2026-11-20 13:13","befehl":"look","args":[],"ms":158}
+{"zeit":"2026-11-20 13:13","befehl":"fill","args":["7","Verstanden, Wagen kommt bis 16:15 zurück."],"ms":232}
+{"zeit":"2026-11-20 13:13","befehl":"tap","args":["Senden"],"ms":589}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 16:30","befehl":"inbox","args":[],"ms":1605}
+{"zeit":"2026-11-20 16:30","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 16:30","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/elena.json"],"ms":26}
+{"zeit":"2026-11-20 16:31","befehl":"open","args":["/"],"ms":1519}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["315 Frau Dr. Test 126 Bleiber DE"],"ms":676}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":[],"ms":155}
+{"zeit":"2026-11-20 16:31","befehl":"tap2","args":["10"],"ms":1002}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["0"],"ms":577}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":[],"ms":160}
+{"zeit":"2026-11-20 16:31","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-20 16:31","befehl":"tap","args":["Meine Zeiten (nur für mich sichtbar)"],"ms":605}

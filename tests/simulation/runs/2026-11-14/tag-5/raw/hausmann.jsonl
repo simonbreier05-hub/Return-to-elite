@@ -19,3 +19,33 @@
 {"zeit":"2026-11-20 08:03","befehl":"look","args":[],"ms":168}
 {"zeit":"2026-11-20 08:04","befehl":"reload","args":[],"ms":1564}
 {"zeit":"2026-11-20 08:04","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:11","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 13:11","befehl":"open","args":["/"],"ms":1721}
+{"zeit":"2026-11-20 13:11","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-20 13:11","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/hm.json"],"ms":22}
+{"zeit":"2026-11-20 13:11","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-20 13:11","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/hm.json"],"ms":22}
+{"zeit":"2026-11-20 13:11","api":"PATCH /api/traces/cmwiembdo00hl09yg404bmi7h","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-20 13:11","befehl":"api","args":["PATCH","/api/traces/cmwiembdo00hl09yg404bmi7h","{\"status\":\"DONE\"}"],"ms":123}
+{"zeit":"2026-11-20 13:11","api":"PATCH /api/traces/cmwiembmm00ir09yg5wu39tuv","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-20 13:11","befehl":"api","args":["PATCH","/api/traces/cmwiembmm00ir09yg5wu39tuv","{\"status\":\"DONE\"}"],"ms":130}
+{"zeit":"2026-11-20 13:11","api":"PATCH /api/traces/cmwiembh700i309ygt6hm18b7","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-20 13:11","befehl":"api","args":["PATCH","/api/traces/cmwiembh700i309ygt6hm18b7","{\"status\":\"DONE\"}"],"ms":170}
+{"zeit":"2026-11-20 13:11","api":"PATCH /api/traces/cmwiembe400hn09ygzyasoz8b","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-20 13:11","befehl":"api","args":["PATCH","/api/traces/cmwiembe400hn09ygzyasoz8b","{\"status\":\"DONE\"}"],"ms":202}
+{"zeit":"2026-11-20 13:11","api":"PATCH /api/traces/cmwiembn000it09ygpzwye7bz","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-20 13:11","befehl":"api","args":["PATCH","/api/traces/cmwiembn000it09ygpzwye7bz","{\"status\":\"DONE\"}"],"ms":153}
+{"zeit":"2026-11-20 13:11","api":"PATCH /api/traces/cmwiembo800iz09ygf43loan2","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-20 13:11","befehl":"api","args":["PATCH","/api/traces/cmwiembo800iz09ygf43loan2","{\"status\":\"DONE\"}"],"ms":159}
+{"zeit":"2026-11-20 13:11","befehl":"reload","args":[],"ms":1531}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":["--suche","315"],"ms":162}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":["--suche","219"],"ms":160}
+{"zeit":"2026-11-20 13:12","befehl":"look","args":["--suche","Gepäck"],"ms":169}
+{"zeit":"2026-11-20 13:12","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-20 13:13","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 16:30","befehl":"inbox","args":[],"ms":1722}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 16:30","befehl":"open","args":["/"],"ms":1669}
+{"zeit":"2026-11-20 16:31","geraet":"geschlossen (Speicher)"}

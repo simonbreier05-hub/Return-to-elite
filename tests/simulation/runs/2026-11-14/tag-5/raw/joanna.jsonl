@@ -38,3 +38,75 @@
 {"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}
 {"zeit":"2026-11-20 13:01","api":"GET /api/lists/housekeeper","status":200}
 {"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/joanna.json"],"ms":40}
+{"zeit":"2026-11-20 13:06","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:06","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/joanna.json"],"ms":37}
+{"zeit":"2026-11-20 13:08","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:08","api":"GET /api/rooms?q=337","status":200}
+{"zeit":"2026-11-20 13:08","befehl":"api","args":["GET","/api/rooms?q=337","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/r337.json"],"ms":21}
+{"zeit":"2026-11-20 13:08","api":"GET /api/rooms?q=219","status":200}
+{"zeit":"2026-11-20 13:08","befehl":"api","args":["GET","/api/rooms?q=219","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/r219.json"],"ms":22}
+{"zeit":"2026-11-20 13:08","api":"GET /api/rooms?q=337","status":200}
+{"zeit":"2026-11-20 13:08","befehl":"api","args":["GET","/api/rooms?q=337","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/r337.json"],"ms":24}
+{"zeit":"2026-11-20 13:08","api":"GET /api/rooms?q=219","status":200}
+{"zeit":"2026-11-20 13:08","befehl":"api","args":["GET","/api/rooms?q=219","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/r219.json"],"ms":16}
+{"zeit":"2026-11-20 13:08","api":"GET /api/rooms?q=212","status":200}
+{"zeit":"2026-11-20 13:08","befehl":"api","args":["GET","/api/rooms?q=212","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/r212.json"],"ms":15}
+{"zeit":"2026-11-20 13:09","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:11","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:11","befehl":"open","args":["/"],"ms":1621}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":["--mehr"],"ms":158}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":[],"ms":167}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["0"],"ms":5675}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-20 13:11","befehl":"key","args":["Escape"],"ms":325}
+{"zeit":"2026-11-20 13:11","befehl":"open","args":["/"],"ms":1474}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["Zimmer suchen…"],"ms":651}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-20 13:11","befehl":"fill","args":["1","229"],"ms":241}
+{"zeit":"2026-11-20 13:11","befehl":"tap","args":["Zimmer suchen…"],"ms":603}
+{"zeit":"2026-11-20 13:11","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-20 13:12","befehl":"tap","args":["0"],"ms":610}
+{"zeit":"2026-11-20 13:12","befehl":"fill","args":["1","229"],"ms":217}
+{"zeit":"2026-11-20 13:12","befehl":"look","args":[],"ms":175}
+{"zeit":"2026-11-20 13:12","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-20 13:12","befehl":"tap","args":[],"fehler":"Cannot read properties of undefined (reading 'unicode')"}
+{"zeit":"2026-11-20 13:12","befehl":"tap","args":["2"],"ms":589}
+{"zeit":"2026-11-20 13:12","befehl":"tap","args":["0"],"ms":604}
+{"zeit":"2026-11-20 13:12","befehl":"key","args":["Escape"],"ms":318}
+{"zeit":"2026-11-20 13:12","befehl":"open","args":["/"],"ms":1520}
+{"zeit":"2026-11-20 13:12","befehl":"tap","args":["417 Ms. Test 204 Abreise DE"],"ms":677}
+{"zeit":"2026-11-20 13:12","befehl":"tap","args":["Reinigung starten"],"ms":613}
+{"zeit":"2026-11-20 13:12","befehl":"look","args":[],"ms":159}
+{"zeit":"2026-11-20 13:12","befehl":"tap2","args":["8"],"ms":1004}
+{"zeit":"2026-11-20 13:12","befehl":"tap","args":["0"],"ms":606}
+{"zeit":"2026-11-20 13:12","api":"POST /api/rooms/cmwgo9sys004709rwcng8n70x/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:12","befehl":"api","args":["POST","/api/rooms/cmwgo9sys004709rwcng8n70x/status","{\"status\":\"IN_PROGRESS\"}"],"ms":169}
+{"zeit":"2026-11-20 13:12","api":"POST /api/rooms/cmwgo9sys004709rwcng8n70x/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:12","befehl":"api","args":["POST","/api/rooms/cmwgo9sys004709rwcng8n70x/status","{\"status\":\"CLEAN\"}"],"ms":134}
+{"zeit":"2026-11-20 13:12","api":"POST /api/rooms/cmwgo9szr004a09rwdbzfw5vf/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:12","befehl":"api","args":["POST","/api/rooms/cmwgo9szr004a09rwdbzfw5vf/status","{\"status\":\"IN_PROGRESS\"}"],"ms":169}
+{"zeit":"2026-11-20 13:12","api":"POST /api/rooms/cmwgo9szr004a09rwdbzfw5vf/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:12","befehl":"api","args":["POST","/api/rooms/cmwgo9szr004a09rwdbzfw5vf/status","{\"status\":\"CLEAN\"}"],"ms":115}
+{"zeit":"2026-11-20 13:12","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 13:12","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Petra Novak Verstanden, Wagen kommt bis 16:15 zurück. ✕"}}
+{"zeit":"2026-11-20 13:12","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 13:12","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Fatima Benali Verstanden, Wagen kommt bis 16:15 zurück. ✕"}}
+{"zeit":"2026-11-20 13:13","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 13:13","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Aylin Kaya Verstanden, Wagen kommt bis 16:15 zurück. ✕"}}
+{"zeit":"2026-11-20 13:13","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 13:13","ereignis":{"t":"popup","art":"chat","dringend":false,"text":"Housekeeping · Elena Popescu Verstanden, Wagen kommt bis 16:15 zurück. ✕"}}
+{"zeit":"2026-11-20 13:13","befehl":"open","args":["/chat"],"ms":1557}
+{"zeit":"2026-11-20 13:13","befehl":"look","args":[],"ms":157}
+{"zeit":"2026-11-20 13:13","befehl":"tap","args":["Verstanden"],"ms":644}
+{"zeit":"2026-11-20 13:13","befehl":"look","args":[],"ms":156}
+{"zeit":"2026-11-20 13:13","befehl":"tap","args":["6"],"ms":591}
+{"zeit":"2026-11-20 13:13","befehl":"look","args":[],"ms":157}
+{"zeit":"2026-11-20 13:13","befehl":"fill","args":["7","Verstanden, Wagen kommt bis 16:15 zurück."],"ms":225}
+{"zeit":"2026-11-20 13:13","befehl":"tap","args":["Senden"],"ms":589}
+{"zeit":"2026-11-20 16:30","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 16:30","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 16:30","befehl":"inbox","args":[],"ms":1690}
+{"zeit":"2026-11-20 16:30","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 16:30","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/9519414f725d5b3e/3e1105fa-6b59-4f20-b43b-64b60e60dc57/scratchpad/joanna.json"],"ms":50}
+{"zeit":"2026-11-20 16:31","geraet":"geschlossen (Speicher)"}
