@@ -1,0 +1,40 @@
+{"zeit":"2026-11-20 06:22","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:02","befehl":"open","args":["/"],"ms":1955}
+{"zeit":"2026-11-20 08:02","befehl":"look","args":["--suche","402"],"ms":163}
+{"zeit":"2026-11-20 08:02","befehl":"tap","args":["11"],"ms":692}
+{"zeit":"2026-11-20 08:02","befehl":"look","args":[],"ms":164}
+{"zeit":"2026-11-20 08:02","befehl":"tap","args":["8"],"ms":634}
+{"zeit":"2026-11-20 08:02","befehl":"key","args":["Escape"],"ms":340}
+{"zeit":"2026-11-20 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:02","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/joanna.json"],"ms":55}
+{"zeit":"2026-11-20 08:03","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9sp9003d09rwb2tu9zht/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9sp9003d09rwb2tu9zht/status","{\"status\":\"CLEAN\"}"],"ms":152}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9spl003e09rwfx0tt8zs/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9spl003e09rwfx0tt8zs/status","{\"status\":\"IN_PROGRESS\"}"],"ms":212}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9spl003e09rwfx0tt8zs/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9spl003e09rwfx0tt8zs/status","{\"status\":\"CLEAN\"}"],"ms":181}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9ss4003m09rw8r0a8uf2/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9ss4003m09rw8r0a8uf2/status","{\"status\":\"IN_PROGRESS\"}"],"ms":257}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9ss4003m09rw8r0a8uf2/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9ss4003m09rw8r0a8uf2/status","{\"status\":\"CLEAN\"}"],"ms":190}
+{"zeit":"2026-11-20 08:03","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:04","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:04","befehl":"api","args":["GET","/api/lists/housekeeper"],"ms":38}
+{"zeit":"2026-11-20 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/joanna.json"],"ms":39}
+{"zeit":"2026-11-20 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9spx003f09rw1tolm409/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9spx003f09rw1tolm409/status","{\"status\":\"IN_PROGRESS\"}"],"ms":235}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9spx003f09rw1tolm409/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9spx003f09rw1tolm409/status","{\"status\":\"CLEAN\"}"],"ms":193}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sxs004409rw2im65952/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sxs004409rw2im65952/status","{\"status\":\"IN_PROGRESS\"}"],"ms":214}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sxs004409rw2im65952/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sxs004409rw2im65952/status","{\"status\":\"CLEAN\"}"],"ms":189}
+{"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:01","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/joanna.json"],"ms":40}

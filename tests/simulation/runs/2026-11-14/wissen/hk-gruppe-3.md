@@ -65,3 +65,6 @@
 - Zeit gespart: Zwei-Tipp-Fertig, Rückgängig-Fenster, Anreisen schon CLEAN.
 - Wunsch: Suite-Marker + Sollzeit auch bei Altzimmern. Wunsch: "Dein Dienst ist beendet" für elena. Wunsch: Wäsche-Text/Bestätigung.
 - Angst: Wäsche vergessen und trotzdem gebucht; Suiten bei "keine Suiten"-Einschränkung.
+
+## Tag 5 08:00 (Ablösung-Info)
+- elena 5 (301, 323, 525 fertig; 531, 535 offen), joanna 8 (402, 412, 421 fertig; 521, 414 Turn, 417, 524, 530 offen). Elena Zimmer 531/535 noch offen.

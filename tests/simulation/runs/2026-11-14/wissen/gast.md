@@ -29,3 +29,10 @@
 - Ärger: Green Option nicht rücknehmbar und ohne Satz "Zimmer wird trotzdem gereinigt" nach der Wahl; DND-Gast (122) erfährt nicht, dass nicht gereinigt wurde.
 - Wunsch: Green Option zurücknehmen; Hinweis zum Reinigungsstand; Gastsprache (es/ar/fr/zh).
 - Angst: Foto geht an unbekannte Stelle; gültiger Code eines anderen Zimmers erlaubt Schreiben.
+- Tag 5: Gast-Screen zeigt weiter DE trotz en/fr. Reinigung: tap 3 > „Später heute“ (tap 3) > fill 4 HH:MM > tap 5. 219 ohne Stay = „Zurzeit nicht verfügbar“.
+
+## Gesamt-Feedback Woche - Gast
+- Note 3: Wünsche (DND, Reinigung, Mangel mit Foto) in 2-4 Tipps, klare Bestätigung, vor Check-in keine fremden Daten.
+- Wünsche: (1) Gastsprache wirklich anwenden (en/fr/es/zh/ar, heute nur DE/EN, Screen blieb Deutsch); (2) Status mit Wunschzeit/Bearbeiter, Mangelstatus „Behoben“; (3) nach Zimmerwechsel alter Code ungültig, neuer Code zeigt Aufenthalt (315 blieb aktiv, 219 „nicht verfügbar“).
+- Angst: gültiger Code eines fremden Zimmers erlaubt Schreiben; Foto geht an unbekannte Stelle.
+- Gut: DND zurücknehmbar, Datenschutz vor Check-in, kein Name/Altersangabe im Screen.

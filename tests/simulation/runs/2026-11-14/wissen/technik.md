@@ -46,3 +46,16 @@
 - Techniker: Mangel 320 mit Foto sofort sichtbar; ich setze belegte Zimmer nicht außer Betrieb (Knopf war diesmal gesperrt); "Bestätigen" = Annehmen+Start in einem Tipp.
 - Wunsch: Datum/Fälligkeit an Aufgaben; Rückfrage vor Erledigt-Toggle; Hinweis an FO "Reparatur erst nach Abreise".
 - Angst: belegtes Zimmer außer Betrieb mit Gast darin; Erledigt ohne Notiz.
+- Tag 5: Hausmann-Liste 25 (18 Traces); 304 „Blumen wechseln“ heute neu + offener Rest vom 18.11. DONE per api PATCH /api/traces/<id> geht, Kachel zieht per reload nach.
+
+## Gesamt-Feedback Woche - Hausmann (Hans Bauer)
+- Note 3: Liste nach Uhrzeit ist gut, Erledigt in einem Tipp.
+- Wünsche: (1) Einmal-Aufgabe mit Datum statt nur wiederkehrend, Reste von Vortagen kenntlich; (2) Mehrfach-Erledigt; (3) Kennzeichen „Gast noch im Zimmer“ (Nach Abreise bleibt 0).
+- Angst: Twin-Rückbau in belegtem Zimmer; Aufgaben, die fehlen (Vortags-Traces).
+- Gut: automatisch erzeugte wiederkehrende Aufgaben (304), Kachel Erledigt/Offen.
+
+## Gesamt-Feedback Woche - Techniker (Erik Weber)
+- Note 3: Gast-Mangel samt Foto kommt sofort, Ablauf Bestätigen > Start > Erledigt klar; Erledigt-Dialog fragt nun nach.
+- Wünsche: (1) Notiz beim Erledigen Pflicht; (2) „Zimmer wieder in Betrieb?“-Frage nach Erledigt und Grundfeld bei Außer Betrieb; (3) eigene Mängel melden und Opera-Technik-Traces in der Liste.
+- Angst: Zimmer bleibt vergessen gesperrt; Gast sitzt im defekten Zimmer ohne Info.
+- Gut: Foto sichtbar, Notizen am Auftrag für alle Beteiligten.

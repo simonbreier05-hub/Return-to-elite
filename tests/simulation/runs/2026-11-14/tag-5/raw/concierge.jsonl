@@ -1,0 +1,8 @@
+{"zeit":"2026-11-20 13:01","befehl":"open","args":["/concierge"],"ms":1851}
+{"zeit":"2026-11-20 13:01","befehl":"tap","args":["Gast-Ausflug erfassen"],"ms":743}
+{"zeit":"2026-11-20 13:01","befehl":"fill","args":["1","212"],"ms":234}
+{"zeit":"2026-11-20 13:01","befehl":"fill","args":["3","14:00"],"ms":227}
+{"zeit":"2026-11-20 13:01","befehl":"fill","args":["4","18:00"],"ms":234}
+{"zeit":"2026-11-20 13:01","befehl":"fill","args":["5","Stadtrundfahrt"],"ms":229}
+{"zeit":"2026-11-20 13:01","befehl":"tap","args":["7"],"ms":595}
+{"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}

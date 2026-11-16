@@ -1,0 +1,44 @@
+{"zeit":"2026-11-20 08:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:01","befehl":"open","args":["/"],"ms":2184}
+{"zeit":"2026-11-20 08:02","befehl":"look","args":["--suche","318"],"ms":161}
+{"zeit":"2026-11-20 08:02","befehl":"tap","args":["11"],"ms":724}
+{"zeit":"2026-11-20 08:02","befehl":"look","args":[],"ms":177}
+{"zeit":"2026-11-20 08:02","befehl":"tap","args":["7"],"ms":650}
+{"zeit":"2026-11-20 08:02","befehl":"key","args":["Escape"],"ms":345}
+{"zeit":"2026-11-20 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:02","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/aylin.json"],"ms":212}
+{"zeit":"2026-11-20 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9sim002r09rwf5upq1tx/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9sim002r09rwf5upq1tx/status","{\"status\":\"CLEAN\"}"],"ms":89}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9shd002n09rwciz0w2qi/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9shd002n09rwciz0w2qi/status","{\"status\":\"IN_PROGRESS\"}"],"ms":186}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9shd002n09rwciz0w2qi/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9shd002n09rwciz0w2qi/status","{\"status\":\"CLEAN\"}"],"ms":149}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9shz002p09rww3ojgl4f/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9shz002p09rww3ojgl4f/status","{\"status\":\"IN_PROGRESS\"}"],"ms":478}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9shz002p09rww3ojgl4f/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9shz002p09rww3ojgl4f/status","{\"status\":\"CLEAN\"}"],"ms":194}
+{"zeit":"2026-11-20 08:03","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:04","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:04","befehl":"api","args":["GET","/api/lists/housekeeper"],"ms":43}
+{"zeit":"2026-11-20 08:04","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/aylin.json"],"ms":31}
+{"zeit":"2026-11-20 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9srt003l09rw0hybm4wb/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9srt003l09rw0hybm4wb/status","{\"status\":\"IN_PROGRESS\"}"],"ms":225}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9srt003l09rw0hybm4wb/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9srt003l09rw0hybm4wb/status","{\"status\":\"CLEAN\"}"],"ms":210}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9six002s09rwlj4xejtm/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9six002s09rwlj4xejtm/status","{\"status\":\"IN_PROGRESS\"}"],"ms":265}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9six002s09rwlj4xejtm/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9six002s09rwlj4xejtm/status","{\"status\":\"CLEAN\"}"],"ms":151}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sls003109rwbp3fzon1/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sls003109rwbp3fzon1/status","{\"status\":\"IN_PROGRESS\"}"],"ms":247}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sls003109rwbp3fzon1/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sls003109rwbp3fzon1/status","{\"status\":\"CLEAN\"}"],"ms":218}
+{"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:01","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/aylin.json"],"ms":43}

@@ -1,0 +1,51 @@
+{"zeit":"2026-11-20 08:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:00","befehl":"open","args":["/"],"ms":2170}
+{"zeit":"2026-11-20 08:01","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:01","befehl":"api","args":["GET","/api/lists/housekeeper"],"ms":61}
+{"zeit":"2026-11-20 08:01","befehl":"look","args":["--suche","112"],"ms":164}
+{"zeit":"2026-11-20 08:01","befehl":"tap","args":["11"],"ms":717}
+{"zeit":"2026-11-20 08:01","befehl":"tap","args":["7"],"ms":627}
+{"zeit":"2026-11-20 08:01","befehl":"key","args":["Escape"],"ms":360}
+{"zeit":"2026-11-20 08:01","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/maria.json"],"ms":129}
+{"zeit":"2026-11-20 08:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:02","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/maria.json"],"ms":44}
+{"zeit":"2026-11-20 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9ry8000q09rw8cqqqx6p/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9ry8000q09rw8cqqqx6p/status","{\"status\":\"CLEAN\"}"],"ms":82}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9s30001909rwa0gsdfog/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9s30001909rwa0gsdfog/status","{\"status\":\"IN_PROGRESS\"}"],"ms":209}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9s30001909rwa0gsdfog/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9s30001909rwa0gsdfog/status","{\"status\":\"CLEAN\"}"],"ms":134}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9s4e001e09rw4lw5n6m5/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9s4e001e09rw4lw5n6m5/status","{\"status\":\"IN_PROGRESS\"}"],"ms":361}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9s4e001e09rw4lw5n6m5/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9s4e001e09rw4lw5n6m5/status","{\"status\":\"CLEAN\"}"],"ms":133}
+{"zeit":"2026-11-20 08:03","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:04","api":"GET /api/rooms?q=219","status":200}
+{"zeit":"2026-11-20 08:04","befehl":"api","args":["GET","/api/rooms?q=219"],"ms":53}
+{"zeit":"2026-11-20 08:04","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:04","befehl":"api","args":["GET","/api/lists/housekeeper"],"ms":92}
+{"zeit":"2026-11-20 08:04","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/maria.json"],"ms":37}
+{"zeit":"2026-11-20 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:00","befehl":"inbox","args":[],"ms":1864}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9scf002609rw1m7xyqrs/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9scf002609rw1m7xyqrs/status","{\"status\":\"IN_PROGRESS\"}"],"ms":245}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9scf002609rw1m7xyqrs/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9scf002609rw1m7xyqrs/status","{\"status\":\"CLEAN\"}"],"ms":181}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9s5t001j09rwfxskujur/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9s5t001j09rwfxskujur/status","{\"status\":\"IN_PROGRESS\"}"],"ms":221}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9s5t001j09rwfxskujur/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9s5t001j09rwfxskujur/status","{\"status\":\"CLEAN\"}"],"ms":165}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9s83001r09rwhbqud9bc/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9s83001r09rwhbqud9bc/status","{\"status\":\"IN_PROGRESS\"}"],"ms":190}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9s83001r09rwhbqud9bc/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9s83001r09rwhbqud9bc/status","{\"status\":\"CLEAN\"}"],"ms":176}
+{"zeit":"2026-11-20 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:01","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/maria.json"],"ms":53}
+{"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}

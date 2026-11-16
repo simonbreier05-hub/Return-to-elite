@@ -1,0 +1,62 @@
+{"zeit":"2026-11-20 06:20","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 06:20","befehl":"open","args":["/"],"ms":2280}
+{"zeit":"2026-11-20 06:20","befehl":"tap","args":["Zimmer"],"ms":5749}
+{"zeit":"2026-11-20 06:20","befehl":"tap","args":["0"],"ms":610}
+{"zeit":"2026-11-20 06:20","befehl":"key","args":["Escape"],"ms":324}
+{"zeit":"2026-11-20 06:20","befehl":"look","args":[],"ms":173}
+{"zeit":"2026-11-20 06:20","befehl":"tap","args":["14"],"ms":606}
+{"zeit":"2026-11-20 06:21","befehl":"tap","args":["1"],"ms":604}
+{"zeit":"2026-11-20 06:21","befehl":"fill","args":["1","424"],"fehler":"elementHandle.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m    - fill(\"424\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":[],"ms":162}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--suche","424"],"ms":167}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-20 06:21","befehl":"fill","args":["2","424"],"ms":242}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":[],"ms":169}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-20 06:21","befehl":"tap","args":["3"],"ms":621}
+{"zeit":"2026-11-20 06:21","befehl":"key","args":["Escape"],"ms":318}
+{"zeit":"2026-11-20 06:21","api":"GET /api/rooms?q=424","status":200}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["GET","/api/rooms?q=424"],"ms":39}
+{"zeit":"2026-11-20 06:21","api":"GET /api/rooms/424/detail","status":403}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["GET","/api/rooms/424/detail"],"ms":19}
+{"zeit":"2026-11-20 06:21","api":"POST /api/rooms/cmwgo9st0003p09rw19qqy9xr/status","status":400,"gesendet":{"status":"OUT_OF_ORDER"}}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["POST","/api/rooms/cmwgo9st0003p09rw19qqy9xr/status","{\"status\":\"OUT_OF_ORDER\"}"],"ms":35}
+{"zeit":"2026-11-20 06:21","api":"POST /api/rooms/cmwgo9st0003p09rw19qqy9xr/status","status":400,"gesendet":{"status":"OUT_OF_ORDER","oooUntil":"2026-11-27T16:00:00.000Z","blockReason":"Wasserschaden"}}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["POST","/api/rooms/cmwgo9st0003p09rw19qqy9xr/status","{\"status\":\"OUT_OF_ORDER\",\"oooUntil\":\"2026-11-27T16:00:00.000Z\",\"blockReason\":\"Wasserschaden\"}"],"ms":17}
+{"zeit":"2026-11-20 06:21","api":"POST /api/rooms/cmwgo9st0003p09rw19qqy9xr/status","status":200,"gesendet":{"status":"OUT_OF_ORDER","oooUntil":"2026-11-27T16:00:00.000Z"}}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["POST","/api/rooms/cmwgo9st0003p09rw19qqy9xr/status","{\"status\":\"OUT_OF_ORDER\",\"oooUntil\":\"2026-11-27T16:00:00.000Z\"}"],"ms":66}
+{"zeit":"2026-11-20 06:21","api":"GET /api/rooms?q=517","status":200}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["GET","/api/rooms?q=517"],"ms":35}
+{"zeit":"2026-11-20 06:21","api":"POST /api/rooms/cmwgo9swr004109rwf4f9abnk/status","status":200,"gesendet":{"status":"OUT_OF_ORDER","oooUntil":"2026-11-27T16:00:00.000Z"}}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["POST","/api/rooms/cmwgo9swr004109rwf4f9abnk/status","{\"status\":\"OUT_OF_ORDER\",\"oooUntil\":\"2026-11-27T16:00:00.000Z\"}"],"ms":54}
+{"zeit":"2026-11-20 06:21","befehl":"open","args":["/floor-plan"],"ms":2310}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":[],"ms":165}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":[],"ms":170}
+{"zeit":"2026-11-20 06:22","befehl":"fill","args":["2","424"],"fehler":"elementHandle.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n\u001b[2m    - fill(\"424\")\u001b[22m\n\u001b[2m  - attempting fill action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and editable\u001b[22m\n"}
+{"zeit":"2026-11-20 06:22","befehl":"look","args":[],"ms":176}
+{"zeit":"2026-11-20 06:22","befehl":"tap","args":["3"],"ms":651}
+{"zeit":"2026-11-20 06:22","befehl":"look","args":[],"ms":176}
+{"zeit":"2026-11-20 06:22","befehl":"key","args":["Escape"],"ms":323}
+{"zeit":"2026-11-20 06:22","befehl":"open","args":["/floor-plan"],"ms":1582}
+{"zeit":"2026-11-20 06:22","befehl":"look","args":[],"ms":171}
+{"zeit":"2026-11-20 06:22","befehl":"tap","args":["1"],"ms":717}
+{"zeit":"2026-11-20 06:22","befehl":"fill","args":["2","424"],"ms":243}
+{"zeit":"2026-11-20 06:22","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-20 06:22","befehl":"tap","args":["3"],"ms":657}
+{"zeit":"2026-11-20 06:22","befehl":"fill","args":["1","Wasserschaden, bis auf Weiteres"],"ms":228}
+{"zeit":"2026-11-20 06:22","befehl":"tap","args":["2"],"ms":623}
+{"zeit":"2026-11-20 06:22","api":"POST /api/rooms/cmwgo9swr004109rwf4f9abnk/notes","status":201,"gesendet":{"body":"Wasserschaden, bis auf Weiteres"}}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["POST","/api/rooms/cmwgo9swr004109rwf4f9abnk/notes","{\"body\":\"Wasserschaden, bis auf Weiteres\"}"],"ms":65}
+{"zeit":"2026-11-20 06:22","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-20 08:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 13:00","befehl":"open","args":["/engineering"],"ms":2048}
+{"zeit":"2026-11-20 13:00","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-20 13:00","befehl":"tap","args":["8"],"ms":973}
+{"zeit":"2026-11-20 13:00","befehl":"tap","args":["11"],"ms":622}
+{"zeit":"2026-11-20 13:00","befehl":"tap","args":["11"],"ms":618}
+{"zeit":"2026-11-20 13:00","befehl":"look","args":[],"ms":166}
+{"zeit":"2026-11-20 13:01","befehl":"tap","args":["11"],"ms":634}
+{"zeit":"2026-11-20 13:01","befehl":"fill","args":["0","Dichtung am Duschkopf getauscht, Dusche dicht"],"ms":248}
+{"zeit":"2026-11-20 13:01","befehl":"tap","args":["2"],"ms":660}
+{"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}

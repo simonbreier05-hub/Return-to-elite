@@ -1,0 +1,5 @@
+{"zeit":"2026-11-20 08:00","befehl":"open-guest","args":[],"ms":1682}
+{"zeit":"2026-11-20 08:00","befehl":"tap","args":["2"],"ms":705}
+{"zeit":"2026-11-20 08:01","befehl":"tap","args":["4"],"ms":602}
+{"zeit":"2026-11-20 08:01","befehl":"tap","args":["5"],"ms":604}
+{"zeit":"2026-11-20 08:01","geraet":"geschlossen (Speicher)"}

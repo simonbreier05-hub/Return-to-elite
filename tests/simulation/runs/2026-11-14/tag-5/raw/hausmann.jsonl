@@ -1,0 +1,21 @@
+{"zeit":"2026-11-20 08:03","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 08:03","befehl":"open","args":["/"],"ms":2185}
+{"zeit":"2026-11-20 08:03","api":"GET /api/lists/houseman","status":200}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["GET","/api/lists/houseman","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/hm.json"],"ms":44}
+{"zeit":"2026-11-20 08:03","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:03","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 08:03","befehl":"look","args":["--mehr"],"ms":2537}
+{"zeit":"2026-11-20 08:03","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-20 08:03","api":"GET /api/roomtasks","status":200}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["GET","/api/roomtasks","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/rt.json"],"ms":68}
+{"zeit":"2026-11-20 08:03","api":"PATCH /api/traces/cmwiembjn00if09ygosum782g","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["PATCH","/api/traces/cmwiembjn00if09ygosum782g","{\"status\":\"DONE\"}"],"ms":175}
+{"zeit":"2026-11-20 08:03","api":"PATCH /api/traces/cmwiembjz00ih09yg4m2hgf8e","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["PATCH","/api/traces/cmwiembjz00ih09yg4m2hgf8e","{\"status\":\"DONE\"}"],"ms":158}
+{"zeit":"2026-11-20 08:03","api":"PATCH /api/traces/cmwiembid00i909yganjgoory","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["PATCH","/api/traces/cmwiembid00i909yganjgoory","{\"status\":\"DONE\"}"],"ms":224}
+{"zeit":"2026-11-20 08:03","api":"PATCH /api/traces/cmwiembqx00jb09ygnj9l0thz","status":200,"gesendet":{"status":"DONE"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["PATCH","/api/traces/cmwiembqx00jb09ygnj9l0thz","{\"status\":\"DONE\"}"],"ms":311}
+{"zeit":"2026-11-20 08:03","befehl":"look","args":[],"ms":168}
+{"zeit":"2026-11-20 08:04","befehl":"reload","args":[],"ms":1564}
+{"zeit":"2026-11-20 08:04","geraet":"geschlossen (Speicher)"}

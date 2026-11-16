@@ -1,0 +1,38 @@
+{"zeit":"2026-11-20 06:20","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:01","befehl":"open","args":["/"],"ms":2150}
+{"zeit":"2026-11-20 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:02","befehl":"look","args":["--suche","135"],"ms":2326}
+{"zeit":"2026-11-20 08:02","befehl":"tap","args":["9"],"ms":692}
+{"zeit":"2026-11-20 08:02","befehl":"look","args":[],"ms":171}
+{"zeit":"2026-11-20 08:02","befehl":"tap","args":["7"],"ms":653}
+{"zeit":"2026-11-20 08:02","befehl":"key","args":["Escape"],"ms":337}
+{"zeit":"2026-11-20 08:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 207 (Etage 2): Gast ausgecheckt — Zimmer kann gereinigt werden. ✕"}}
+{"zeit":"2026-11-20 08:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 223 (Etage 2): Gast ausgecheckt — Zimmer kann gereinigt werden. ✕"}}
+{"zeit":"2026-11-20 08:02","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:02","ereignis":{"t":"popup","art":"notification","dringend":true,"text":"Dringend Ausgecheckt Zimmer 228 (Etage 2): Gast ausgecheckt — Zimmer kann gereinigt werden. ✕"}}
+{"zeit":"2026-11-20 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:02","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/lucia.json"],"ms":47}
+{"zeit":"2026-11-20 08:03","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9s3t001c09rwdw64yf7k/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9s3t001c09rwdw64yf7k/status","{\"status\":\"CLEAN\"}"],"ms":180}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9s8y001u09rwvaztpw7h/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9s8y001u09rwvaztpw7h/status","{\"status\":\"IN_PROGRESS\"}"],"ms":233}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9s8y001u09rwvaztpw7h/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9s8y001u09rwvaztpw7h/status","{\"status\":\"CLEAN\"}"],"ms":120}
+{"zeit":"2026-11-20 08:04","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:04","befehl":"open","args":["/"],"ms":2002}
+{"zeit":"2026-11-20 08:04","befehl":"inbox","args":[],"ms":0}
+{"zeit":"2026-11-20 08:04","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:04","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:04","befehl":"api","args":["GET","/api/lists/housekeeper"],"ms":33}
+{"zeit":"2026-11-20 08:04","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/lucia.json"],"ms":46}
+{"zeit":"2026-11-20 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:01","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/lucia.json"],"ms":36}

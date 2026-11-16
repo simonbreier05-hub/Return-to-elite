@@ -1,0 +1,173 @@
+{"zeit":"2026-11-20 06:20","befehl":"open","args":["/"],"ms":2398}
+{"zeit":"2026-11-20 06:20","befehl":"open","args":["/supervisor/handover"],"ms":1717}
+{"zeit":"2026-11-20 06:21","befehl":"open","args":["/planung"],"ms":1888}
+{"zeit":"2026-11-20 06:21","befehl":"drop","args":["tests/simulation/opera/tag-5/randfaelle/FEHLER_departures_20-11-26_spalte-fehlt.pdf"],"ms":2626}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--suche","Departures"],"ms":166}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-20 06:21","befehl":"tap","args":["Verwerfen"],"ms":739}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-20 06:21","api":"GET /api/import/status","status":200}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["GET","/api/import/status"],"ms":41}
+{"zeit":"2026-11-20 06:21","befehl":"drop","args":["tests/simulation/opera/tag-5/randfaelle/FEHLER_traces_20-11-26_spalte-fehlt.csv"],"ms":2578}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":175}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":175}
+{"zeit":"2026-11-20 06:21","befehl":"tap","args":["Verwerfen"],"ms":640}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-20 06:21","befehl":"drop","args":["tests/simulation/opera/tag-5/randfaelle/VORTAG_arrivals_19-11-26.pdf"],"ms":2570}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-20 06:21","befehl":"tap","args":["Listen übernehmen"],"ms":642}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":164}
+{"zeit":"2026-11-20 06:21","api":"GET /api/import/status","status":200}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["GET","/api/import/status"],"ms":40}
+{"zeit":"2026-11-20 06:21","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["GET","/api/day-numbers"],"ms":21}
+{"zeit":"2026-11-20 06:21","befehl":"look","args":["--mehr"],"ms":163}
+{"zeit":"2026-11-20 06:21","api":"GET /api/import/plausibility","status":200}
+{"zeit":"2026-11-20 06:21","befehl":"api","args":["GET","/api/import/plausibility"],"ms":25}
+{"zeit":"2026-11-20 06:21","befehl":"shot","args":["vortag-uebernommen"],"ms":1229}
+{"zeit":"2026-11-20 06:22","befehl":"look","args":["--mehr"],"ms":164}
+{"zeit":"2026-11-20 06:22","befehl":"look","args":["--mehr"],"ms":166}
+{"zeit":"2026-11-20 06:22","befehl":"tap","args":["158"],"ms":625}
+{"zeit":"2026-11-20 06:22","befehl":"look","args":["--mehr"],"ms":179}
+{"zeit":"2026-11-20 06:22","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-20 06:22","befehl":"tap","args":["158"],"ms":630}
+{"zeit":"2026-11-20 06:22","api":"GET /api/import/status","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/import/status"],"ms":36}
+{"zeit":"2026-11-20 06:22","api":"GET /api/import/plausibility","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/import/plausibility"],"ms":36}
+{"zeit":"2026-11-20 06:22","befehl":"drop","args":["tests/simulation/opera/tag-5/forecast_20-11-26.pdf","tests/simulation/opera/tag-5/departures_20-11-26.pdf","tests/simulation/opera/tag-5/arrivals_20-11-26.pdf","tests/simulation/opera/tag-5/traces_20-11-26.pdf","tests/simulation/opera/tag-5/inhouse_20-11-26.pdf"],"ms":2658}
+{"zeit":"2026-11-20 06:22","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-20 06:22","befehl":"tap","args":["Listen übernehmen"],"ms":633}
+{"zeit":"2026-11-20 06:22","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/day-numbers","--speichern","C:/Users/AP10/AppData/Local/Temp/dn.json"],"ms":37}
+{"zeit":"2026-11-20 06:22","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/day-numbers"],"ms":22}
+{"zeit":"2026-11-20 06:22","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/day-numbers"],"ms":44}
+{"zeit":"2026-11-20 06:22","api":"GET /api/import/status","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/import/status"],"ms":30}
+{"zeit":"2026-11-20 06:22","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/day-numbers"],"ms":34}
+{"zeit":"2026-11-20 06:22","api":"GET /api/planung/house","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/planung/house","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/house5.json"],"ms":33}
+{"zeit":"2026-11-20 06:22","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/day-numbers","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/dn5.json"],"ms":48}
+{"zeit":"2026-11-20 06:23","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-20 06:23","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/rooms5.json"],"ms":74}
+{"zeit":"2026-11-20 06:23","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-20 06:23","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/notif-before.json"],"ms":33}
+{"zeit":"2026-11-20 06:23","api":"GET /api/import/status","status":200}
+{"zeit":"2026-11-20 06:23","befehl":"api","args":["GET","/api/import/status"],"ms":30}
+{"zeit":"2026-11-20 06:23","befehl":"drop","args":["tests/simulation/opera/tag-5/randfaelle/DOPPELT_inhouse_20-11-26.pdf"],"ms":2587}
+{"zeit":"2026-11-20 06:23","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-20 06:23","befehl":"tap","args":["Listen übernehmen"],"ms":657}
+{"zeit":"2026-11-20 06:23","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-20 06:23","befehl":"api","args":["GET","/api/day-numbers","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/dn5b.json"],"ms":44}
+{"zeit":"2026-11-20 06:23","api":"GET /api/planung/house","status":200}
+{"zeit":"2026-11-20 06:23","befehl":"api","args":["GET","/api/planung/house","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/house5b.json"],"ms":29}
+{"zeit":"2026-11-20 06:23","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-20 06:23","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/notif-after.json"],"ms":30}
+{"zeit":"2026-11-20 06:23","api":"GET /api/import/status","status":200}
+{"zeit":"2026-11-20 06:23","befehl":"api","args":["GET","/api/import/status"],"ms":30}
+{"zeit":"2026-11-20 06:23","api":"GET /api/import/plausibility","status":200}
+{"zeit":"2026-11-20 06:23","befehl":"api","args":["GET","/api/import/plausibility"],"ms":51}
+{"zeit":"2026-11-20 07:00","befehl":"open","args":["/planung"],"ms":1918}
+{"zeit":"2026-11-20 07:00","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-20 07:00","befehl":"tap","args":["Weiter: Team"],"ms":771}
+{"zeit":"2026-11-20 07:00","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-20 07:00","befehl":"tap","args":["Weiter: Etagen"],"ms":677}
+{"zeit":"2026-11-20 07:00","befehl":"look","args":["--mehr"],"ms":182}
+{"zeit":"2026-11-20 07:00","befehl":"tap","args":["Weiter: Plan"],"ms":665}
+{"zeit":"2026-11-20 07:00","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-20 07:00","befehl":"tap","args":["Plan erstellen"],"ms":637}
+{"zeit":"2026-11-20 07:00","befehl":"look","args":["--mehr"],"ms":178}
+{"zeit":"2026-11-20 07:00","befehl":"tap","args":["Vorschlag bereit"],"ms":675}
+{"zeit":"2026-11-20 07:00","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-20 07:00","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-20 07:00","api":"GET /api/rooms/322/detail","status":200}
+{"zeit":"2026-11-20 07:00","befehl":"api","args":["GET","/api/rooms/322/detail"],"ms":67}
+{"zeit":"2026-11-20 07:00","befehl":"tap","args":["Schließen"],"ms":679}
+{"zeit":"2026-11-20 07:00","befehl":"open","args":["/duty-manager"],"ms":1868}
+{"zeit":"2026-11-20 07:00","befehl":"tap","args":["Zimmer suchen…"],"ms":760}
+{"zeit":"2026-11-20 07:01","befehl":"look","args":[],"ms":165}
+{"zeit":"2026-11-20 07:01","befehl":"fill","args":["8","322"],"ms":254}
+{"zeit":"2026-11-20 07:01","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-20 07:01","befehl":"tap","args":["9"],"ms":636}
+{"zeit":"2026-11-20 07:01","befehl":"tap","args":["0"],"ms":627}
+{"zeit":"2026-11-20 07:01","api":"GET /api/rooms/322/detail","status":200}
+{"zeit":"2026-11-20 07:01","befehl":"api","args":["GET","/api/rooms/322/detail"],"ms":57}
+{"zeit":"2026-11-20 07:01","befehl":"open","args":["/floor-plan"],"ms":2405}
+{"zeit":"2026-11-20 07:01","befehl":"look","args":["--suche","322"],"ms":175}
+{"zeit":"2026-11-20 07:01","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-20 07:01","befehl":"look","args":["--mehr"],"ms":166}
+{"zeit":"2026-11-20 07:01","befehl":"open","args":["/rooms"],"ms":1394}
+{"zeit":"2026-11-20 07:01","befehl":"look","args":["--suche","322"],"ms":162}
+{"zeit":"2026-11-20 07:01","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-20 07:01","befehl":"open","args":["/"],"ms":1828}
+{"zeit":"2026-11-20 07:01","befehl":"tap","args":["Zimmer"],"ms":777}
+{"zeit":"2026-11-20 07:01","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-20 07:01","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-20 07:01","befehl":"look","args":["--mehr"],"ms":174}
+{"zeit":"2026-11-20 07:02","befehl":"tap","args":["34"],"ms":658}
+{"zeit":"2026-11-20 07:02","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-20 07:02","befehl":"tap","args":["57"],"ms":649}
+{"zeit":"2026-11-20 07:02","befehl":"tap2","args":["1"],"ms":1061}
+{"zeit":"2026-11-20 07:02","befehl":"tap","args":["0"],"ms":604}
+{"zeit":"2026-11-20 07:02","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-20 07:02","befehl":"tap","args":["59"],"ms":628}
+{"zeit":"2026-11-20 07:02","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-20 07:02","befehl":"look","args":["--mehr"],"ms":173}
+{"zeit":"2026-11-20 07:02","befehl":"look","args":["--mehr"],"ms":170}
+{"zeit":"2026-11-20 07:02","befehl":"tap","args":["32"],"ms":625}
+{"zeit":"2026-11-20 07:02","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-20 07:02","befehl":"tap","args":["43"],"ms":614}
+{"zeit":"2026-11-20 07:02","befehl":"tap2","args":["1"],"ms":1052}
+{"zeit":"2026-11-20 07:02","befehl":"tap","args":["0"],"ms":616}
+{"zeit":"2026-11-20 07:02","api":"GET /api/day-numbers","status":200}
+{"zeit":"2026-11-20 07:02","befehl":"api","args":["GET","/api/day-numbers"],"ms":67}
+{"zeit":"2026-11-20 07:02","befehl":"open","args":["/planung"],"ms":1808}
+{"zeit":"2026-11-20 07:02","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-20 07:03","befehl":"tap","args":["Weiter: Team"],"ms":787}
+{"zeit":"2026-11-20 07:03","befehl":"tap","args":["Weiter: Etagen"],"ms":657}
+{"zeit":"2026-11-20 07:03","befehl":"tap","args":["Weiter: Plan"],"ms":727}
+{"zeit":"2026-11-20 07:03","befehl":"look","args":["--mehr"],"ms":178}
+{"zeit":"2026-11-20 07:03","befehl":"tap","args":["Plan erstellen"],"ms":659}
+{"zeit":"2026-11-20 07:03","befehl":"tap","args":["Vorschlag bereit"],"ms":677}
+{"zeit":"2026-11-20 07:03","befehl":"look","args":["--mehr"],"ms":162}
+{"zeit":"2026-11-20 07:03","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-20 07:03","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-20 07:03","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/rooms5c.json"],"ms":67}
+{"zeit":"2026-11-20 07:03","befehl":"tap","args":["Liste je Zimmermädchen"],"ms":708}
+{"zeit":"2026-11-20 07:03","befehl":"look","args":["--mehr"],"ms":171}
+{"zeit":"2026-11-20 07:03","befehl":"look","args":["--mehr"],"ms":166}
+{"zeit":"2026-11-20 07:03","befehl":"tap","args":["25"],"ms":647}
+{"zeit":"2026-11-20 07:03","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-20 07:03","befehl":"tap","args":["77"],"ms":744}
+{"zeit":"2026-11-20 07:03","befehl":"look","args":["--mehr"],"ms":178}
+{"zeit":"2026-11-20 07:03","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-20 07:03","befehl":"tap","args":["75"],"ms":666}
+{"zeit":"2026-11-20 07:03","befehl":"look","args":["--mehr"],"ms":159}
+{"zeit":"2026-11-20 07:04","befehl":"tap","args":["1"],"ms":643}
+{"zeit":"2026-11-20 07:30","befehl":"open","args":["/planung"],"ms":1812}
+{"zeit":"2026-11-20 07:30","befehl":"look","args":["--mehr"],"ms":183}
+{"zeit":"2026-11-20 07:30","befehl":"tap","args":["Weiter: Team"],"ms":800}
+{"zeit":"2026-11-20 07:30","befehl":"tap","args":["Weiter: Etagen"],"ms":641}
+{"zeit":"2026-11-20 07:30","befehl":"tap","args":["Weiter: Plan"],"ms":709}
+{"zeit":"2026-11-20 07:30","befehl":"look","args":["--mehr"],"ms":177}
+{"zeit":"2026-11-20 07:30","befehl":"tap","args":["Plan erstellen"],"ms":654}
+{"zeit":"2026-11-20 07:30","befehl":"tap","args":["Liste je Zimmermädchen"],"ms":701}
+{"zeit":"2026-11-20 07:30","befehl":"look","args":["--mehr"],"ms":177}
+{"zeit":"2026-11-20 07:30","befehl":"look","args":["--mehr"],"ms":169}
+{"zeit":"2026-11-20 07:30","befehl":"tap","args":["25"],"ms":632}
+{"zeit":"2026-11-20 07:30","befehl":"look","args":["--mehr"],"ms":168}
+{"zeit":"2026-11-20 07:30","befehl":"tap","args":["77"],"ms":797}
+{"zeit":"2026-11-20 07:30","befehl":"look","args":["--mehr"],"ms":165}
+{"zeit":"2026-11-20 07:30","befehl":"tap","args":["75"],"ms":635}
+{"zeit":"2026-11-20 07:30","befehl":"tap2","args":["Jetzt bestätigen"],"ms":1587}
+{"zeit":"2026-11-20 07:30","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-20 07:30","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/rooms5d.json"],"ms":72}
+{"zeit":"2026-11-20 08:01","geraet":"geschlossen (Speicher)"}

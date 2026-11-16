@@ -1,0 +1,62 @@
+{"zeit":"2026-11-20 08:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:01","befehl":"open","args":["/"],"ms":2143}
+{"zeit":"2026-11-20 08:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:01","ereignis":{"t":"ton","d":{"kind":"urgent","played":true}}}
+{"zeit":"2026-11-20 08:01","befehl":"look","args":["--suche","322"],"ms":2223}
+{"zeit":"2026-11-20 08:01","befehl":"tap","args":["9"],"ms":714}
+{"zeit":"2026-11-20 08:01","befehl":"tap","args":["8"],"ms":630}
+{"zeit":"2026-11-20 08:01","befehl":"key","args":["Escape"],"ms":344}
+{"zeit":"2026-11-20 08:01","api":"GET /api/rooms/322","status":404}
+{"zeit":"2026-11-20 08:01","befehl":"api","args":["GET","/api/rooms/322"],"ms":102}
+{"zeit":"2026-11-20 08:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 08:01","ereignis":{"t":"popup","art":"notification","dringend":false,"text":"Zimmer geändert Zimmer 315 (Etage 3): neue Notiz. ✕"}}
+{"zeit":"2026-11-20 08:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:02","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/petra.json"],"ms":46}
+{"zeit":"2026-11-20 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9sjy002v09rwohx86rdi/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9sjy002v09rwohx86rdi/status","{\"status\":\"CLEAN\"}"],"ms":229}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9sho002o09rw4hxrg8ba/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9sho002o09rw4hxrg8ba/status","{\"status\":\"IN_PROGRESS\"}"],"ms":150}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9sho002o09rw4hxrg8ba/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9sho002o09rw4hxrg8ba/status","{\"status\":\"CLEAN\"}"],"ms":140}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9sj9002t09rwf1381wyo/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9sj9002t09rwf1381wyo/status","{\"status\":\"IN_PROGRESS\"}"],"ms":378}
+{"zeit":"2026-11-20 08:03","api":"POST /api/rooms/cmwgo9sj9002t09rwf1381wyo/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["POST","/api/rooms/cmwgo9sj9002t09rwf1381wyo/status","{\"status\":\"CLEAN\"}"],"ms":155}
+{"zeit":"2026-11-20 08:03","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:04","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 08:04","befehl":"api","args":["GET","/api/lists/housekeeper"],"ms":41}
+{"zeit":"2026-11-20 08:04","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:04","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-20 08:04","befehl":"api","args":["GET","/api/notifications"],"ms":39}
+{"zeit":"2026-11-20 08:04","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-20 08:04","befehl":"api","args":["GET","/api/notifications"],"ms":36}
+{"zeit":"2026-11-20 08:04","api":"GET /api/rooms?q=322","status":200}
+{"zeit":"2026-11-20 08:04","befehl":"api","args":["GET","/api/rooms?q=322"],"ms":124}
+{"zeit":"2026-11-20 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/petra.json"],"ms":52}
+{"zeit":"2026-11-20 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9slh003009rwbjxbmq4a/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9slh003009rwbjxbmq4a/status","{\"status\":\"IN_PROGRESS\"}"],"ms":217}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9slh003009rwbjxbmq4a/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9slh003009rwbjxbmq4a/status","{\"status\":\"CLEAN\"}"],"ms":157}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sri003k09rwujfilhmo/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sri003k09rwujfilhmo/status","{\"status\":\"IN_PROGRESS\"}"],"ms":239}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sri003k09rwujfilhmo/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sri003k09rwujfilhmo/status","{\"status\":\"CLEAN\"}"],"ms":169}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9ssq003o09rwzzuiuaps/status","status":200,"gesendet":{"status":"IN_PROGRESS"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9ssq003o09rwzzuiuaps/status","{\"status\":\"IN_PROGRESS\"}"],"ms":272}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9ssq003o09rwzzuiuaps/status","status":200,"gesendet":{"status":"CLEAN"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9ssq003o09rwzzuiuaps/status","{\"status\":\"CLEAN\"}"],"ms":164}
+{"zeit":"2026-11-20 13:00","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:01","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/notifications"],"ms":21}
+{"zeit":"2026-11-20 13:01","api":"GET /api/rooms?q=315","status":200}
+{"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/rooms?q=315"],"ms":36}
+{"zeit":"2026-11-20 13:01","api":"GET /api/rooms?q=219","status":200}
+{"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/rooms?q=219"],"ms":29}
+{"zeit":"2026-11-20 13:01","api":"GET /api/lists/housekeeper","status":200}
+{"zeit":"2026-11-20 13:01","befehl":"api","args":["GET","/api/lists/housekeeper","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/petra.json"],"ms":40}
+{"zeit":"2026-11-20 13:01","geraet":"geschlossen (Speicher)"}

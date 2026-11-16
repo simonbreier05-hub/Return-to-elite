@@ -67,3 +67,6 @@ Aufruf: `node scripts/simulation/ui.mjs <person> <befehl>`. Immer VOR jedem tap 
 - Zeit gespart: Reihenfolge der App, Pause am Zimmer in zwei Tipps (Pause, Fortsetzen).
 - Wunsch: Text "Bettwäsche + Handtücher wechseln" am Hemd. Wunsch: Altzimmer mit Art/Suite/Sollzeit anzeigen. Wunsch: Rush klar als "Rush" melden.
 - Angst: Vergessener Wäschewechsel wird trotzdem als erledigt gebucht; Zimmer ohne Rücksprache ergänzt (Last 5 -> 9).
+
+## Tag 5 08:00 (Ablösung-Info)
+- maria 9, petra 8, fatima 4 (alle 4 um 08:04 fertig → „Alles erledigt – danke!“, dann von sup1 5 Zimmer von lucia bekommen). Fleißarbeit per Hilfsskript: `api GET /api/lists/housekeeper --speichern <Datei>` → Ids → `POST /api/rooms/<id>/status {"status":"IN_PROGRESS"|"CLEAN"}`. „Meine Zeiten“ = Knopf unten (Nr. per `look --suche "Meine Zeiten"`), zeigt nur „zu wenig Daten“. 219 hat keine HK.

@@ -1,0 +1,80 @@
+{"zeit":"2026-11-20 06:22","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/notifications"],"ms":21}
+{"zeit":"2026-11-20 06:22","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-20 06:22","befehl":"api","args":["GET","/api/notifications","--speichern","C:/Users/AP10/AppData/Local/Temp/n.json"],"ms":51}
+{"zeit":"2026-11-20 08:01","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:01","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 08:01","befehl":"open","args":["/front-office"],"ms":2132}
+{"zeit":"2026-11-20 08:01","befehl":"look","args":["--suche","322"],"ms":162}
+{"zeit":"2026-11-20 08:01","api":"GET /api/rooms?q=322","status":200}
+{"zeit":"2026-11-20 08:01","befehl":"api","args":["GET","/api/rooms?q=322"],"ms":75}
+{"zeit":"2026-11-20 08:01","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-20 08:01","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/rooms.json"],"ms":92}
+{"zeit":"2026-11-20 08:01","befehl":"look","args":["--mehr"],"ms":175}
+{"zeit":"2026-11-20 08:01","befehl":"look","args":["--mehr"],"ms":181}
+{"zeit":"2026-11-20 08:01","befehl":"look","args":["--mehr"],"ms":172}
+{"zeit":"2026-11-20 08:01","befehl":"look","args":["--mehr"],"ms":179}
+{"zeit":"2026-11-20 08:02","befehl":"look","args":["--mehr"],"ms":167}
+{"zeit":"2026-11-20 08:02","befehl":"tap2","args":["48"],"ms":1205}
+{"zeit":"2026-11-20 08:02","befehl":"look","args":["--mehr"],"ms":164}
+{"zeit":"2026-11-20 08:02","api":"POST /api/rooms/cmwgo9rzi000v09rwr3sixqnv/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["POST","/api/rooms/cmwgo9rzi000v09rwr3sixqnv/checkout","{}"],"ms":281}
+{"zeit":"2026-11-20 08:02","api":"POST /api/rooms/cmwgo9rzr000w09rwajr5wj2g/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["POST","/api/rooms/cmwgo9rzr000w09rwajr5wj2g/checkout","{}"],"ms":270}
+{"zeit":"2026-11-20 08:02","api":"POST /api/rooms/cmwgo9s29001609rwhh7cu1bb/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["POST","/api/rooms/cmwgo9s29001609rwhh7cu1bb/checkout","{}"],"ms":735}
+{"zeit":"2026-11-20 08:02","api":"POST /api/rooms/cmwgo9s6e001l09rwr593wxu6/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["POST","/api/rooms/cmwgo9s6e001l09rwr593wxu6/checkout","{}"],"ms":301}
+{"zeit":"2026-11-20 08:02","api":"POST /api/rooms/cmwgo9sap002009rwnphbc544/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["POST","/api/rooms/cmwgo9sap002009rwnphbc544/checkout","{}"],"ms":343}
+{"zeit":"2026-11-20 08:02","api":"POST /api/rooms/cmwgo9sc5002509rw48xwm6bq/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["POST","/api/rooms/cmwgo9sc5002509rw48xwm6bq/checkout","{}"],"ms":277}
+{"zeit":"2026-11-20 08:02","api":"POST /api/rooms/cmwgo9sd0002809rwse6x47sz/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["POST","/api/rooms/cmwgo9sd0002809rwse6x47sz/checkout","{}"],"ms":663}
+{"zeit":"2026-11-20 08:02","befehl":"look","args":["--suche","102"],"ms":171}
+{"zeit":"2026-11-20 08:02","befehl":"tap","args":["38"],"ms":633}
+{"zeit":"2026-11-20 08:02","befehl":"tap","args":["4"],"ms":593}
+{"zeit":"2026-11-20 08:02","befehl":"tap2","args":["6"],"ms":4062}
+{"zeit":"2026-11-20 08:02","befehl":"inbox","args":[],"ms":1}
+{"zeit":"2026-11-20 08:02","befehl":"key","args":["Escape"],"ms":367}
+{"zeit":"2026-11-20 08:02","api":"POST /api/rooms/cmwgo9s9i001w09rwszra43by/notes","status":201,"gesendet":{"body":"Zimmerwechsel geplant: Gast aus 315 zieht heute nach 219 (Freigabe Supervisor)"}}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["POST","/api/rooms/cmwgo9s9i001w09rwszra43by/notes","{\"body\":\"Zimmerwechsel geplant: Gast aus 315 zieht heute nach 219 (Freigabe Supervisor)\"}"],"ms":47}
+{"zeit":"2026-11-20 08:02","api":"POST /api/rooms/cmwgo9sho002o09rw4hxrg8ba/notes","status":201,"gesendet":{"body":"Gast zieht heute nach 219 um (Zimmerwechsel angefragt)"}}
+{"zeit":"2026-11-20 08:02","befehl":"api","args":["POST","/api/rooms/cmwgo9sho002o09rw4hxrg8ba/notes","{\"body\":\"Gast zieht heute nach 219 um (Zimmerwechsel angefragt)\"}"],"ms":175}
+{"zeit":"2026-11-20 08:02","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 08:03","ereignis":{"t":"ton","d":{"kind":"normal","played":true}}}
+{"zeit":"2026-11-20 08:03","befehl":"open","args":["/chat"],"ms":2112}
+{"zeit":"2026-11-20 08:03","befehl":"look","args":[],"ms":163}
+{"zeit":"2026-11-20 08:03","befehl":"tap","args":["1"],"ms":691}
+{"zeit":"2026-11-20 08:03","befehl":"look","args":[],"ms":165}
+{"zeit":"2026-11-20 08:03","befehl":"tap","args":["12"],"ms":637}
+{"zeit":"2026-11-20 08:03","befehl":"look","args":[],"ms":271}
+{"zeit":"2026-11-20 08:03","befehl":"look","args":[],"ms":172}
+{"zeit":"2026-11-20 08:03","befehl":"fill","args":["16","Bitte Zimmerwechsel 315 nach 219 freigeben (Gast zieht heute um). Notiz an beiden Zimmern."],"ms":277}
+{"zeit":"2026-11-20 08:03","befehl":"tap","args":["17"],"ms":630}
+{"zeit":"2026-11-20 08:03","api":"GET /api/notifications","status":200}
+{"zeit":"2026-11-20 08:03","befehl":"api","args":["GET","/api/notifications"],"ms":36}
+{"zeit":"2026-11-20 08:03","geraet":"geschlossen (Speicher)"}
+{"zeit":"2026-11-20 13:00","api":"GET /api/rooms","status":200}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["GET","/api/rooms","--speichern","C:/Users/AP10/AppData/Local/Temp/claude/d7630cd5ea3990e7/664569d7-2c47-409f-b767-b188efc560c7/scratchpad/rooms2.json"],"ms":58}
+{"zeit":"2026-11-20 13:00","api":"PATCH /api/rooms/cmwgo9t0p004d09rwmtmiel00/late-checkout","status":200,"gesendet":{"time":"13:00"}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["PATCH","/api/rooms/cmwgo9t0p004d09rwmtmiel00/late-checkout","{\"time\":\"13:00\"}"],"ms":183}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sf0002f09rwgi2q5q57/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sf0002f09rwgi2q5q57/checkout","{}"],"ms":281}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sh1002m09rwro8btwtb/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sh1002m09rwro8btwtb/checkout","{}"],"ms":280}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9soo003b09rw2sflmeph/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9soo003b09rw2sflmeph/checkout","{}"],"ms":277}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sq9003g09rwlgqoykl6/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sq9003g09rwlgqoykl6/checkout","{}"],"ms":298}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sqw003i09rwjud8yo34/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sqw003i09rwjud8yo34/checkout","{}"],"ms":281}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9srt003l09rw0hybm4wb/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9srt003l09rw0hybm4wb/checkout","{}"],"ms":294}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9sys004709rwcng8n70x/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9sys004709rwcng8n70x/checkout","{}"],"ms":271}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9szr004a09rwdbzfw5vf/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9szr004a09rwdbzfw5vf/checkout","{}"],"ms":349}
+{"zeit":"2026-11-20 13:00","api":"POST /api/rooms/cmwgo9t0p004d09rwmtmiel00/checkout","status":200,"gesendet":{}}
+{"zeit":"2026-11-20 13:00","befehl":"api","args":["POST","/api/rooms/cmwgo9t0p004d09rwmtmiel00/checkout","{}"],"ms":278}
+{"zeit":"2026-11-20 13:00","geraet":"geschlossen (Speicher)"}

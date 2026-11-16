@@ -34,3 +34,17 @@
 - Uebergabe (/supervisor/handover, englisch) steht heute frueh noch auf Stand gestern: 106/143 freigegeben (74 %), 26 nicht begonnen, 3 in Arbeit, 8 warten auf Pruefung, ETA-Risiko 524/218/401 - ohne Hinweis "Stand von gestern 16:30". Die Zahlen sind richtig, aber erst NACH dem Tag lesbar; wer am 18.11. ab 07:30 nicht hinsah, erfuhr nichts.
 - Antwort: Nein - der DM haette von der App nicht rechtzeitig erfahren, dass der Tag kippt. Es fehlt eine DM-Warnung "Fortschritt liegt hinter Plan" (z. B. 10:00 weniger als 30 % fertig bei 85 Zimmern/4 Kraeften) und "Krankmeldung/Personal reicht nicht" als Meldung an den DM.
 - Wunsch: Tagesfortschritt-Kachel mit Soll/Ist je Stunde im DM-Haus und eine kritische Meldung, sobald Ist < Soll um mehr als 2 Stunden Arbeit; Uebergabe nach 16:30 mit "offene Zimmer fuer morgen" (26 DIRTY) in deutscher App-Sprache.
+
+## Feedback Tag 4 (nachgetragen Tag 5, 06:20)
+- Ruhiger Tag: Vorschlag war gut auf 8 Kraefte verteilt, 3 Handzuteilungen blieben nach dem Bestaetigen (vor 08:00) erhalten - damit arbeite ich gern.
+- Groesster Aerger: morgens standen 26 nie gereinigte Zimmer (gestrige Abreisen) als "sauber" (INSPECTED) auf dem Board, ohne Warnung; im Plan (70 Zimmer) tauchen sie nicht auf, und in den Tageszahlen fehlen sie ebenfalls.
+- Zeitschaetzung im Bestaetigungsdialog (Maria 12:24 h bei 11 Zimmern, OVER_SHIFT x6, zugleich "Mehr Kraefte als noetig") widerspricht sich; schwer nachvollziehbar.
+- Angst: ein Gast wurde versehentlich ausgecheckt - es gibt kein Rueckgaengig; im Hotel waere das ein Fehler mit Folgen (Zimmer neu vergeben, Gast steht ohne Zimmer da).
+- Wunsch: Warnung "N Zimmer seit gestern nicht gereinigt" beim Morgen-Import + eigene Kachel in den Tageszahlen; "Auschecken rueckgaengig" fuer FO/Supervisor mit Protokoll.
+- Heute frueh (Uebergabe, englisch): Stand 06:20 = 70 von 143 freigegeben (49 %), 19 warten auf Pruefung, 3 OOO (322, 334, 426) - das ist Stand von gestern Abend ohne Hinweis darauf; heute noch keine Listen eingelesen.
+
+## Feedback Tag 5 (Morgen)
+- Auf 322 (Anreise 18:25, ausser Betrieb) und 426 (Bleiber, nicht im Service) hat mich die App nirgends hingewiesen; im Vorschlag fehlten beide, 0 Hinweise. Nur durch Zahlenvergleich (57 statt 58) gemerkt - hier fehlt eine DM-Warnung "Zimmer mit Gast ist gesperrt".
+- Fehl-Uploads: Erkennen und Sperren klappt, aber "Zeile ohne zwei Datumswerte" (x48) und "Pflichtspalte room" sagen nicht, welche Spalte fehlt. Vortag-Arrivals liessen sich uebernehmen und verloren danach die Kennzeichnung "Veraltet".
+- Wieder in Betrieb setzen geht nur versteckt (Service-Uebersicht -> Zimmer -> "Auf Unrein setzen"), nicht in der Zimmersuche. Beim erneuten Oeffnen von /planung geht der Entwurf samt Handzuteilung verloren (Plan erstellen = neu) - ich musste 229 -> Maria wiederholen.
+- Bestaetigt 07:30 (vor 08:00); 229 Maria, 322 Petra, 426 Aylin blieben erhalten. Dialog weiter widerspruechlich (6 Kraefte "nicht vor Schichtende fertig" bei 8-9 Zimmern, zugleich "mehr Kraefte als noetig").

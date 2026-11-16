@@ -74,3 +74,16 @@
 - Ausflug 226 in 5 Feldern erfasst (13:30-17:30); weiter kein Bearbeiten/Löschen, Konflikt mit "Reinigung ab 13" nicht sichtbar.
 - Wunsch: Hinweis ans HK "Gast außer Haus bis 17:30"; Ausflug änderbar.
 - Angst: falscher Ausflug nicht korrigierbar.
+- Tag 5: Abreisen-Block: erste Zeile = erstes Zimmer (102), Nr. aus `look --mehr`; Raum-ID gegen /api/rooms prüfen. Rush: Anreise antippen > Nr. 4 „Jetzt benötigt“ > tap2 Nr. 6 „Speichern“. Chat Supervisor: /chat, Datenschutzfenster „Verstanden“ (Nr. 1), Person, Textfeld Nr. 16, Senden Nr. 17.
+
+## Gesamt-Feedback Woche - FO (Felix Ott)
+- Note 4: Rush, Late C/O und Anreise-Liste sind schnell, aber der Tagesbetrieb hängt an Umwegen.
+- Wünsche: (1) Mehrfachauswahl „Ausgecheckt“ mit Rückfrage, plus Check-out rückgängig; (2) echte Zimmerwechsel-Funktion mit Freigabe (heute nur Notiz+Chat, der Gast bleibt im alten Zimmer, 219 ohne Aufenthalt); (3) Warnung Late C/O vs. Anreise und Frühabreiser/Sperrgrund (322, 424, 517) im FO-Fenster.
+- Angst: VIP in ein belegtes/ungeprüftes Zimmer einchecken; Fehl-Check-out (z. B. 301 war „geprüft“, ließ sich ohne Rückfrage auschecken).
+- Gut: Anreise-Liste mit Uhrzeit/VIP, Rush in 3 Tipps, „Zimmer noch nicht freigegeben“ sperrt das Einchecken.
+
+## Gesamt-Feedback Woche - Concierge (Claire Dubois)
+- Note 3: Ausflug in 5 Feldern erfasst, schnell.
+- Wünsche: (1) Ausflug bearbeiten/löschen; (2) Hinweis ans Housekeeping „Gast außer Haus bis 18:00“; (3) Reinigungsstand in der Ausflugszeile.
+- Angst: falscher Ausflug nicht korrigierbar; Konflikt „Reinigung ab 13“ vs. Ausflug unsichtbar.
+- Gut: Phasen (geplant/außer Haus), kaum Gastdaten sichtbar, Rechtegrenzen greifen (403).

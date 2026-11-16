@@ -56,3 +56,6 @@
 - Zeit gespart: Zwei-Tipp-Fertig, Pause am laufenden Zimmer (Grund "Pause"), DND-Hinweis 12:30 mit klarem Text.
 - Wunsch: Pause mit Dauer/Endzeit. Wunsch: Altzimmer mit Art und Credits. Wunsch: Korrekturmeldung bei falschem Check-out.
 - Angst: Zimmer vor Gastabreise betreten; Level-1 mit 3 Junior Suiten ohne Warnung.
+
+## Tag 5 08:00 (Ablösung-Info)
+- aylin 8 (318 Service Now zuerst), lucia 9 → um 08:04 nahm sup1 ihr 7 Zimmer ab (nur 135/217 bleiben, fertig), grace 8 (Englisch, „Start cleaning“; 122 DND, 102 Turn/Rush 10:00). Listen per `api GET /api/lists/housekeeper`.

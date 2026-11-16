@@ -94,3 +94,16 @@
 - Wunsch: Morgen-Check „Zimmer ‚Geprüft‘ ohne Reinigung seit gestern“ als Warnkachel mit Sammelknopf „alle auf Unrein + zuteilen“.
 - Wunsch: nachträgliche Zimmer in Tageszahlen/Supervisor-Liste aufnehmen (Zähler „x von 26“); Wäsche-Symbol in Warteschlange; Foto im Mangel-Fenster; „Check-out zurücknehmen“; Gästeanfragen „alte schließen“.
 - Angst: Gast zieht in ein Zimmer, das nie gereinigt wurde; stille Fehler ohne Zähler; Ein-Tipp-Krankmeldung.
+## Tag 5, 08:00
+- Zimmerwechsel (B5): es gibt KEINE Freigabe-Funktion. Behelf: FO-Trace an 315 sehen (/supervisor/service -> Alle aufklappen -> 315), Notiz an 315 und 219 (Grundriss -> Zimmer suchen -> Zimmer antippen -> Notizfeld -> Senden, 5 Schritte je Zimmer). 219 steht schon INSPECTED/leer.
+- Außer Betrieb: Grundriss-Fenster zeigt Grund nur als Technik-Notiz + "bis TT.MM.JJ" (Standarddatum +7 Tage). Zählung "nicht gereinigt" bleibt 0.
+- Krankmeldung: Chip im Grundriss (1 Tipp), Zimmer bleiben bei der Kranken; Verteilen per `api POST /api/rooms/bulk-assign {roomIds,attendantId}` (Ids aus /api/rooms, attendants[].id). Abnahmen: Ids der CLEAN-Zimmer aus /api/lists/supervisor (housekeepers[].rooms[]) -> api POST /rooms/<id>/status INSPECTED.
+- Zimmer suchen im Grundriss: `open /floor-plan`, tap 12, fill 13 <Nr>, Treffer-Nr per look --suche; nach Escape neu `open`, sonst öffnet sich das Benachrichtigungs-Panel.
+## Gesamt-Feedback Woche
+- Note 3 (befriedigend): Tagesgeschäft (Zuteilen, Abnehmen, Chat) trägt, Ausnahmen nicht.
+- Würde ich gern damit arbeiten? Ja, wenn die Ausnahmen abgebildet sind; heute noch mit api-Krücken für Sammelaktionen.
+- Wunsch 1: Zimmerwechsel mit Freigabe (Zielzimmer wählen, Quelle -> Abreise-Reinigung, Ziel belegt, Meldung an FO/HK).
+- Wunsch 2: Engpass-/Überlast-Hochrechnung (Bedarf vs. Kapazität) und Krankmeldung mit Rückfrage + Verteilvorschlag mit Zielzahl.
+- Wunsch 3: Foto, Grund und echte Dauer bei Mängeln/Außer Betrieb sichtbar; Warteschlange nach ETA/VIP sortiert; Art ändern/Check-out zurück für Bleiber.
+- Angst: Ein-Tipp-Krankmeldung/Ablehnen ohne Rückfrage, nie gereinigte Zimmer als "Geprüft", belegtes Zimmer freigegeben/Gast im Zimmer.
+- Gut: Mehrfachzuteilung, Direktknöpfe "Prüfen & freigeben", Schnellwahl bei Nacharbeit, Chat mit Gelesen-Zahl, Notizen/Traces je Zimmer.
