@@ -19,3 +19,7 @@ uploads/*
 # misc
 .DS_Store
 coverage/
+
+# Simulation v3 (Zugänge lokal, Backups nie committen)
+.env.simulation
+backups/
