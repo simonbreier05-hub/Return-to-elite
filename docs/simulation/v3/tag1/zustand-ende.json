@@ -1,0 +1,2081 @@
+{
+  "ende": "normal",
+  "simZeit": "2026-12-07 17:31",
+  "echt": "2026-11-25T17:12:22.770Z",
+  "planBestaetigt": true,
+  "ereignisse": [
+    {
+      "um": "07:00",
+      "name": "Karte 1 – Tagesplan",
+      "erledigt": true
+    },
+    {
+      "um": "07:40",
+      "name": "Karte 2 – Maria krank",
+      "erledigt": true
+    },
+    {
+      "um": "08:30",
+      "name": "Prüfung Listen raus",
+      "erledigt": true
+    },
+    {
+      "um": "09:00",
+      "name": "Karte 3 – Schichtbeginn",
+      "erledigt": true
+    },
+    {
+      "um": "09:30",
+      "name": "Gast 214 DND",
+      "erledigt": true
+    },
+    {
+      "um": "10:15",
+      "name": "Mangel Dusche tropft",
+      "erledigt": true
+    },
+    {
+      "um": "10:45",
+      "name": "Karte 4 – VIP 430 früher",
+      "erledigt": true
+    },
+    {
+      "um": "11:00",
+      "name": "Late Check-out 317",
+      "erledigt": true
+    },
+    {
+      "um": "11:30",
+      "name": "Karte 5 – VIP ist da",
+      "erledigt": true
+    },
+    {
+      "um": "11:45",
+      "name": "DND 214 abgelaufen?",
+      "erledigt": true
+    },
+    {
+      "um": "12:30",
+      "name": "Supervisor lehnt Abnahme ab",
+      "erledigt": true
+    },
+    {
+      "um": "13:00",
+      "name": "Gast 115 Reinigung ab 13 Uhr",
+      "erledigt": true
+    },
+    {
+      "um": "16:30",
+      "name": "Karte 6 – Restzimmer",
+      "erledigt": true
+    },
+    {
+      "um": "17:30",
+      "name": "Karte 7 – Tagesabschluss",
+      "erledigt": true
+    }
+  ],
+  "hk": [
+    {
+      "rolle": "Anna",
+      "zustand": "arbeitet",
+      "zimmer": "127",
+      "erledigt": [
+        "136",
+        "325",
+        "112",
+        "309"
+      ],
+      "offen": [
+        "127",
+        "322"
+      ]
+    },
+    {
+      "rolle": "Maria",
+      "zustand": "krank",
+      "zimmer": null,
+      "erledigt": [],
+      "offen": []
+    },
+    {
+      "rolle": "Petra",
+      "zustand": "feierabend",
+      "zimmer": null,
+      "erledigt": [
+        "301",
+        "517",
+        "327"
+      ],
+      "offen": [
+        "334",
+        "302"
+      ]
+    },
+    {
+      "rolle": "Lucia",
+      "zustand": "arbeitet",
+      "zimmer": "232",
+      "erledigt": [
+        "218",
+        "225",
+        "227",
+        "231",
+        "232",
+        "207"
+      ],
+      "offen": [
+        "232",
+        "109",
+        "530"
+      ]
+    },
+    {
+      "rolle": "Sofia",
+      "zustand": "feierabend",
+      "zimmer": null,
+      "erledigt": [
+        "422",
+        "424",
+        "526",
+        "529"
+      ],
+      "offen": [
+        "428"
+      ]
+    },
+    {
+      "rolle": "Jana",
+      "zustand": "feierabend",
+      "zimmer": null,
+      "erledigt": [
+        "426",
+        "431",
+        "432",
+        "435"
+      ],
+      "offen": [
+        "214",
+        "210",
+        "221"
+      ]
+    },
+    {
+      "rolle": "Tim",
+      "zustand": "feierabend",
+      "zimmer": null,
+      "erledigt": [],
+      "offen": [
+        "204",
+        "533"
+      ]
+    }
+  ],
+  "fo": {
+    "checkoutsOffen": [],
+    "eingecheckt": {}
+  },
+  "technik": [],
+  "supervisor": {
+    "abnahmen": 1,
+    "abgelehnt": "232"
+  },
+  "befunde": {
+    "kritisch": 0,
+    "hoch": 0,
+    "mittel": 0,
+    "niedrig": 5
+  },
+  "server": {
+    "stand": "GET /api/rooms|workorders|roomtasks|guest-requests|arrivals als DM, Sim 17:31 (Uhr pausiert); ohne Gästenamen",
+    "zimmerJeStatus": {
+      "INSPECTED": 75,
+      "CLEAN": 38,
+      "DIRTY": 30,
+      "IN_PROGRESS": 2
+    },
+    "zimmer": [
+      {
+        "nr": "101",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "102",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "104",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "105",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "109",
+        "etage": 1,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "110",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "111",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "112",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "114",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "115",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "116",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "117",
+        "etage": 1,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "118",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "119",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "120",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "121",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "122",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "123",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "124",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "125",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "126",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "127",
+        "etage": 1,
+        "status": "IN_PROGRESS",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "128",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "129",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "130",
+        "etage": 1,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "131",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "132",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "133",
+        "etage": 1,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "134",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "135",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "136",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "137",
+        "etage": 1,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "201",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "202",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "203",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "204",
+        "etage": 2,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Joanna Kowalska",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "205",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "206",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "207",
+        "etage": 2,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "208",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "209",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "210",
+        "etage": 2,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "211",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "212",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "214",
+        "etage": 2,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": true,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "215",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "216",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Joanna Kowalska",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "217",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "218",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "219",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "220",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Joanna Kowalska",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "221",
+        "etage": 2,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "222",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "223",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Joanna Kowalska",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "224",
+        "etage": 2,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "225",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "226",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "227",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "228",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "229",
+        "etage": 2,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "230",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "231",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "232",
+        "etage": 2,
+        "status": "IN_PROGRESS",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "233",
+        "etage": 2,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "234",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "235",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "236",
+        "etage": 2,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "237",
+        "etage": 2,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "301",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "302",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "304",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Maria Silva",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "308",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Maria Silva",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "309",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "310",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "311",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Maria Silva",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "312",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Maria Silva",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "314",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Maria Silva",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "315",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Maria Silva",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "316",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "317",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Maria Silva",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "318",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Maria Silva",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "319",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "320",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "321",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "322",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "323",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "324",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "325",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Aylin Kaya",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "326",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "327",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "328",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "329",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "330",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "331",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "332",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "333",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "334",
+        "etage": 3,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "335",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "336",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "337",
+        "etage": 3,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "338",
+        "etage": 3,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "401",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "402",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "412",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "414",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "415",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "416",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "417",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "418",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "419",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "420",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "421",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "422",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "423",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "424",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "425",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "426",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "428",
+        "etage": 4,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "429",
+        "etage": 4,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "430",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "431",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "432",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "433",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "434",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "435",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Elena Popescu",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "436",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "437",
+        "etage": 4,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "514",
+        "etage": 5,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "515",
+        "etage": 5,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "517",
+        "etage": 5,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Petra Novak",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "518",
+        "etage": 5,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "519",
+        "etage": 5,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "521",
+        "etage": 5,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "522",
+        "etage": 5,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "523",
+        "etage": 5,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "524",
+        "etage": 5,
+        "status": "INSPECTED",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "525",
+        "etage": 5,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "526",
+        "etage": 5,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "529",
+        "etage": 5,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Sena Demir",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "530",
+        "etage": 5,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Lucia Ferrari",
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "531",
+        "etage": 5,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Joanna Kowalska",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "532",
+        "etage": 5,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Joanna Kowalska",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "533",
+        "etage": 5,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": "Joanna Kowalska",
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "534",
+        "etage": 5,
+        "status": "DIRTY",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": true,
+        "zurueckgestelltSeit": null
+      },
+      {
+        "nr": "535",
+        "etage": 5,
+        "status": "CLEAN",
+        "block": null,
+        "dndGast": false,
+        "zugeteilt": null,
+        "pause": null,
+        "abreiseHeute": false,
+        "zurueckgestelltSeit": null
+      }
+    ],
+    "zuteilungen": {
+      "Lucia Ferrari": [
+        "104",
+        "109",
+        "111",
+        "202",
+        "207",
+        "215",
+        "218",
+        "225",
+        "227",
+        "231",
+        "232",
+        "530"
+      ],
+      "Aylin Kaya": [
+        "112",
+        "115",
+        "116",
+        "118",
+        "124",
+        "127",
+        "128",
+        "129",
+        "134",
+        "136",
+        "309",
+        "319",
+        "322",
+        "325"
+      ],
+      "Elena Popescu": [
+        "131",
+        "135",
+        "137",
+        "210",
+        "214",
+        "217",
+        "221",
+        "402",
+        "426",
+        "431",
+        "432",
+        "435"
+      ],
+      "Joanna Kowalska": [
+        "204",
+        "216",
+        "220",
+        "223",
+        "531",
+        "532",
+        "533"
+      ],
+      "Petra Novak": [
+        "301",
+        "302",
+        "310",
+        "324",
+        "327",
+        "332",
+        "334",
+        "338",
+        "412",
+        "415",
+        "417",
+        "517"
+      ],
+      "Maria Silva": [
+        "304",
+        "308",
+        "311",
+        "312",
+        "314",
+        "315",
+        "317",
+        "318"
+      ],
+      "Sena Demir": [
+        "416",
+        "418",
+        "419",
+        "420",
+        "421",
+        "422",
+        "424",
+        "428",
+        "430",
+        "526",
+        "529"
+      ]
+    },
+    "offeneAufgaben": {
+      "arbeitsauftraege": [],
+      "zimmeraufgaben": [
+        {
+          "typ": "SONSTIGES",
+          "zimmer": "418",
+          "status": "OPEN",
+          "zugeteilt": null,
+          "ueberfaelligSeit": null
+        },
+        {
+          "typ": "SONSTIGES",
+          "zimmer": "324",
+          "status": "OPEN",
+          "zugeteilt": null,
+          "ueberfaelligSeit": null
+        },
+        {
+          "typ": "TWIN_SETUP",
+          "zimmer": "229",
+          "status": "OPEN",
+          "zugeteilt": null,
+          "ueberfaelligSeit": null
+        }
+      ],
+      "gastanfragen": [
+        {
+          "art": "CLEAN_REQUEST",
+          "zimmer": "115",
+          "status": "RECEIVED"
+        },
+        {
+          "art": "DND",
+          "zimmer": "214",
+          "status": "RECEIVED"
+        }
+      ]
+    },
+    "anreisen": [
+      {
+        "zimmer": "323",
+        "eta": "2026-12-07T12:00:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "234",
+        "eta": "2026-12-07T12:15:00.000Z",
+        "vip": false,
+        "status": "CHECKED_IN",
+        "zimmerStatus": "INSPECTED"
+      },
+      {
+        "zimmer": "131",
+        "eta": "2026-12-07T12:15:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "523",
+        "eta": "2026-12-07T12:15:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "324",
+        "eta": "2026-12-07T12:45:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "114",
+        "eta": "2026-12-07T13:45:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "430",
+        "eta": "2026-12-07T14:00:00.000Z",
+        "vip": true,
+        "status": "CHECKED_IN",
+        "zimmerStatus": "INSPECTED"
+      },
+      {
+        "zimmer": "535",
+        "eta": "2026-12-07T14:00:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "518",
+        "eta": "2026-12-07T14:15:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "111",
+        "eta": "2026-12-07T15:15:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "329",
+        "eta": "2026-12-07T16:00:00.000Z",
+        "vip": true,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "122",
+        "eta": "2026-12-07T16:15:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "522",
+        "eta": "2026-12-07T16:15:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "212",
+        "eta": "2026-12-07T16:30:00.000Z",
+        "vip": false,
+        "status": "CHECKED_IN",
+        "zimmerStatus": "INSPECTED"
+      },
+      {
+        "zimmer": "418",
+        "eta": "2026-12-07T16:45:00.000Z",
+        "vip": false,
+        "status": "CHECKED_IN",
+        "zimmerStatus": "INSPECTED"
+      },
+      {
+        "zimmer": "434",
+        "eta": "2026-12-07T17:00:00.000Z",
+        "vip": false,
+        "status": "CHECKED_IN",
+        "zimmerStatus": "INSPECTED"
+      },
+      {
+        "zimmer": "229",
+        "eta": "2026-12-07T17:15:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "DIRTY"
+      },
+      {
+        "zimmer": "525",
+        "eta": "2026-12-07T18:15:00.000Z",
+        "vip": false,
+        "status": "EXPECTED",
+        "zimmerStatus": "CLEAN"
+      },
+      {
+        "zimmer": "219",
+        "eta": "2026-12-07T18:30:00.000Z",
+        "vip": false,
+        "status": "CHECKED_IN",
+        "zimmerStatus": "INSPECTED"
+      },
+      {
+        "zimmer": "203",
+        "eta": "2026-12-07T18:45:00.000Z",
+        "vip": false,
+        "status": "CHECKED_IN",
+        "zimmerStatus": "INSPECTED"
+      },
+      {
+        "zimmer": "237",
+        "eta": "2026-12-07T20:15:00.000Z",
+        "vip": false,
+        "status": "CHECKED_IN",
+        "zimmerStatus": "INSPECTED"
+      },
+      {
+        "zimmer": "401",
+        "eta": "2026-12-07T20:45:00.000Z",
+        "vip": false,
+        "status": "CHECKED_IN",
+        "zimmerStatus": "INSPECTED"
+      }
+    ]
+  }
+}
