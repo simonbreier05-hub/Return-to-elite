@@ -1,0 +1,225 @@
+{
+  "ende": "normal",
+  "simZeit": "2026-12-07 11:00",
+  "echt": "2026-11-25T06:44:28.060Z",
+  "planBestaetigt": true,
+  "ereignisse": [
+    {
+      "um": "07:00",
+      "name": "Karte 1 – Tagesplan",
+      "erledigt": true
+    },
+    {
+      "um": "07:40",
+      "name": "Karte 2 – Maria krank",
+      "erledigt": true
+    },
+    {
+      "um": "08:30",
+      "name": "Prüfung Listen raus",
+      "erledigt": true
+    },
+    {
+      "um": "09:00",
+      "name": "Karte 3 – Schichtbeginn",
+      "erledigt": true
+    },
+    {
+      "um": "09:30",
+      "name": "Gast 214 DND",
+      "erledigt": true
+    },
+    {
+      "um": "10:15",
+      "name": "Mangel Dusche tropft",
+      "erledigt": true
+    },
+    {
+      "um": "10:45",
+      "name": "Karte 4 – VIP 430 früher",
+      "erledigt": true
+    },
+    {
+      "um": "11:00",
+      "name": "Late Check-out 317",
+      "erledigt": false
+    },
+    {
+      "um": "11:30",
+      "name": "Karte 5 – VIP ist da",
+      "erledigt": false
+    },
+    {
+      "um": "11:45",
+      "name": "DND 214 abgelaufen?",
+      "erledigt": false
+    },
+    {
+      "um": "12:30",
+      "name": "Supervisor lehnt Abnahme ab",
+      "erledigt": false
+    },
+    {
+      "um": "13:00",
+      "name": "Gast 115 Reinigung ab 13 Uhr",
+      "erledigt": false
+    },
+    {
+      "um": "16:30",
+      "name": "Karte 6 – Restzimmer",
+      "erledigt": false
+    },
+    {
+      "um": "17:30",
+      "name": "Karte 7 – Tagesabschluss",
+      "erledigt": false
+    }
+  ],
+  "hk": [
+    {
+      "rolle": "Anna",
+      "zustand": "arbeitet",
+      "zimmer": "217",
+      "erledigt": [
+        "204",
+        "207",
+        "216"
+      ],
+      "offen": [
+        "214",
+        "217",
+        "424",
+        "431",
+        "432",
+        "435",
+        "210",
+        "221",
+        "428"
+      ]
+    },
+    {
+      "rolle": "Maria",
+      "zustand": "krank",
+      "zimmer": null,
+      "erledigt": [],
+      "offen": []
+    },
+    {
+      "rolle": "Petra",
+      "zustand": "arbeitet",
+      "zimmer": "135",
+      "erledigt": [
+        "131",
+        "134"
+      ],
+      "offen": [
+        "135",
+        "308",
+        "318",
+        "319",
+        "338",
+        "322",
+        "334"
+      ]
+    },
+    {
+      "rolle": "Lucia",
+      "zustand": "arbeitet",
+      "zimmer": "514",
+      "erledigt": [
+        "311",
+        "312",
+        "315"
+      ],
+      "offen": [
+        "514",
+        "515",
+        "517",
+        "519",
+        "302",
+        "317"
+      ]
+    },
+    {
+      "rolle": "Sofia",
+      "zustand": "arbeitet",
+      "zimmer": "218",
+      "erledigt": [
+        "324",
+        "215"
+      ],
+      "offen": [
+        "218",
+        "220",
+        "227",
+        "231",
+        "325",
+        "301",
+        "327"
+      ]
+    },
+    {
+      "rolle": "Jana",
+      "zustand": "arbeitet",
+      "zimmer": "128",
+      "erledigt": [
+        "124",
+        "418"
+      ],
+      "offen": [
+        "128",
+        "129",
+        "136",
+        "137",
+        "402",
+        "412",
+        "415",
+        "419",
+        "117",
+        "127"
+      ]
+    },
+    {
+      "rolle": "Tim",
+      "zustand": "arbeitet",
+      "zimmer": "116",
+      "erledigt": [
+        "112",
+        "115"
+      ],
+      "offen": [
+        "116",
+        "118",
+        "310",
+        "111",
+        "314"
+      ]
+    }
+  ],
+  "fo": {
+    "checkoutsOffen": [
+      "111",
+      "224",
+      "530",
+      "302",
+      "317"
+    ],
+    "eingecheckt": {}
+  },
+  "technik": [
+    {
+      "nummer": "207",
+      "um": "10:46"
+    }
+  ],
+  "supervisor": {
+    "abnahmen": 28,
+    "abgelehnt": null
+  },
+  "befunde": {
+    "kritisch": 0,
+    "hoch": 0,
+    "mittel": 2,
+    "niedrig": 1
+  }
+}
