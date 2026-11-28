@@ -10,6 +10,7 @@ prisma/*.db-journal
 # env
 .env
 .env.local
+.env.simulation
 
 # uploads (S3 mock) — kept outside public/ so they can only be reached
 # through the gated route (src/app/api/uploads), never as a static file.
