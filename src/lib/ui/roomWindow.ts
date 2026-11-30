@@ -16,19 +16,21 @@ export function roomWindowStatus(r: { status: RoomStatus; blockReason?: string |
   return hkRowStatus({ status: r.status, paused: r.paused, dnd: r.guestDnd || r.blockReason === "DND" });
 }
 
-export const ROOM_FLAGS = ["occupied", "checkout", "defect"] as const;
+export const ROOM_FLAGS = ["orphaned", "occupied", "checkout", "defect"] as const;
 export type RoomFlag = (typeof ROOM_FLAGS)[number];
 
 /** Kennzeichen im Kopf: immer Symbol + Text (nie nur Farbe). */
 export const ROOM_FLAG_UI: Record<RoomFlag, { icon: IconName; tone: Tone; labelKey: TKey }> = {
+  orphaned: { icon: "triangle-alert", tone: "danger", labelKey: "orphaned.label" },
   occupied: { icon: "user", tone: "info", labelKey: "roomFlags.occupied" },
   checkout: { icon: "log-out", tone: "accent", labelKey: "roomFlags.checkoutToday" },
   defect: { icon: "wrench", tone: "danger", labelKey: "ui.marker.defect" },
 };
 
 /** Kennzeichen in fester Reihenfolge; „Mangel“ nur, wenn der Status ihn nicht schon zeigt. */
-export function roomWindowFlags(r: { occupancy?: string | null; isCheckoutToday: boolean; defects: number; shown: UiStatus }): RoomFlag[] {
+export function roomWindowFlags(r: { occupancy?: string | null; isCheckoutToday: boolean; defects: number; shown: UiStatus; orphaned?: boolean }): RoomFlag[] {
   const out: RoomFlag[] = [];
+  if (r.orphaned) out.push("orphaned"); // F10: Kraft krank/Schichtende, Zimmer offen — Supervisor muss umverteilen
   if (r.occupancy === "OCCUPIED") out.push("occupied");
   if (r.isCheckoutToday) out.push("checkout");
   if (r.defects > 0 && r.shown !== "defect") out.push("defect");

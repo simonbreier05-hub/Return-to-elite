@@ -6,7 +6,7 @@
  * sobald Opera/der Tagesplan sie liefert, hier als weiteres Label ergänzen.
  */
 export type MainLabel = "CARRYOVER" | "TURN" | "DEPARTURE" | "EXTRA" | "STAYOVER" | "ARRIVAL" | "NONE";
-export type Marker = "VIP" | "DND" | "LAUNDRY" | "DEFECT" | "GUEST_WISH" | "HINT";
+export type Marker = "ORPHANED" | "VIP" | "DND" | "LAUNDRY" | "DEFECT" | "GUEST_WISH" | "HINT";
 export type SortMode = "suggested" | "route" | "kind";
 
 export interface LabelInput {
@@ -21,6 +21,8 @@ export interface LabelInput {
   defects?: number;
   wish?: string | null;
   hints?: { id: string; body: string }[];
+  /** F10: Kraft krank/abgemeldet oder nach ihrem Schichtende, Zimmer noch offen (nur Supervisor/DM-Listen). */
+  orphaned?: boolean | string | null;
   routeOrder?: number | null;
   number: string;
 }
@@ -32,6 +34,7 @@ export function mainLabel(kind: LabelInput["kind"]): MainLabel {
 /** Zusatzmarker in fester Reihenfolge (wichtigstes zuerst). */
 export function markers(r: LabelInput): Marker[] {
   const out: Marker[] = [];
+  if (r.orphaned) out.push("ORPHANED"); // SICK/SHIFT_END
   if (r.vip) out.push("VIP");
   if (r.dnd) out.push("DND");
   if (r.laundry) out.push("LAUNDRY");

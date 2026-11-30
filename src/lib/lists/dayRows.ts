@@ -1,4 +1,5 @@
 import { now as clockNow } from "@/lib/clock";
+import { orphanedMap, type OrphanReason } from "@/lib/rooms/orphaned";
 import { prisma } from "@/lib/db";
 import { latestPlanDate } from "@/lib/dayplan/latest";
 import { getRoomTypeCredits, getSettings } from "@/lib/settings";
@@ -52,6 +53,8 @@ export interface RoomRow {
   defects: number;
   /** Offener Gästewunsch (CLEAN_REQUEST | CONTACT) — nur mit `extra`, sonst null. */
   wish: string | null;
+  /** F10: verwaist (Kraft krank/abgemeldet oder nach Schichtende, Zimmer offen) — nur mit `extra`, sonst null. */
+  orphaned: OrphanReason | null;
   /** Aktive Pause des Zimmers (Grund-Code, seit, von wem) — Supervisor/Duty Manager sehen sie in den Listen. */
   pause: PauseView | null;
   /** H2: offene Hinweise des Teams zum Zimmer (RoomNote OPEN, nicht vom Gast), z. B. aus der Planungsphase — auch für Housekeeper. */
@@ -124,7 +127,9 @@ export async function loadRoomRows(date: string, where: { roomIds?: string[]; as
   // Mängel und Gästewünsche sehen nur Supervisor/Duty Manager (Housekeeper-Listen laden sie nicht)
   const defectCount = new Map<string, number>();
   const wishBy = new Map<string, string>();
+  let orphans = new Map<string, OrphanReason>();
   if (opts.extra) {
+    orphans = await orphanedMap(date, now);
     for (const d of await prisma.defect.findMany({ where: { roomId: { in: ids }, NOT: { workOrder: { status: "RESOLVED" } } }, select: { roomId: true } })) defectCount.set(d.roomId, (defectCount.get(d.roomId) ?? 0) + 1);
     for (const g of await prisma.guestRequest.findMany({ where: { kind: { in: ["CLEAN_REQUEST", "CONTACT"] }, status: { in: ["RECEIVED", "IN_PROGRESS"] }, roomId: { in: ids }, createdAt: { gte: berlinToUtc(date, "00:00") } }, select: { roomId: true, kind: true }, orderBy: { createdAt: "asc" } })) wishBy.set(g.roomId, g.kind);
   }
@@ -163,7 +168,7 @@ export async function loadRoomRows(date: string, where: { roomIds?: string[]; as
       dnd: dnd.has(r.id) || r.blockReason === "DND",
       credits,
       traces: traceBy.get(r.id) ?? [],
-      type: r.type, defects: defectCount.get(r.id) ?? 0, wish: wishBy.get(r.id) ?? null,
+      type: r.type, defects: defectCount.get(r.id) ?? 0, wish: wishBy.get(r.id) ?? null, orphaned: orphans.get(r.id) ?? null,
       pause: r.status === "IN_PROGRESS" ? pauses.get(r.id) ?? null : null,
       hints: hintsBy.get(r.id) ?? [],
       rush: rush.has(r.id),

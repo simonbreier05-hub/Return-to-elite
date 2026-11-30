@@ -3,12 +3,14 @@
 import { useCallback, useEffect, useState } from "react";
 import { api } from "@/components/api";
 import { useLocale } from "@/lib/i18n/LocaleContext";
+import { now as clockNow } from "@/lib/clock";
+import { berlinDate } from "@/lib/dayplan/time";
 import { AUTOPLAN_WEIGHTS } from "@/lib/autoplan/weights";
 import { HK_RESTRICTIONS, HK_TYPES } from "@/lib/autoplan/types";
 import { DEFAULT_LINEN_CYCLE_DAYS, DEFAULT_SETTINGS, ROOM_TYPES } from "@/lib/domain";
 import type { TKey } from "@/lib/i18n/translations";
 
-interface Hk { id: string; name: string; hkType: string; hkLevel: number; homeFloors: string; dailyTarget: number | null; hkActive: boolean; hkRestrictions?: string }
+interface Hk { id: string; name: string; hkType: string; hkLevel: number; homeFloors: string; dailyTarget: number | null; hkActive: boolean; hkRestrictions?: string; shiftEnd?: string | null; shiftEndToday?: string | null; shiftEndOn?: string | null }
 type SettingKey = "autoplanMaxFloors" | "stayoverFactor" | "stayoverLaundryFactor" | "autoplanManyTraces" | "minutesPerCredit" | "earlyFinishMinutes" | "redistributionMaxMoves" | "statusRewindMinutes" | "roomsVzMin" | "roomsVzMax" | "roomsTzMin" | "roomsTzMax" | "roomsAzMin" | "roomsAzMax" | "creditTolerance" | "maxSuitesPerHk" | "suiteMinCredit" | "redistributeOnAbsence" | "lateCheckoutAfterMinutes" | "dndReminderHour" | "floorSuggestWindow" | "floorSuggestMinDays" | "floorDemandingWarnShare" | "learnWindow" | "learnMinDays" | "learnExpireDays" | "learnStaffDropShare" | "workdataMinSamples" | "workdataRetentionDays" | "shiftMinutes";
 const SETTING_KEYS: SettingKey[] = ["autoplanMaxFloors", "stayoverFactor", "stayoverLaundryFactor", "autoplanManyTraces", "minutesPerCredit", "earlyFinishMinutes", "redistributionMaxMoves", "statusRewindMinutes", "roomsVzMin", "roomsVzMax", "roomsTzMin", "roomsTzMax", "roomsAzMin", "roomsAzMax", "creditTolerance", "maxSuitesPerHk", "suiteMinCredit", "redistributeOnAbsence", "lateCheckoutAfterMinutes", "dndReminderHour", "floorSuggestWindow", "floorSuggestMinDays", "floorDemandingWarnShare", "learnWindow", "learnMinDays", "learnExpireDays", "learnStaffDropShare", "workdataMinSamples", "workdataRetentionDays", "shiftMinutes"];
 const WEIGHT_KEYS = Object.keys(AUTOPLAN_WEIGHTS) as (keyof typeof AUTOPLAN_WEIGHTS)[];
@@ -16,6 +18,7 @@ const WEIGHT_KEYS = Object.keys(AUTOPLAN_WEIGHTS) as (keyof typeof AUTOPLAN_WEIG
 /** Einstellungen: Stammdaten der Housekeeper (Typ, Stufe, Stammetagen, Tagesziel) und Regeln/Gewichte des Zuteilungsvorschlags. Nur Supervisor/Duty Manager. */
 export default function HousekeeperSettingsPanel() {
   const { t } = useLocale();
+  const today = berlinDate(clockNow());
   const [hks, setHks] = useState<Hk[]>([]);
   const [settings, setSettings] = useState<Record<string, number>>({ ...DEFAULT_SETTINGS });
   const [weights, setWeights] = useState<Record<string, number>>({ ...AUTOPLAN_WEIGHTS });
@@ -47,7 +50,7 @@ export default function HousekeeperSettingsPanel() {
         <table className="w-full text-start text-sm">
           <thead className="text-xs text-text-muted">
             <tr><th className="pe-3">{t("hk.colName")}</th><th className="pe-3">{t("hk.colType")}</th><th className="pe-3">{t("hk.colLevel")}</th>
-              <th className="pe-3">{t("hk.colHome")}</th><th className="pe-3">{t("hk.colTarget")}</th><th className="pe-3">{t("hk.colRestrict")}</th><th>{t("hk.colActive")}</th></tr>
+              <th className="pe-3">{t("hk.colHome")}</th><th className="pe-3">{t("hk.colTarget")}</th><th className="pe-3">{t("hk.colShiftEnd")}</th><th className="pe-3">{t("hk.colRestrict")}</th><th>{t("hk.colActive")}</th></tr>
           </thead>
           <tbody>
             {hks.map((h) => (
@@ -71,6 +74,17 @@ export default function HousekeeperSettingsPanel() {
                 <td className="pe-3">
                   <input className={`${input} w-20`} type="number" step="1" min={0} max={30} defaultValue={h.dailyTarget ?? ""}
                     onBlur={(e) => patchHk(h.id, { dailyTarget: e.target.value === "" ? null : Number(e.target.value) })} />
+                </td>
+                <td className="pe-3">
+                  {/* F10 (V3-A1-03): persönliches Schichtende (Standard) und Abweichung nur für heute; leer = Hausregel */}
+                  <div className="flex flex-col gap-1">
+                    <label className="flex items-center gap-1 text-xs">{t("hk.shiftEndDefault")}
+                      <input className={`${input} w-24`} type="time" defaultValue={h.shiftEnd ?? ""} onBlur={(e) => patchHk(h.id, { shiftEnd: e.target.value || null })} />
+                    </label>
+                    <label className="flex items-center gap-1 text-xs">{t("hk.shiftEndToday")}
+                      <input className={`${input} w-24`} type="time" defaultValue={h.shiftEndOn === today ? h.shiftEndToday ?? "" : ""} onBlur={(e) => patchHk(h.id, { shiftEndToday: e.target.value || null })} />
+                    </label>
+                  </div>
                 </td>
                 <td className="pe-3">
                   {/* Planung L1 (Regel 5): Einschränkungen je Person — weich (Warnung im Plan), nie eine Sperre */}

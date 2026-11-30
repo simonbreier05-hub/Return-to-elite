@@ -220,3 +220,9 @@
 - Aktiv nur mit `SIMULATION_MODE=true` UND `SIM_ALLOWED=preview` (nie Dienst `StayClean`); dann: Banner oben, neue Zeilen bekommen Sim-`createdAt` (`db.ts`), automatische Nachtlöschung/Aufbewahrung ruht.
 - Steuern: `SIM_URL=<preview-url> SIM_CONTROL_TOKEN=… npm run sim:clock -- status | set 2026-12-07T07:00 | faktor 3 | pause | weiter | naechster-tag 07:00 | echt`.
 - Zustand in Tabelle `SimClock` (Zeile 1, übersteht Neustarts), Änderung geht als `clock:update` an alle Bildschirme.
+
+## F10 Eskalation & verwaiste Zimmer
+- Ticker-Eskalationen in `src/lib/notify/opsAlerts.ts` (aus `runEscalations`): Anreise gefährdet alle `etaRepeatMinutes` bis INSPECTED, ab ETA `ETA_OVERDUE` dringend an DM (VIP schon vorher); Rückstau je Supervisor/Etage (+ DM bei Anreise-Zimmer). Wiederholung nur über Stufe/Zeitstempel im `dedupeKey`, nie über `createdAt` (echte Uhr).
+- „Verwaist“ wird nur abgeleitet (`src/lib/rooms/orphaned.ts`: heute zugeteilt, offen, Kraft krank/abwesend oder nach persönlichem Schichtende) — nie gespeichert, nie automatisch umverteilt; Erinnerung `orphanReminderMinutes`, Warnung `shiftEndWarnMinutes` vorher.
+- Persönliches Schichtende = `User.shiftEnd` (Standard) / `shiftEndToday`+`shiftEndOn` (nur heute); Planung (`hkPlanBand`) und „hinter Plan“ rechnen bis dorthin. Vollzeit/Springer ohne Ende: gemeinsames Credit-Band (± `creditTolerance`), `dailyTarget` ändert nur die Zimmerzahl.
+- Gast-DND speichert `detail.since`; `TWO_HOURS`/`MORNING` laufen ab (`expireGuestDnd` → DONE + Meldung HK/Supervisor), `NOW`/`UNTIL_FURTHER` enden nie von selbst (Annahme).

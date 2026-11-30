@@ -18,6 +18,9 @@ interface Thresholds {
   welfareCheckMinutes: number;
   etaWarningMinutes: number;
   releaseQueueBacklogThreshold: number;
+  etaRepeatMinutes: number;
+  orphanReminderMinutes: number;
+  shiftEndWarnMinutes: number;
   roomsPerAttendantMin: number;
   roomsPerAttendantMax: number;
   attendantPoolMax: number;
@@ -51,7 +54,7 @@ const WEIGHT_LABELS: Record<string, { titleKey: TKey; hintKey: TKey }> = {
   etaSoonWindowMinutes: { titleKey: "weightLabels.etaSoonWindowMinutes.title", hintKey: "weightLabels.etaSoonWindowMinutes.hint" },
 };
 
-type ThresholdKey = "blockedRecheckMinutes" | "welfareCheckMinutes" | "etaWarningMinutes" | "releaseQueueBacklogThreshold";
+type ThresholdKey = "blockedRecheckMinutes" | "welfareCheckMinutes" | "etaWarningMinutes" | "releaseQueueBacklogThreshold" | "etaRepeatMinutes" | "orphanReminderMinutes" | "shiftEndWarnMinutes";
 type StaffingKey = "roomsPerAttendantMin" | "roomsPerAttendantMax" | "attendantPoolMax" | "roomInventory";
 
 const THRESHOLD_LABELS: Record<ThresholdKey, { titleKey: TKey; hintKey: TKey; unitKey: TKey }> = {
@@ -59,6 +62,9 @@ const THRESHOLD_LABELS: Record<ThresholdKey, { titleKey: TKey; hintKey: TKey; un
   welfareCheckMinutes: { titleKey: "thresholdLabels.welfareCheckMinutes.title", hintKey: "thresholdLabels.welfareCheckMinutes.hint", unitKey: "common.minutesShort" },
   etaWarningMinutes: { titleKey: "thresholdLabels.etaWarningMinutes.title", hintKey: "thresholdLabels.etaWarningMinutes.hint", unitKey: "common.minutesShort" },
   releaseQueueBacklogThreshold: { titleKey: "thresholdLabels.releaseQueueBacklogThreshold.title", hintKey: "thresholdLabels.releaseQueueBacklogThreshold.hint", unitKey: "thresholdLabels.rooms" },
+  etaRepeatMinutes: { titleKey: "thresholdLabels.etaRepeatMinutes.title", hintKey: "thresholdLabels.etaRepeatMinutes.hint", unitKey: "common.minutesShort" },
+  orphanReminderMinutes: { titleKey: "thresholdLabels.orphanReminderMinutes.title", hintKey: "thresholdLabels.orphanReminderMinutes.hint", unitKey: "common.minutesShort" },
+  shiftEndWarnMinutes: { titleKey: "thresholdLabels.shiftEndWarnMinutes.title", hintKey: "thresholdLabels.shiftEndWarnMinutes.hint", unitKey: "common.minutesShort" },
 };
 
 /** Morning-planning staffing guideline — see src/lib/assignment/staffing.ts. */

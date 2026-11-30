@@ -129,7 +129,7 @@ async function handleDnd(room: GuestActionRoom, req: NextRequest): Promise<NextR
 
   const guestUserId = await getGuestSystemUserId();
   const guestRequest = await prisma.guestRequest.create({
-    data: { roomId: room.id, kind: "DND", detail: JSON.stringify({ window: parsed.data.window }) },
+    data: { roomId: room.id, kind: "DND", detail: JSON.stringify({ window: parsed.data.window, since: clockNow().toISOString() }) }, // F10: Beginn auf der Simulationsuhr (Ablauf im Ticker)
   });
   // F2 (entschieden): DND eines belegten Zimmers sehen DM, Supervisor der Etage und die zugeteilte Housekeeperin (unten)
   await notifyFloorLeads({

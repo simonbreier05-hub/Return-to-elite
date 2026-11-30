@@ -9,6 +9,7 @@ import { berlinHour, dndReminderDue } from "@/lib/rooms/dndReminder";
 import { berlinDate } from "@/lib/dayplan/time";
 import { notifyFloorLeads } from "@/lib/rooms/notifyLeads";
 import { alertBehindPlan } from "@/lib/notify/dmAlerts";
+import { escalateArrivals, escalateBacklog, expireGuestDnd, remindOrphaned, warnShiftEnd } from "@/lib/notify/opsAlerts";
 
 /**
  * Escalation engine — executed every minute by the ticker in server.js
@@ -18,8 +19,10 @@ import { alertBehindPlan } from "@/lib/notify/dmAlerts";
  * Rules (thresholds configurable in the Setting table):
  *  - BLOCKED_RECHECK: room BLOCKED/DND longer than blockedRecheckMinutes
  *  - WELFARE_CHECK:  DND older than welfareCheckMinutes → welfare check
- *  - ETA_AT_RISK:    arrival ETA within etaWarningMinutes, room not INSPECTED
- *  - RELEASE_QUEUE_BACKLOG: too many CLEAN rooms waiting for inspection
+ *  - ETA_AT_RISK:    arrival ETA within etaWarningMinutes, room not INSPECTED — F10: repeated every etaRepeatMinutes,
+ *                    ETA_OVERDUE to the DM from the ETA on (src/lib/notify/opsAlerts.ts)
+ *  - RELEASE_QUEUE_BACKLOG: too many CLEAN rooms waiting for inspection — F10: per floor supervisor
+ *  - ROOMS_ORPHANED / SHIFT_END_SOON / DND_EXPIRED (F10)
  *  - DND_REMINDER (Betrieb L2): DND ab dndReminderHour noch nicht gereinigt → Housekeeper + Supervisor, einmal je Zimmer/Tag
  */
 
@@ -94,30 +97,8 @@ export async function runEscalations(now = clockNow()) {
     }
   }
 
-  // --- Arrivals at risk --------------------------------------------------
-  const horizon = new Date(now.getTime() + settings.etaWarningMinutes * 60_000);
-  const arrivals = await prisma.arrival.findMany({
-    where: { status: "EXPECTED", eta: { lte: horizon } },
-    include: { room: true },
-  });
-  for (const arrival of arrivals) {
-    if (arrival.room.status === "INSPECTED") continue;
-    const minutes = arrival.eta ? Math.round((arrival.eta.getTime() - now.getTime()) / 60_000) : 0;
-    const n = await notifyOnce({
-      type: "ETA_AT_RISK",
-      level: minutes <= 0 ? "critical" : "warning",
-      targetRole: "supervisor",
-      roomId: arrival.roomId,
-      message: `Zimmer ${arrival.room.number}: ${arrival.vip ? "VIP-" : ""}Anreise ${
-        minutes <= 0 ? "überfällig" : `in ${minutes} Min.`
-      }, Zimmer noch ${arrival.room.status}, nicht freigegeben.`,
-      ...(minutes <= 0
-        ? keyed("notify.etaPassed", { n: arrival.room.number, statusKey: `status.${arrival.room.status}` })
-        : keyed("notify.etaSoon", { n: arrival.room.number, min: minutes, statusKey: `status.${arrival.room.status}` })),
-      dedupeKey: `ETA_AT_RISK:${arrival.id}`,
-    });
-    if (n) created.push(n.type);
-  }
+  // --- F10 (V3-A1-01): Anreise gefährdet wiederholt bis Freigabe, ab ETA „überfällig“ an den DM ---------------
+  created.push(...(await escalateArrivals(now, settings)));
 
   // --- Ausflug: Gast kommt bald zurück (Fenster endet in höchstens 60 min) → zuständige Kraft, einmal je Ausflug ----
   const soon = await prisma.excursion.findMany({
@@ -158,21 +139,13 @@ export async function runEscalations(now = clockNow()) {
   // --- F5 (H14): Fortschritt hinter Plan — höchstens einmal je Stunde an den Duty Manager -------------
   if (await alertBehindPlan(now).catch(() => 0)) created.push("BEHIND_PLAN");
 
-  // --- Release queue backlog --------------------------------------------
-  // F5 (Aufgabe 4): Rückstau-Alarm erst ab Arbeitsbeginn, mit aktueller Zahl, deutsch
-  const cleanCount = await prisma.room.count({ where: { status: "CLEAN" } });
-  if (cleanCount >= settings.releaseQueueBacklogThreshold && berlinHour(now) >= settings.workStartHour) {
-    const bucket = Math.floor(now.getTime() / (30 * 60_000)); // at most every 30 min
-    const n = await notifyOnce({
-      type: "RELEASE_QUEUE_BACKLOG",
-      level: "warning",
-      targetRole: "supervisor",
-      message: `${cleanCount} Zimmer sind gereinigt und warten auf die Freigabe.`,
-      ...keyed("notify.releaseBacklog", { n: cleanCount }),
-      dedupeKey: `RELEASE_QUEUE_BACKLOG:${bucket}`,
-    });
-    if (n) created.push(n.type);
-  }
+  // --- F10 (V3-A1-09): Freigabe-Rückstau je Etage/Supervisor; Anreise-Zimmer dabei → auch DM ---------------
+  created.push(...(await escalateBacklog(now, settings)));
+
+  // --- F10 (V3-A1-02/03/06): verwaiste Zimmer, Schichtende naht, Gast-DND abgelaufen --------------------------
+  created.push(...(await warnShiftEnd(now, settings)));
+  created.push(...(await remindOrphaned(now, settings)));
+  created.push(...(await expireGuestDnd(now)));
 
   return { created: created.length };
 }

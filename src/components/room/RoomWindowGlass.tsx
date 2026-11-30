@@ -106,7 +106,7 @@ export function RoomDetailGlass({
   const defects = Array.isArray(room.defects) ? room.defects : [];
   const guestRequests = Array.isArray(room.guestRequests) ? room.guestRequests : [];
   const shown = roomWindowStatus({ status: room.status, blockReason: room.blockReason, paused: !!room.pause, guestDnd: !!room.guestDndActive });
-  const flags = roomWindowFlags({ occupancy: room.occupancy, isCheckoutToday: room.isCheckoutToday, defects: defects.length, shown });
+  const flags = roomWindowFlags({ occupancy: room.occupancy, isCheckoutToday: room.isCheckoutToday, defects: defects.length, shown, orphaned: !!room.orphaned });
   const assigned = assignedLabel(room.assignedTo);
   const pauseText = room.pause
     ? [room.pause.reason ? t(reasonKey(room.pause.reason)) : null, t("work.pausedSince", { time: hhmm(room.pause.since) }), room.pause.byName ? t("work.pausedBy", { name: room.pause.byName }) : null].filter(Boolean).join(" · ")
