@@ -15,6 +15,7 @@ import { activePatterns } from "@/lib/learning/store";
 import { planningMinutesFor } from "@/lib/workdata/load";
 import { lastCleanerByStay, type StayRef } from "@/lib/learning/stayContinuity";
 import { greenRoomsOn } from "@/lib/guest/green";
+import { personalShiftEnd } from "@/lib/rooms/orphaned";
 
 import { SUITE_TYPES } from "./types";
 export { SUITE_TYPES };
@@ -51,6 +52,33 @@ export function bandFor(rooms: { lo: number; hi: number }, avgCredit: number, to
     return { lo: r(Math.max(0, target - tolerance)), hi: r(target + tolerance) };
   }
   return { lo: r(rooms.lo * avgCredit), hi: r(rooms.hi * avgCredit) };
+}
+
+/**
+ * Zimmer-/Credit-Band und harte Obergrenze einer Kraft für den Vorschlag.
+ * - Zimmer: Band je Typ bzw. persönliches Tagesziel (dailyTarget); F9 (N2): Obergrenze höchstens `roomsPerAttendantMax`.
+ * - F10 (V3-A1-03): persönliches Schichtende → höchstens so viele Zimmer, wie bis dahin passen
+ *   (Minuten ab Arbeitsbeginn ÷ (Ø Credit × minutesPerCredit)).
+ * - F10 (Fairness, Entscheidung 30.11.): Vollzeit/Springer bekommen ein gemeinsames Credit-Ziel aus dem Haus-Band —
+ *   ein abweichendes persönliches Tagesziel verschiebt nur die Zimmerzahl, nicht das Credit-Ziel (Vollzeit gleich ± Toleranz).
+ */
+export function hkPlanBand(
+  u: { hkType: string; dailyTarget: number | null; shiftEnd?: string | null; shiftEndToday?: string | null; shiftEndOn?: string | null },
+  settings: SettingsShape, avgCredit: number, date: string,
+): { lo: number; hi: number; roomsLo: number; roomsHi: number; cap: number } {
+  const s = settings as unknown as Record<string, number>;
+  let band = roomBand(u.hkType, s, u.dailyTarget);
+  let timeLimited = false;
+  const end = personalShiftEnd(u, date);
+  if (end) {
+    const [h, m] = end.split(":").map(Number);
+    const avail = h * 60 + m - settings.workStartHour * 60;
+    const byTime = Math.max(0, Math.floor(avail / Math.max(1, avgCredit * settings.minutesPerCredit)));
+    if (byTime < band.hi) { band = { lo: Math.max(0, byTime - 1), hi: byTime }; timeLimited = true; }
+  }
+  const fullTime = u.hkType === "VOLLZEIT" || u.hkType === "EXTERN";
+  const creditBase = fullTime && !timeLimited ? roomBand(u.hkType, s) : band;
+  return { ...bandFor(creditBase, avgCredit, settings.creditTolerance), roomsLo: band.lo, roomsHi: band.hi, cap: Math.min(band.hi, settings.roomsPerAttendantMax) };
 }
 
 const floors = (csv: string) => csv.split(",").map((x) => parseInt(x, 10)).filter((n) => Number.isFinite(n)).slice(0, 2);
@@ -131,15 +159,10 @@ export async function loadDay(date: string, opts: { attendantIds?: string[] } = 
   const users = await prisma.user.findMany({ where: { role: "room_attendant", hkActive: true }, orderBy: { name: "asc" } });
   const avgCredit = rooms.length ? rooms.reduce((a, r) => a + r.credits, 0) / rooms.length : 1;
   const hks = users.map((u) => {
-    // Zimmer-Band je Typ bzw. persönliches Tagesziel in Zimmern (dailyTarget); Credits nur als Gegenprobe daraus
-    const band = roomBand(u.hkType, settings as unknown as Record<string, number>, u.dailyTarget);
     return {
     id: u.id, name: u.name, type: (u.hkType as HkType), level: Math.min(3, Math.max(1, u.hkLevel)) as 1 | 2 | 3,
     homeFloors: floors(u.homeFloors), yesterdayFloors: yesterday.get(u.id) ?? [],
-    ...bandFor(band, avgCredit, settings.creditTolerance),
-    roomsLo: band.lo, roomsHi: band.hi,
-    // F9 (N2): harte Obergrenze = persönliche Zimmervorgabe, höchstens die feste Obergrenze aus den Einstellungen
-    cap: Math.min(band.hi, settings.roomsPerAttendantMax),
+    ...hkPlanBand(u, settings, avgCredit, date),
     restrictions: parseRestrictions(u.hkRestrictions),
     // F9 (N3): keine Etagenzuweisung mehr für Housekeeper — Präferenz kommt aus den Präferenz-Etagen (Einstellungen)
     absent: u.absentDate === date,

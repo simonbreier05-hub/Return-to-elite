@@ -4,9 +4,10 @@ import { audit } from "@/lib/audit";
 import { berlinDate } from "@/lib/dayplan/time";
 import { parseAssignedFloors } from "@/lib/floors";
 import { assignFloors } from "@/lib/users/assignFloors";
-import { loadDay } from "@/lib/autoplan/load";
+import { hkPlanBand, loadDay } from "@/lib/autoplan/load";
+import { personalShiftEnd } from "@/lib/rooms/orphaned";
 import { getSettings } from "@/lib/settings";
-import { bandTarget, roomBand } from "./floorTeam";
+import { bandTarget } from "./floorTeam";
 import { PLAN_FLOORS, pickDefaultTeam, type SavedTeam, type TeamSelection } from "./team";
 import { supervisorBadges, type HouseSupervisor } from "./model";
 
@@ -18,7 +19,11 @@ import { supervisorBadges, type HouseSupervisor } from "./model";
 const KEY = "planningTeam";
 
 export interface TeamMember { id: string; name: string }
-export interface HkMember extends TeamMember { kind: string; level: number; target: number; roomsLo: number; roomsHi: number }
+export interface HkMember extends TeamMember {
+  kind: string; level: number; target: number; roomsLo: number; roomsHi: number;
+  /** F10: Schichtende an diesem Tag („heute bis“, sonst Standard) — `today` = nur für diesen Tag gesetzt. */
+  shiftEnd: string | null; shiftEndIsToday: boolean;
+}
 export interface SupMember extends TeamMember { badge: HouseSupervisor }
 
 export interface TeamState {
@@ -49,11 +54,16 @@ export async function getTeamState(date: string): Promise<TeamState> {
     prisma.user.findMany({ where: { role: "supervisor" }, orderBy: { name: "asc" }, select: { id: true, name: true, assignedFloors: true } }),
     prisma.user.findMany({ where: { role: "houseman" }, orderBy: { name: "asc" }, select: { id: true, name: true } }),
   ]);
+  const day = await loadDay(date);
+  const avgCredit = day.rooms.length ? day.rooms.reduce((a, r) => a + r.credits, 0) / day.rooms.length : 1;
   const hk: HkMember[] = hks.map((u) => {
-    // Planung L1: Ziel in Zimmern = Obergrenze des Bands je Typ (11 / 7 / 7), Bedarf = Zimmer des Tages
-    const band = roomBand(u.hkType, settings as unknown as Record<string, number>, u.dailyTarget);
-    const target = bandTarget(band);
-    return { id: u.id, name: u.name, kind: u.hkType, level: Math.min(3, Math.max(1, u.hkLevel)), target, roomsLo: band.lo, roomsHi: band.hi };
+    // Planung L1: Ziel in Zimmern = Obergrenze des Bands je Typ (11 / 7 / 7), Bedarf = Zimmer des Tages;
+    // F10: persönliches Schichtende begrenzt das Band (dieselbe Regel wie der Vorschlag, hkPlanBand)
+    const pb = hkPlanBand(u, settings, avgCredit, date);
+    const band = { lo: pb.roomsLo, hi: pb.roomsHi };
+    const isToday = u.shiftEndOn === date && !!u.shiftEndToday;
+    return { id: u.id, name: u.name, kind: u.hkType, level: Math.min(3, Math.max(1, u.hkLevel)), target: bandTarget(band), roomsLo: band.lo, roomsHi: band.hi,
+      shiftEnd: personalShiftEnd(u, date), shiftEndIsToday: isToday };
   });
   const badges = supervisorBadges(sups);
   const sel = pickDefaultTeam(date, await readSaved(), {
@@ -61,7 +71,6 @@ export async function getTeamState(date: string): Promise<TeamState> {
     absentToday: hks.filter((u) => u.absentDate === date).map((u) => u.id),
   });
 
-  const day = await loadDay(date);
   const floorAssign: Record<number, string | null> = {};
   for (const f of PLAN_FLOORS) floorAssign[f] = null;
   for (const s of sups) {

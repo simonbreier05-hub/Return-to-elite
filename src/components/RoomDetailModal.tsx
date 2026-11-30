@@ -47,6 +47,8 @@ export interface SearchedRoom {
   guestRequests?: { id: string; kind: string; detail: string | null; status: string; createdAt: string }[];
   /** Aktive Pause (WorkPause) — Status bleibt, die Arbeit ruht. */
   pause?: PauseInfo | null;
+  /** F10: verwaist (Kraft krank/abgemeldet oder nach Schichtende) — nur aus `/api/rooms/[id]/detail` (Supervisor/DM). */
+  orphaned?: "SICK" | "SHIFT_END" | null;
 }
 
 /**
@@ -113,6 +115,11 @@ export default function RoomDetailModal({
         <RoomFlagIcons occupancy={room.occupancy} isCheckoutToday={room.isCheckoutToday} />
       </div>
       {room.pause && <div className="mt-2"><PauseBadge pause={room.pause} showBy /></div>}
+      {room.orphaned && (
+        <p className="mt-2 rounded-(--glass-radius-sm) bg-status-danger-bg p-2 text-sm font-medium text-status-danger-fg" data-orphaned={room.orphaned}>
+          <span aria-hidden>⚠ </span>{t(room.orphaned === "SICK" ? "orphaned.sickHint" : "orphaned.shiftEndHint")}
+        </p>
+      )}
       {summary}
       {room.guestDndActive && (
         <p className="mt-2 flex items-center gap-1.5 rounded-(--glass-radius-sm) bg-status-danger-bg p-2 text-sm font-medium text-status-danger-fg">

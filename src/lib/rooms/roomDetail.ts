@@ -1,3 +1,5 @@
+import { now as clockNow } from "@/lib/clock";
+import { isOrphanedRoom, type OrphanReason } from "@/lib/rooms/orphaned";
 import { prisma } from "@/lib/db";
 import { berlinToday } from "@/lib/import/businessDay";
 import { loadRoomRows } from "@/lib/lists/dayRows";
@@ -18,6 +20,8 @@ export interface RoomDetail {
   /** Tagesplan-Infos (nur wenn es einen Plan für heute gibt). */
   day: { kind: string | null; laundry: boolean; vip: boolean; eta: string | null; guest: string | null; pax: number | null; credits: number } | null;
   guestDndActive: boolean;
+  /** F10: verwaist (Kraft krank/abgemeldet oder nach ihrem Schichtende, Zimmer offen) — nur Supervisor/DM. */
+  orphaned: OrphanReason | null;
   traces: { id: string; code: string; text: string; dept: string; status: string; doneAt: string | null }[];
   notes: { id: string; body: string; status: "OPEN" | "DONE"; kind: string; author: { name: string; role: string }; createdAt: string; roomId: string }[];
   /** Aktive Pause des Zimmers (Grund-Code, seit, von wem). */
@@ -70,6 +74,7 @@ export async function getRoomDetail(idOrNumber: string, role: string, viewer?: {
     assignedTo: assigned,
     day: row && row.kind ? { kind: row.kind, laundry: row.laundry, vip: row.vip, eta: row.eta, guest: row.guest, pax: row.pax, credits: row.credits } : null,
     guestDndActive: guestRequests.some((g) => g.kind === "DND"),
+    orphaned: assigned ? isOrphanedRoom({ status: room.status, assignedToId: room.assignedToId, assignedOn: room.assignedOn }, await prisma.user.findUnique({ where: { id: assigned.id }, select: { sickDate: true, absentDate: true, shiftEnd: true, shiftEndToday: true, shiftEndOn: true } }) ?? undefined, today, clockNow()) : null,
     traces: traces.map((t) => ({ id: t.id, code: t.code, text: t.text, dept: t.dept, status: t.status, doneAt: t.doneAt?.toISOString() ?? null })),
     notes: notes.filter((n) => canMessage || n.kind !== "MESSAGE").map((n) => ({ id: n.id, body: n.body, status: n.status as "OPEN" | "DONE", kind: n.kind, author: n.author, createdAt: n.createdAt.toISOString(), roomId: n.roomId })),
     pause: room.status === "IN_PROGRESS" ? pauses.get(room.id) ?? null : null,

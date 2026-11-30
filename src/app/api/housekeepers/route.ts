@@ -14,7 +14,7 @@ export async function GET() {
   const today = berlinDate(clockNow());
   const users = await prisma.user.findMany({
     where: { role: "room_attendant" }, orderBy: { name: "asc" },
-    select: { id: true, name: true, hkType: true, hkLevel: true, homeFloors: true, dailyTarget: true, hkActive: true, absentDate: true, hkRestrictions: true },
+    select: { id: true, name: true, hkType: true, hkLevel: true, homeFloors: true, dailyTarget: true, hkActive: true, absentDate: true, hkRestrictions: true, shiftEnd: true, shiftEndToday: true, shiftEndOn: true },
   });
   return NextResponse.json({
     housekeepers: users.map(({ absentDate, ...u }) => ({ ...u, absentToday: absentDate === today })),

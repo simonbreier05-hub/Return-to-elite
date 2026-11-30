@@ -230,7 +230,10 @@ export const DEFAULT_SETTINGS = {
   blockedRecheckMinutes: 20, // re-check a DND/BLOCKED room after N minutes
   welfareCheckMinutes: 120, // DND older than N minutes => welfare-check reminder
   etaWarningMinutes: 45, // arrival ETA within N minutes & room not INSPECTED => alert
-  releaseQueueBacklogThreshold: 5, // CLEAN rooms waiting for inspection => supervisor alert
+  releaseQueueBacklogThreshold: 5, // CLEAN rooms waiting for inspection => supervisor alert (F10: je Supervisor/Etagen)
+  etaRepeatMinutes: 15, // F10: „Anreise gefährdet/überfällig“ wiederholen, bis das Zimmer freigegeben ist
+  orphanReminderMinutes: 30, // F10: Erinnerung an Supervisor, solange verwaiste Zimmer nicht umverteilt sind
+  shiftEndWarnMinutes: 30, // F10: so viele Minuten vor dem persönlichen Schichtende offene Zimmer melden
   // Morning-planning staffing guideline (see src/lib/assignment/staffing.ts).
   // 10-12 rooms/attendant is a house standard, not a law of nature — a
   // property with a heavier mix of suites, or a lean skeleton crew on a

@@ -28,9 +28,23 @@ function Chip({ name, line, on, onToggle }: { name: string; line?: string; on: b
  * Schritt „Team": drei Gruppen (Housekeeper, Supervisor, Hausmänner) als Chips, darunter Bedarf gegen Besetzung.
  * Mobil: Wischkarten (Scroll-Snap), eine je Gruppe. Typ/Stufe kommen nur vom Server, wenn die Rolle sie sehen darf.
  */
+/** F10 (V3-A1-03): „heute bis“ je gewählter Kraft — Schichtende nur für diesen Tag; leer = Standard aus den Einstellungen. */
+function ShiftEndInput({ name, value, isToday, onSave }: { name: string; value: string | null; isToday: boolean; onSave: (v: string | null) => void }) {
+  const { t } = useLocale();
+  return (
+    <label className="flex min-h-12 items-center gap-2 ps-12 text-label text-pl-muted">
+      {t("hk.shiftEndToday")}
+      <input type="time" aria-label={`${name}: ${t("hk.shiftEndToday")}`} defaultValue={isToday ? value ?? "" : ""} placeholder={value ?? ""}
+        onBlur={(e) => { const v = e.target.value || null; if (v !== (isToday ? value : null)) onSave(v); }}
+        className="min-h-11 rounded-lg border border-line-1 bg-night-800 px-2 text-sm text-pl-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass-light" />
+      {!isToday && value && <span>({value})</span>}
+    </label>
+  );
+}
+
 export default function TeamStep({
-  state, sel, onToggle, verdict, missing, loading, previous,
-}: { state: TeamState | null; sel: TeamSelection; onToggle: (g: Group, id: string) => void; verdict: Verdict; missing: TeamMissing[]; loading: boolean; previous: boolean }) {
+  state, sel, onToggle, verdict, missing, loading, previous, onShiftEnd,
+}: { state: TeamState | null; sel: TeamSelection; onToggle: (g: Group, id: string) => void; verdict: Verdict; missing: TeamMissing[]; loading: boolean; previous: boolean; onShiftEnd?: (id: string, value: string | null) => void }) {
   const { t } = useLocale();
   if (loading || !state) return <p className="mt-3 text-sm text-pl-muted" role="status">{loading ? t("planungTool.saving") : t("planungTool.noPlanYet")}</p>;
   if (!state.hasPlan) return <p className="mt-3 text-sm text-pl-muted" role="status">{t("planungTool.noPlanYet")}</p>;
@@ -54,7 +68,17 @@ export default function TeamStep({
             </div>
             {g.items.length === 0 ? <p className="text-sm text-pl-muted">–</p> : (
               <div className="flex flex-col gap-2 md:flex-row md:flex-wrap">
-                {g.items.map((m) => <Chip key={m.id} name={m.name} line={m.line} on={sel[g.key].includes(m.id)} onToggle={() => onToggle(g.key, m.id)} />)}
+                {g.items.map((m) => {
+                  const chip = <Chip key={m.id} name={m.name} line={m.line} on={sel[g.key].includes(m.id)} onToggle={() => onToggle(g.key, m.id)} />;
+                  const hk = g.key === "hk" && onShiftEnd && sel.hk.includes(m.id) ? state.members.hk.find((h) => h.id === m.id) : undefined;
+                  if (!hk) return chip;
+                  return (
+                    <div key={m.id} className="flex flex-col">
+                      {chip}
+                      <ShiftEndInput name={hk.name} value={hk.shiftEnd} isToday={hk.shiftEndIsToday} onSave={(v) => onShiftEnd!(hk.id, v)} />
+                    </div>
+                  );
+                })}
               </div>
             )}
           </section>

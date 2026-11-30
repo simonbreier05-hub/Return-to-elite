@@ -54,7 +54,7 @@ describe("dnd", () => {
     expect(notifyLeadsMock).toHaveBeenCalledWith(expect.objectContaining({ roomId: "room-1", key: "notify.guestDnd" }));
 
     expect(guestRequestCreate).toHaveBeenCalledWith({
-      data: { roomId: "room-1", kind: "DND", detail: JSON.stringify({ window: "NOW" }) },
+      data: { roomId: "room-1", kind: "DND", detail: expect.stringMatching(/^\{"window":"NOW","since":"\d{4}-\d\d-\d\dT[^"]+"\}$/) }, // F10: Beginn für den Ablauf
     });
   });
 });

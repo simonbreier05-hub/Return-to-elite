@@ -51,6 +51,11 @@ model User {
   absentDate   String? // "YYYY-MM-DD": an diesem Tag abwesend (ein Tap)
   // F4 (additiv, H11): "YYYY-MM-DD" der Krankmeldung — Team-Speichern setzt sie nie zurück; nur DM/Supervisor nehmen sie aktiv zurück
   sickDate     String?
+  // F10 (additiv, V3-A1-03): persönliches Schichtende "HH:MM" (Berlin) als Standard; leer = kein persönliches Ende.
+  // Abweichung für einen Tag: shiftEndToday gilt, wenn shiftEndOn === heute. Beschäftigtendaten: nur Supervisor/DM.
+  shiftEnd     String?
+  shiftEndToday String?
+  shiftEndOn   String?
   // Planung L1 (additiv): Einschränkungen je Person als feste Codes, komma-getrennt (NO_SUITE | NO_VIP | NO_ALLERGY), nie Freitext.
   // Beschäftigtendaten wie hkLevel: nur hinter requireRole(["supervisor"]), nie in Logs.
   hkRestrictions String   @default("")

@@ -22,6 +22,8 @@ export interface ListRoom {
   traces: ListTrace[];
   /** Zimmertyp, offene Mängel und Gästewunsch — nur in Supervisor-/Duty-Manager-Listen gefüllt. */
   type?: string; defects?: number; wish?: string | null;
+  /** F10: verwaist (SICK/SHIFT_END) — nur Supervisor/DM. */
+  orphaned?: "SICK" | "SHIFT_END" | null;
   /** H2: offene Hinweise des Teams (z. B. aus der Planung). */
   hints?: { id: string; body: string }[];
   /** Durch Nachimport geändert (nur Supervisor-Liste). */
@@ -106,6 +108,8 @@ export default function RoomRowView({ room, highlight = false, showDept = false,
               {KindIcon && <KindIcon className="h-3.5 w-3.5" />}
               {room.kind ? t(`lists.kind${room.kind}` as TKey) : t("lists.kindNone")}
             </span>
+            {/* F10: verwaist — Kraft krank/abgemeldet oder Schichtende, Supervisor muss umverteilen (nur Supervisor/DM-Listen) */}
+            {room.orphaned && <span className={`${chip} border-status-danger-fg/40 bg-status-danger-bg text-status-danger-fg`} data-orphaned={room.orphaned}><span aria-hidden>⚠</span>{t(room.orphaned === "SICK" ? "orphaned.sick" : "orphaned.shiftEnd")}</span>}
             {room.laundry && <span className={`${chip} border-border-subtle bg-champagne-soft/30 text-text-primary`}><IconLaundry className="h-3.5 w-3.5" />{t("lists.laundry")}</span>}
             {room.vip && <span className={`${chip} border-gold bg-champagne-soft/40 text-text-primary`}><span aria-hidden>★</span>{t("lists.vip")}</span>}
             {room.dnd && <span className={`${chip} border-status-danger-fg/40 bg-status-danger-bg text-status-danger-fg`}><IconBan className="h-3.5 w-3.5" />{t("lists.dnd")}</span>}

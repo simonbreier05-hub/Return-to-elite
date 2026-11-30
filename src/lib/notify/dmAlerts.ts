@@ -1,5 +1,6 @@
 import { now as clockNow } from "@/lib/clock";
 import { prisma } from "@/lib/db";
+import { personalShiftEndAt } from "@/lib/rooms/orphaned";
 import { broadcast } from "@/lib/realtime";
 import { keyed } from "@/lib/i18n/notificationText";
 import { getSettings } from "@/lib/settings";
@@ -76,9 +77,14 @@ export async function alertBehindPlan(now = clockNow()): Promise<number> {
   const rooms = await prisma.room.findMany({ where: { id: { in: openIds } }, select: { credit: true } });
   const needMin = rooms.reduce((a, r) => a + (r.credit ?? 1), 0) * s.minutesPerCredit;
   const workers = await prisma.room.groupBy({ by: ["assignedToId"], where: { assignedOn: date, assignedToId: { not: null } } });
-  const absent = new Set((await prisma.user.findMany({ where: { absentDate: date }, select: { id: true } })).map((u) => u.id));
-  const people = workers.filter((w) => w.assignedToId && !absent.has(w.assignedToId)).length;
-  const capMin = people * Math.max(0, (end.getTime() - now.getTime()) / 60_000);
+  // F10 (V3-A1-03): Restkapazität je Kraft bis zu ihrem persönlichen Schichtende (sonst Hausregel), krank/abwesend = 0
+  const ids = workers.map((w) => w.assignedToId).filter((x): x is string => !!x);
+  const people = await prisma.user.findMany({ where: { id: { in: ids } }, select: { absentDate: true, sickDate: true, shiftEnd: true, shiftEndToday: true, shiftEndOn: true } });
+  const capMin = people.reduce((sum, u) => {
+    if (u.absentDate === date || u.sickDate === date) return sum;
+    const own = personalShiftEndAt(u, date) ?? end;
+    return sum + Math.max(0, (own.getTime() - now.getTime()) / 60_000);
+  }, 0);
   if (needMin <= capMin) return 0;
   const fmt = (m: number) => `${Math.floor(m / 60)}:${String(Math.round(m % 60)).padStart(2, "0")}`;
   return create({ type: "BEHIND_PLAN", targetRole: "duty_manager", message: `Fortschritt hinter Plan: ${openIds.length} Zimmer offen, Restarbeit ${fmt(needMin)} h, Restkapazität ${fmt(capMin)} h.`,

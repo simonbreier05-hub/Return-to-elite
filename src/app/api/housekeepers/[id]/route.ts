@@ -4,6 +4,8 @@ import { prisma } from "@/lib/db";
 import { audit } from "@/lib/audit";
 import { requireRole } from "@/lib/rbac";
 import { HK_RESTRICTIONS, HK_TYPES } from "@/lib/autoplan/types";
+import { HHMM_RE } from "@/lib/rooms/orphaned";
+import { berlinToday } from "@/lib/import/businessDay";
 
 const Body = z.object({
   hkType: z.enum(HK_TYPES).optional(), // Planung L1: + EXTERN (Springer/Aushilfe)
@@ -13,6 +15,9 @@ const Body = z.object({
   hkActive: z.boolean().optional(),
   // Planung L1 (Regel 5): Einschränkungen je Person, nur feste Codes
   hkRestrictions: z.array(z.enum(HK_RESTRICTIONS)).max(HK_RESTRICTIONS.length).optional(),
+  // F10 (V3-A1-03): persönliches Schichtende „HH:MM“ (Standard) bzw. nur für heute; null = keins
+  shiftEnd: z.string().regex(HHMM_RE).nullable().optional(),
+  shiftEndToday: z.string().regex(HHMM_RE).nullable().optional(),
 }).strict();
 
 /**
@@ -34,13 +39,15 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
   }
   const u = await prisma.user.findUnique({ where: { id } });
   if (!u || u.role !== "room_attendant") return NextResponse.json({ error: "Housekeeper nicht gefunden.", code: "USER_NOT_FOUND" }, { status: 404 });
-  const { homeFloors, hkRestrictions, ...rest } = parsed.data;
+  const { homeFloors, hkRestrictions, shiftEndToday, ...rest } = parsed.data;
   await prisma.user.update({
     where: { id },
     data: {
       ...rest,
       ...(homeFloors ? { homeFloors: [...new Set(homeFloors)].join(",") } : {}),
       ...(hkRestrictions ? { hkRestrictions: [...new Set(hkRestrictions)].join(",") } : {}),
+      // „heute bis“ gilt nur am Betriebstag (shiftEndOn), danach wieder der Standard
+      ...(shiftEndToday !== undefined ? { shiftEndToday, shiftEndOn: shiftEndToday ? berlinToday() : null } : {}),
     },
   });
   await audit({ action: "HK_PROFILE_UPDATED", userId: auth.session.userId, meta: { hkId: id, fields: Object.keys(parsed.data) } });
