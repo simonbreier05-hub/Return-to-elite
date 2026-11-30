@@ -161,7 +161,9 @@ function GlassSupervisorList({ data, open, toggle, flash, stand, error, roomRef,
     if (room.laundry) markers.push({ kind: "laundry", label: t("lists.laundry") });
     const status = uiStatusForRoom(room.status as RoomStatus, { paused: !!room.pause });
     const traces = Array.isArray(room.traces) ? room.traces : [];
-    const extra: { label: string; tone: "accent" | "info" | "success" | "warning" | "neutral" }[] = [];
+    const extra: { label: string; tone: "accent" | "info" | "success" | "warning" | "danger" | "neutral" }[] = [];
+    // F10: verwaist (Kraft krank/abgemeldet oder nach Schichtende) — wie in RoomRowView, vorn und mit Text
+    if (room.orphaned) extra.push({ label: t(room.orphaned === "SICK" ? "orphaned.sick" : "orphaned.shiftEnd"), tone: "danger" });
     if (room.kind === "ARRIVAL") extra.push(room.status === "INSPECTED" ? { label: t("lists.arrivalReleased"), tone: "success" } : { label: t("lists.precheckArrival"), tone: "accent" });
     if (room.kind === "DEPARTURE") extra.push({ label: t("lists.precheckNoted"), tone: "neutral" });
     if (traces.length) extra.push({ label: t("lists.rowTraces", { n: traces.length }), tone: "info" });
