@@ -104,6 +104,8 @@ export async function escalateBacklog(now: Date, s: SettingsShape): Promise<stri
     select: { roomId: true },
   })).map((a) => a.roomId));
   const bucket = Math.floor(now.getTime() / (30 * 60_000));
+  // DM-Meldung einmal für alle Gruppen über der Schwelle (eine Etage mit zwei Supervisoren erschiene sonst doppelt)
+  const dmItems = new Map<string, { id: string; number: string; floor: number }>();
   for (const g of await groupBySupervisor(clean)) {
     if (g.items.length < s.releaseQueueBacklogThreshold) continue;
     const vars = { n: g.items.length, floors: floorsText(g.items) };
@@ -112,21 +114,33 @@ export async function escalateBacklog(now: Date, s: SettingsShape): Promise<stri
       message: `${g.items.length} Zimmer auf Etage ${vars.floors} sind gereinigt und warten auf die Freigabe.`,
       dedupeKey: `RELEASE_QUEUE_BACKLOG:${bucket}:${g.supId ?? "-"}`,
     })) created.push("RELEASE_QUEUE_BACKLOG");
-    const arr = g.items.filter((r) => arrivalRooms.has(r.id));
-    if (arr.length && await send({ targetRole: "duty_manager", targetUserId: null }, {
-      type: "RELEASE_QUEUE_BACKLOG", level: "warning", key: "notify.releaseBacklogArrival", vars: { ...vars, rooms: roomsText(arr) },
-      message: `${g.items.length} Zimmer auf Etage ${vars.floors} warten auf die Freigabe — Anreise-Zimmer dabei: ${roomsText(arr)}.`,
-      dedupeKey: `RELEASE_QUEUE_BACKLOG:${bucket}:${g.supId ?? "-"}:DM`,
+    if (g.items.some((r) => arrivalRooms.has(r.id))) for (const r of g.items) dmItems.set(r.id, r);
+  }
+  const all = [...dmItems.values()].sort((a, b) => a.number.localeCompare(b.number, "de", { numeric: true }));
+  const arr = all.filter((r) => arrivalRooms.has(r.id));
+  if (arr.length) {
+    const vars = { n: all.length, floors: floorsText(all), rooms: roomsText(arr) };
+    if (await send({ targetRole: "duty_manager", targetUserId: null }, {
+      type: "RELEASE_QUEUE_BACKLOG", level: "warning", key: "notify.releaseBacklogArrival", vars,
+      message: `${all.length} Zimmer auf Etage ${vars.floors} warten auf die Freigabe — Anreise-Zimmer dabei: ${vars.rooms}.`,
+      dedupeKey: `RELEASE_QUEUE_BACKLOG:${bucket}:DM`,
     })) created.push("RELEASE_QUEUE_BACKLOG");
   }
   return created;
 }
 
-/** Letzter Zeitstempel (Simulationsuhr) einer Meldung mit diesem Präfix — Schlüssel endet auf `:<ms>`. */
-async function lastStamp(prefix: string): Promise<number | null> {
-  const rows = await prisma.notification.findMany({ where: { dedupeKey: { startsWith: prefix } }, select: { dedupeKey: true } });
-  const ts = rows.map((r) => Number(r.dedupeKey!.slice(prefix.length))).filter(Number.isFinite);
-  return ts.length ? Math.max(...ts) : null;
+/** Letzte Meldung (Simulationsuhr) mit diesem Präfix — Schlüssel endet auf `:<ms>`; dazu ihre Zimmernummern (`messageVars.rooms`). */
+async function lastStamp(prefix: string): Promise<{ ts: number; rooms: Set<string> } | null> {
+  const rows = await prisma.notification.findMany({ where: { dedupeKey: { startsWith: prefix } }, select: { dedupeKey: true, messageVars: true } });
+  let best: { ts: number; rooms: Set<string> } | null = null;
+  for (const r of rows) {
+    const ts = Number(r.dedupeKey!.slice(prefix.length));
+    if (!Number.isFinite(ts) || (best && best.ts >= ts)) continue;
+    let rooms: unknown = "";
+    try { rooms = (JSON.parse(r.messageVars ?? "{}") as { rooms?: unknown }).rooms; } catch { /* alte Zeile ohne Werte */ }
+    best = { ts, rooms: new Set(String(rooms ?? "").split(",").map((x) => x.trim()).filter(Boolean)) };
+  }
+  return best;
 }
 
 /**
@@ -142,7 +156,9 @@ export async function remindOrphaned(now: Date, s: SettingsShape): Promise<strin
   for (const g of await groupBySupervisor(orphaned)) {
     const prefix = `ROOMS_ORPHANED:${date}:${g.supId ?? "-"}:`;
     const last = await lastStamp(prefix);
-    if (last !== null && now.getTime() - last < every) continue;
+    // neu verwaistes Zimmer (nicht in der letzten Erinnerung) → sofort, sonst erst nach dem Intervall
+    const grown = !!last && g.items.some((o) => !last.rooms.has(o.number));
+    if (last && !grown && now.getTime() - last.ts < every) continue;
     const names = [...new Set(g.items.map((o) => o.hkName))].join(", ");
     const vars = { n: g.items.length, rooms: roomsText(g.items), names };
     if (await send(targetOf(g.supId), {

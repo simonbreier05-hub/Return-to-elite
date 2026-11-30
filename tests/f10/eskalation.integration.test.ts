@@ -144,6 +144,27 @@ describe("V3-A1-09 Freigabe-Rückstau je Etage", () => {
   });
 });
 
+describe("V3-A1-09 Rückstau: Etage mit zwei Supervisoren", () => {
+  it("DM bekommt „Anreise im Rückstau“ nur einmal", async () => {
+    await reset();
+    await prisma.user.update({ where: { id: ids.sup4 }, data: { assignedFloors: "3,4" } });
+    try {
+      await prisma.room.updateMany({ where: { number: { in: ["301", "302", "303", "304", "305"] } }, data: { status: "CLEAN" } });
+      await prisma.arrival.create({ data: { roomId: ids.r303, guestName: GUEST, eta: at("15:00"), createdById: ids.fo } });
+      await escalateBacklog(at("10:00"), s);
+      const list = await notes("RELEASE_QUEUE_BACKLOG");
+      expect(list.filter((n) => n.targetRole === "supervisor")).toHaveLength(2);
+      const dm = list.filter((n) => n.targetRole === "duty_manager");
+      expect(dm).toHaveLength(1);
+      expect(dm[0].message).toContain("5 Zimmer");
+      expect(dm[0].message).toContain("303");
+      await noGuestName();
+    } finally {
+      await prisma.user.update({ where: { id: ids.sup4 }, data: { assignedFloors: "4" } });
+    }
+  });
+});
+
 describe("V3-A1-02 Krankmeldung → verwaist + Erinnerung", () => {
   it("offene Zimmer der kranken Kraft sind verwaist, Erinnerung alle 30 Min bis umverteilt — keine Auto-Umverteilung", async () => {
     await reset();
@@ -173,6 +194,23 @@ describe("V3-A1-02 Krankmeldung → verwaist + Erinnerung", () => {
     await remindOrphaned(at("10:30"), s);
     list = await notes("ROOMS_ORPHANED");
     expect(list).toHaveLength(2);
+  });
+
+  it("neu verwaistes Zimmer → sofort erinnern, nicht erst nach 30 Min", async () => {
+    await reset();
+    await prisma.user.update({ where: { id: ids.hkA }, data: { sickDate: D, absentDate: D } });
+    await prisma.room.update({ where: { id: ids.r310 }, data: { status: "DIRTY", assignedToId: ids.hkA, assignedOn: D } });
+    await remindOrphaned(at("09:00"), s);
+    expect(await notes("ROOMS_ORPHANED")).toHaveLength(1);
+    await remindOrphaned(at("09:05"), s); // nichts Neues → wartet
+    expect(await notes("ROOMS_ORPHANED")).toHaveLength(1);
+    await prisma.room.update({ where: { id: ids.r311 }, data: { status: "DIRTY", assignedToId: ids.hkA, assignedOn: D } });
+    await remindOrphaned(at("09:10"), s); // 311 kam dazu → sofort
+    const list = await notes("ROOMS_ORPHANED");
+    expect(list).toHaveLength(2);
+    expect(list[1].message).toContain("310, 311");
+    await remindOrphaned(at("09:20"), s); // gleiche Zimmer → wieder Intervall
+    expect(await notes("ROOMS_ORPHANED")).toHaveLength(2);
   });
 
   it("Kennzeichen in Liste und Zimmerfenster", () => {

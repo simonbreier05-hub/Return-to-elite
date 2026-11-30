@@ -42,14 +42,20 @@ export function usePlanungTeam(date: string | null) {
   const pickFloor = useCallback((floor: number, id: string) => setFloorSel((f) => ({ ...f, [floor]: id })), []);
 
   /** F10: Schichtende nur für heute („heute bis“, leer = Standard); danach Bedarf/Ziele neu laden, Auswahl bleibt. */
+  const shiftSaves = useRef<Promise<unknown>>(Promise.resolve());
   const setShiftEnd = useCallback(async (id: string, value: string | null): Promise<boolean> => {
     if (!date) return false;
     setError(null);
-    try {
-      await api(`/api/housekeepers/${id}`, { method: "PATCH", body: { shiftEndToday: value } });
-      setState(await api<TeamState>(`/api/planung/team?date=${date}`));
-      return true;
-    } catch (e) { setError(e instanceof Error ? e.message : "?"); return false; }
+    const run = (async () => {
+      try {
+        await api(`/api/housekeepers/${id}`, { method: "PATCH", body: { shiftEndToday: value } });
+        setState(await api<TeamState>(`/api/planung/team?date=${date}`));
+        return true;
+      } catch (e) { setError(e instanceof Error ? e.message : "?"); return false; }
+    })();
+    // „Weiter“ (saveTeam) wartet auf alle laufenden Schichtende-Speicherungen
+    shiftSaves.current = Promise.all([shiftSaves.current, run]);
+    return run;
   }, [date]);
 
   const targets = useMemo(() => (state ? state.members.hk.filter((h) => sel.hk.includes(h.id)).map((h) => h.target) : []), [state, sel.hk]);
@@ -61,7 +67,7 @@ export function usePlanungTeam(date: string | null) {
   const saveTeam = useCallback(async (): Promise<boolean> => {
     if (!date) return false;
     setSaving(true); setError(null);
-    try { await api("/api/planung/team", { method: "PUT", body: { date, ...sel } }); return true; }
+    try { await shiftSaves.current; await api("/api/planung/team", { method: "PUT", body: { date, ...sel } }); return true; }
     catch (e) { setError(e instanceof Error ? e.message : "?"); return false; } finally { setSaving(false); }
   }, [date, sel]);
 

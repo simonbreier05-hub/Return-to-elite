@@ -399,6 +399,9 @@ model Notification {
   acknowledged Boolean   @default(false) // Altbestand: vor O1 „gelesen für alle“; neu wird nur noch NotificationRead geschrieben
   createdAt    DateTime  @default(now())
   reads        NotificationRead[]
+
+  // F10-Review (additiv): Ticker sucht jede Minute per dedupeKey (gleich/startsWith) — ohne Index Vollscan
+  @@index([dedupeKey])
 }
 
 // Paket O1 (additiv): „gelesen“ je Person. Eine Zeile = diese Person hat diese Meldung gelesen/quittiert.
