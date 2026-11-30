@@ -29,7 +29,7 @@ describe("roomNumbersForFloor — real Hotel de Rome layout", () => {
     expect(roomNumbersForFloor(2)).toHaveLength(36);
     expect(roomNumbersForFloor(3)).toHaveLength(33);
     expect(roomNumbersForFloor(4)).toHaveLength(23);
-    expect(roomNumbersForFloor(5)).toHaveLength(15);
+    expect(roomNumbersForFloor(5)).toHaveLength(18); // F11: offizielle Zimmerliste v2.1
   });
 
   it("floor 1 starts at 101", () => {

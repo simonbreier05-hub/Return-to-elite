@@ -19,6 +19,7 @@ import { suggestionSignature, suggestRedistribution, type Move, type Suggestion 
 import type { Assignment, PlanInput, PlanResult } from "./types";
 import { keyed } from "@/lib/i18n/notificationText";
 import { alertSick } from "@/lib/notify/dmAlerts";
+import { hkPoolWhere } from "@/lib/planung/dayTeamPool";
 
 export interface ProposalPayload { input: PlanInput; result: PlanResult; generatedAt: string }
 
@@ -220,7 +221,7 @@ export async function listSuggestions(date: string) {
   const rows = await prisma.redistributionSuggestion.findMany({ where: { date, status: "OPEN" }, orderBy: { createdAt: "asc" } });
   const roomIds = rows.flatMap((r) => (JSON.parse(r.moves) as Move[]).map((m) => m.roomId));
   const rooms = await prisma.room.findMany({ where: { id: { in: roomIds } }, select: { id: true, number: true, floor: true } });
-  const users = await prisma.user.findMany({ where: { role: "room_attendant", hkActive: true }, select: { id: true, name: true } });
+  const users = await prisma.user.findMany({ where: await hkPoolWhere(date), select: { id: true, name: true } });
   const roomBy = new Map(rooms.map((r) => [r.id, r])), nameBy = new Map(users.map((u) => [u.id, u.name]));
   return {
     attendants: users,
@@ -249,7 +250,7 @@ export async function decideSuggestion(id: string, action: "confirm" | "reject",
   }
   const stored = JSON.parse(row.moves) as Move[];
   const toOf = new Map((override ?? []).map((o) => [o.roomId, o.toId]));
-  const attendants = new Set((await prisma.user.findMany({ where: { role: "room_attendant", hkActive: true }, select: { id: true } })).map((u) => u.id));
+  const attendants = new Set((await prisma.user.findMany({ where: await hkPoolWhere(row.date), select: { id: true } })).map((u) => u.id));
   let applied = 0, skipped = 0;
   const rooms: string[] = [];
   for (const m of stored) {

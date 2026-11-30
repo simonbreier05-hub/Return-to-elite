@@ -8,6 +8,7 @@ import { ROOM_STATUSES, type RoomStatus } from "@/lib/domain";
 import { checkTransition } from "@/lib/stateMachine";
 import { activePauses, type PauseView } from "@/lib/work/pauseData";
 import { sessionSeesMessages } from "@/lib/work/messages";
+import { hkPoolWhere } from "@/lib/planung/dayTeamPool";
 
 /** Status, die das Detail-Modal von sich aus anbietet. Gesperrt/Nacharbeit/Mangel haben eigene Wege (DND-Knopf, Mängelmeldung). */
 const OFFERED: RoomStatus[] = ["DIRTY", "IN_PROGRESS", "CLEAN", "INSPECTED", "GREEN_OPT_OUT", "OUT_OF_SERVICE", "OUT_OF_ORDER"];
@@ -37,6 +38,9 @@ export interface RoomDetail {
   canBlock: boolean;
   /** F4 (H3): `skill` = Stufe und Einschränkungen — nur für Supervisor/Duty Manager gefüllt, nie für andere Rollen. */
   attendants: { id: string; name: string; dailyNumber: number | null; skill?: { level: number; restrictions: string[] } }[];
+  /** F11 (V3-A1-04): erwartete Anreise ins Zimmer (nur Id, keine Gastdaten) und ob die Rolle sie bearbeiten darf (Front Office/DM). */
+  arrivalId: string | null;
+  canEditArrival: boolean;
 }
 
 /**
@@ -59,8 +63,9 @@ export async function getRoomDetail(idOrNumber: string, role: string, viewer?: {
     prisma.defect.findMany({ where: { roomId: room.id }, include: { workOrder: true, reportedBy: { select: { name: true, role: true } } }, orderBy: { createdAt: "desc" }, take: 5 }),
     prisma.guestRequest.findMany({ where: { roomId: room.id, status: { in: ["RECEIVED", "IN_PROGRESS"] } }, orderBy: { createdAt: "desc" }, take: 5 }),
     prisma.auditLog.findMany({ where: { roomId: room.id }, orderBy: { createdAt: "desc" }, take: 15 }),
-    prisma.user.findMany({ where: { role: "room_attendant", hkActive: true }, select: { id: true, name: true, dailyNumber: true, hkLevel: true, hkRestrictions: true }, orderBy: { name: "asc" } }),
+    prisma.user.findMany({ where: await hkPoolWhere(today), select: { id: true, name: true, dailyNumber: true, hkLevel: true, hkRestrictions: true }, orderBy: { name: "asc" } }),
   ]);
+  const arrival = await prisma.arrival.findFirst({ where: { roomId: room.id, status: "EXPECTED" }, select: { id: true }, orderBy: { createdAt: "desc" } });
   const [pauses, canMessage] = await Promise.all([activePauses("ROOM", [room.id]), viewer ? sessionSeesMessages(viewer, room.id) : Promise.resolve(role === "duty_manager")]);
   const userIds = [...new Set(audits.map((a) => a.userId).filter((x): x is string => !!x))];
   const users = new Map((await prisma.user.findMany({ where: { id: { in: userIds } }, select: { id: true, name: true } })).map((u) => [u.id, u.name]));
@@ -86,5 +91,8 @@ export async function getRoomDetail(idOrNumber: string, role: string, viewer?: {
     canBlock: checkTransition(role as never, room.status as RoomStatus, "BLOCKED").ok,
     attendants: attendants.map(({ hkLevel, hkRestrictions, ...a }) => (role === "supervisor" || role === "duty_manager"
       ? { ...a, skill: { level: hkLevel, restrictions: hkRestrictions ? hkRestrictions.split(",").filter(Boolean) : [] } } : a)),
+    arrivalId: arrival?.id ?? null,
+    // gleiche Regel wie PATCH /api/arrivals/[id]: alle Felder nur Front Office und Duty Manager
+    canEditArrival: role === "front_office" || role === "duty_manager",
   };
 }

@@ -54,6 +54,10 @@ export const NAV: Record<Role, NavEntry[]> = {
     { id: "house", labelKey: "nav.house", icon: "home", href: "/duty-manager", mobileRank: 1 },
     { id: "planning", labelKey: "nav.planning", icon: "calendar-days", href: "/planung", mobileRank: 2 },
     floorPlan(3, "nav.rooms"),
+    // F11 (V3-A1-12): Live-Board (= Supervisor-Übersicht, alle Etagen) direkt erreichbar, nicht nur über die Tagesplanung
+    { id: "liveBoard", labelKey: "nav.liveBoard", icon: "chart", href: "/supervisor", mobileRank: 7 },
+    // F11 (V3-A1-04): der DM bearbeitet Anreisen selbst (ETA, früher Check-in, „sofort nötig“, VIP) — derselbe Editor wie Front Office
+    { id: "arrivals", labelKey: "nav.arrivals", icon: "log-in", href: "/front-office", mobileRank: 8 },
     // Simon-Feedback 19.11.: gesperrte Zimmer und Zimmer-Aktionen von der Startseite in einen eigenen Punkt „Probleme“
     { id: "problems", labelKey: "nav.problems", icon: "triangle-alert", href: "/duty-manager/problems", mobileRank: 6 },
     messages(4),

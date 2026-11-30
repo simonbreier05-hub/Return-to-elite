@@ -27,7 +27,6 @@ import { GlassSelect, ReleaseQueueCard, StatusLegend, StatusTile } from "@/compo
 import { GlassRedistribution } from "@/components/supervisor/GlassRedistribution";
 import {
   BLOCK_REASON_SHORT,
-  HOTEL,
   type BlockReason,
   type NoteStatus,
   type RoomStatus,
@@ -36,6 +35,7 @@ import { useLocale } from "@/lib/i18n/LocaleContext";
 import { errorText } from "@/lib/i18n/errorText";
 import type { TKey } from "@/lib/i18n/translations";
 import HubMissingNotice, { type HubState } from "@/components/HubMissingNotice";
+import StaffingRequestButton from "@/components/team/StaffingRequestButton";
 import { TILE_UI } from "@/lib/ui/room-tile";
 import { withoutLeadingSymbol } from "@/lib/ui/hkHub";
 import {
@@ -340,6 +340,8 @@ export default function SupervisorView({ isDutyManager, mode = "home" }: { isDut
     <>
       <GlassRedistribution />
       <HubMissingNotice hub={hub} planner />
+      {/* F11 (V3-A1-10): Supervisor fordert beim DM zusätzliches Personal an */}
+      {!isDutyManager && <StaffingRequestButton />}
       {ticker && <Banner tone="accent" icon="zap" title={ticker} />}
       {error && (
         <div role="alert">
@@ -368,11 +370,8 @@ export default function SupervisorView({ isDutyManager, mode = "home" }: { isDut
   // Weitere Bereiche unter „Team heute“ (D3b: alle im Glas-Design, Inhalt und Verhalten unverändert).
   const below = (
     <>
-      {/* Dauerhafte Hinweise (Etagen-Bereich, Etage 5 geschätzt) unter „Team heute“, damit Kennzahlen und Team oben stehen (Figma) */}
+      {/* Dauerhafte Hinweise (Etagen-Bereich) unter „Team heute“, damit Kennzahlen und Team oben stehen (Figma) */}
       {floorScope && <Banner tone="info" icon="info" title={t("supervisor.floorScopeNotice", { floors: floorScope.join(", ") })} />}
-      {HOTEL.unconfirmedFloors.length > 0 && (
-        <Banner tone="warning" title={t("common.unconfirmedFloorNotice", { floors: HOTEL.unconfirmedFloors.join(", ") })} />
-      )}
       <PriorityBanner
         items={[
           {

@@ -3,6 +3,7 @@ import { FLOORS } from "@/lib/domain";
 import { parseAssignedFloors } from "@/lib/floors";
 import { isDone, listDay, loadRoomRows, type RoomRow } from "./dayRows";
 import { groupOf, GROUP_ORDER, type RoomGroup } from "./groups";
+import { hkPoolWhere } from "@/lib/planung/dayTeamPool";
 
 export interface SupRoom extends RoomRow { group: RoomGroup; changed: boolean }
 export interface SupHousekeeper {
@@ -57,7 +58,7 @@ async function dataAsOf(): Promise<string | null> {
 export async function getSupervisorList(session: { userId: string; role: string }, requestedFloors?: number[]): Promise<SupervisorList> {
   const floors = await floorsFor(session, requestedFloors);
   const date = await listDay();
-  const attendantsAll = await prisma.user.findMany({ where: { role: "room_attendant", hkActive: true }, orderBy: { name: "asc" }, select: { id: true, name: true, dailyNumber: true } });
+  const attendantsAll = await prisma.user.findMany({ where: await hkPoolWhere(date ?? undefined), orderBy: { name: "asc" }, select: { id: true, name: true, dailyNumber: true } });
   const base = { date, floors, noFloors: floors.length === 0, dataAsOf: await dataAsOf(), attendants: attendantsAll };
   if (!date || floors.length === 0) return { ...base, housekeepers: [], unassigned: [] };
 

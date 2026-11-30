@@ -11,6 +11,7 @@ import { Field, Glyph, SectionLabel } from "@/components/ui";
 import { cx, FOCUS_RING } from "@/components/ui/primitives";
 import { ACTION_LABEL, DEPTS, useRoomEdit } from "./useRoomEdit";
 import { guestStillInText } from "@/lib/ui/guestPresence";
+import { ArrivalEditLink } from "./ArrivalEditLink";
 
 const SELECT =
   "text-body-16 w-full min-h-(--size-touch-min) rounded-(--glass-radius-md) border border-border-subtle bg-surface-progress-track px-4 py-3 text-text-primary disabled:opacity-40";
@@ -59,6 +60,7 @@ export function RoomEditGlass({ room, onChanged }: { room: RoomDetail; onChanged
         <Glyph name="info" size={18} className="mt-px shrink-0" />
         {t("roomEdit.viewOnly")}
       </p>
+      <ArrivalEditLink room={room} glass />
       {e.msg && (
         <p role={e.msg.ok ? "status" : "alert"} className={cx("text-body-16 flex items-center gap-2", e.msg.ok ? "text-status-success-fg" : "text-status-danger-fg")}>
           <Glyph name={e.msg.ok ? "check" : "triangle-alert"} size={20} />

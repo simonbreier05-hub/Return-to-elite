@@ -85,6 +85,15 @@ export default function FrontOfficeView({ mode = "arrivals" }: { mode?: "arrival
   useEffect(() => {
     void load();
   }, [load]);
+  // F11 (V3-A1-04): Sprung aus dem Zimmerfenster (`?arrival=<id>`) öffnet diese Anreise direkt im Editor.
+  useEffect(() => {
+    try {
+      const id = new URLSearchParams(window.location.search).get("arrival");
+      if (id) setSelectedId(id);
+    } catch {
+      /* ohne Parameter normale Liste */
+    }
+  }, []);
 
   const upsert = (a: Record<string, unknown> | undefined) => {
     if (!a || typeof a.id !== "string") return;

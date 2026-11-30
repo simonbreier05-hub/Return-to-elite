@@ -177,7 +177,7 @@ export function roomsWithoutFloor(inventory: number, roomsOnFloors: number): num
 
 // ── Hinweise ──────────────────────────────────────────────────────────────
 
-export const HINT_KINDS = ["overload", "floors", "level", "unassigned", "plan"] as const;
+export const HINT_KINDS = ["overload", "band", "floors", "level", "unassigned", "plan"] as const;
 export type HintKind = (typeof HINT_KINDS)[number];
 
 export interface PlanHint {
@@ -190,12 +190,15 @@ export interface PlanHint {
   name?: string;
   count?: number;
   floors?: number[];
+  /** F11: Zimmer-Spanne der Kraft (Hinweis „band“). */
+  band?: { lo: number; hi: number };
   /** F9 (A7): Hinweis aus dem Vorschlag (`buildResult`) im Klartext — ohne Gastdaten. */
   text?: string;
 }
 
 export const HINT_UI: Record<HintKind, { icon: IconName; tone: Tone; labelKey: TKey }> = {
   overload: { icon: "triangle-alert", tone: "danger", labelKey: "tagesplan.hintOverload" },
+  band: { icon: "info", tone: "warning", labelKey: "tagesplan.hintBand" },
   floors: { icon: "list", tone: "warning", labelKey: "tagesplan.hintFloors" },
   level: { icon: "star", tone: "warning", labelKey: "tagesplan.hintLevel" },
   unassigned: { icon: "circle", tone: "accent", labelKey: "tagesplan.hintUnassigned" },
@@ -206,13 +209,18 @@ export const HINT_UI: Record<HintKind, { icon: IconName; tone: Tone; labelKey: T
 export interface LevelWarning { code: string; hkId?: string; roomIds?: string[]; message?: string }
 
 /** F9 (A7): Diese Vorschlags-Hinweise zeigt der Tagesplan schon über eigene Hinweise (Float, Stufe, Etagen). */
-const COVERED_CODES = new Set(["LEVEL1_DEMANDING", "FLOAT", "TOO_MANY_FLOORS"]);
+// F11 (V3-A1-14): ROOMS_OUT_OF_BAND kommt aus der Crew-Zählung (dieselbe Quelle wie die angezeigte Zuteilung), nie aus dem
+// gespeicherten Vorschlagstext — der kennt spätere Zuteilungen/begonnene Zimmer nicht („hat 12 Zimmer“ bei 15 zugeteilten).
+const COVERED_CODES = new Set(["LEVEL1_DEMANDING", "FLOAT", "TOO_MANY_FLOORS", "ROOMS_OUT_OF_BAND"]);
 
 export function planHints(input: { crew: CrewSummary[]; rooms: PlanRoom[]; levelWarnings?: LevelWarning[]; maxFloors?: number }): PlanHint[] {
   const maxFloors = input.maxFloors ?? MAX_FLOORS_HINT;
   const out: PlanHint[] = [];
   for (const c of input.crew) {
     if (c.state === "overload") out.push({ kind: "overload", crewId: c.id, name: c.name, count: c.rooms, floor: c.floors[0] });
+  }
+  for (const c of input.crew) {
+    if (c.rooms > 0 && (c.state === "high" || c.state === "low")) out.push({ kind: "band", crewId: c.id, name: c.name, count: c.rooms, band: c.band, floor: c.floors[0] });
   }
   for (const c of input.crew) {
     if (c.floors.length > maxFloors) out.push({ kind: "floors", crewId: c.id, name: c.name, count: c.floors.length, floors: c.floors, floor: c.floors[0] });

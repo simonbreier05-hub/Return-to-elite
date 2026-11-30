@@ -10,6 +10,7 @@ import { getSettings } from "@/lib/settings";
 import { bandTarget } from "./floorTeam";
 import { PLAN_FLOORS, pickDefaultTeam, type SavedTeam, type TeamSelection } from "./team";
 import { supervisorBadges, type HouseSupervisor } from "./model";
+import { hkPoolWhere } from "@/lib/planung/dayTeamPool";
 
 /**
  * Daten für die Planungstool-Schritte „Team" und „Etagen". Typ/Stufe der Housekeeper sind Beschäftigtendaten:
@@ -35,6 +36,8 @@ export interface TeamState {
   source: "today" | "previous" | "default";
   /** Etage → Supervisor-ID (nur Gewählte; sonst leer). */
   floorAssign: Record<number, string | null>;
+  /** F11: übrige Zimmermädchen (nicht aktiv) für „Kraft für heute hinzufügen“ — Name + Kennzeichen, kein Typ/Stufe. */
+  candidates: { id: string; name: string; inactive: boolean; absent: boolean }[];
 }
 
 async function readSaved(): Promise<SavedTeam | null> {
@@ -50,7 +53,7 @@ async function readSaved(): Promise<SavedTeam | null> {
 export async function getTeamState(date: string): Promise<TeamState> {
   const settings = await getSettings();
   const [hks, sups, hms] = await Promise.all([
-    prisma.user.findMany({ where: { role: "room_attendant", hkActive: true }, orderBy: { name: "asc" } }),
+    prisma.user.findMany({ where: await hkPoolWhere(date), orderBy: { name: "asc" } }),
     prisma.user.findMany({ where: { role: "supervisor" }, orderBy: { name: "asc" }, select: { id: true, name: true, assignedFloors: true } }),
     prisma.user.findMany({ where: { role: "houseman" }, orderBy: { name: "asc" }, select: { id: true, name: true } }),
   ]);
@@ -77,7 +80,9 @@ export async function getTeamState(date: string): Promise<TeamState> {
     if (!sel.selected.sup.includes(s.id)) continue;
     for (const f of parseAssignedFloors(s.assignedFloors)) floorAssign[f] = s.id;
   }
+  const others = await prisma.user.findMany({ where: { role: "room_attendant", id: { notIn: hks.map((u) => u.id) } }, select: { id: true, name: true, hkActive: true, absentDate: true, sickDate: true }, orderBy: { name: "asc" } });
   return {
+    candidates: others.map((u) => ({ id: u.id, name: u.name, inactive: !u.hkActive, absent: u.absentDate === date || u.sickDate === date })),
     date,
     hasPlan: day.rooms.length > 0,
     demand: { credits: Math.round(day.rooms.reduce((a, r) => a + r.credits, 0) * 10) / 10, rooms: day.rooms.length },
@@ -91,7 +96,7 @@ export async function getTeamState(date: string): Promise<TeamState> {
 /** „Heute anwesend" speichern: im Roster (Abwesenheitsdatum der Housekeeper) und als Auswahl für den nächsten Tag. */
 export async function saveTeam(date: string, sel: TeamSelection, userId: string) {
   const [hks, sups, hms] = await Promise.all([
-    prisma.user.findMany({ where: { role: "room_attendant", hkActive: true }, select: { id: true, absentDate: true, sickDate: true } }),
+    prisma.user.findMany({ where: await hkPoolWhere(date), select: { id: true, absentDate: true, sickDate: true } }),
     prisma.user.findMany({ where: { role: "supervisor" }, select: { id: true } }),
     prisma.user.findMany({ where: { role: "houseman" }, select: { id: true } }),
   ]);
@@ -129,3 +134,42 @@ export async function saveFloors(date: string, assign: Record<number, string>, u
 }
 
 export const todayBerlin = () => berlinDate(clockNow());
+
+/** F11: eine Person im „Team heute“ des Duty Managers — Rolle, Etagen, Schichtende; `kind` nur für Housekeeper (Beschäftigtendaten). */
+export interface DayTeamPerson { id: string; name: string; role: "HK" | "SUP" | "HM"; kind?: string; shiftEnd?: string | null; floors: number[]; rooms?: number }
+export interface DayTeamView {
+  date: string;
+  people: DayTeamPerson[];
+  /** Alle übrigen Zimmermädchen (auch nicht aktive und heute abgemeldete) für „Kraft für heute hinzufügen“. */
+  candidates: { id: string; name: string; inactive: boolean; absent: boolean }[];
+}
+
+/**
+ * F11 (V3-A1-10/12): „Team heute“ für Duty Manager/Supervisor — nur die für heute Gewählten (Tagesteam bzw. Vorbelegung);
+ * nicht gewählte Supervisoren/Hausmänner gelten als frei und erscheinen nicht. Etage: Supervisor dauerhaft, Hausmann nur am
+ * Tag `floorsOn`, Housekeeper = Etagen der heute zugeteilten Zimmer. Nur hinter `requireRole(["supervisor"])` aufrufen.
+ */
+export async function getDayTeamView(date: string): Promise<DayTeamView> {
+  const state = await getTeamState(date);
+  const sel = state.selected;
+  const [others, rooms] = await Promise.all([
+    prisma.user.findMany({ where: { id: { in: [...sel.sup, ...sel.hm] } }, select: { id: true, name: true, role: true, assignedFloors: true, floorsOn: true }, orderBy: { name: "asc" } }),
+    prisma.room.findMany({ where: { assignedToId: { in: sel.hk }, assignedOn: date }, select: { assignedToId: true, floor: true } }),
+  ]);
+  const floorsOf = new Map<string, Set<number>>();
+  for (const r of rooms) if (r.assignedToId) floorsOf.set(r.assignedToId, (floorsOf.get(r.assignedToId) ?? new Set()).add(r.floor));
+  const count = (id: string) => rooms.filter((r) => r.assignedToId === id).length;
+  const people: DayTeamPerson[] = [
+    ...others.filter((u) => u.role === "supervisor").map((u) => ({ id: u.id, name: u.name, role: "SUP" as const, floors: parseAssignedFloors(u.assignedFloors) })),
+    ...state.members.hk.filter((h) => sel.hk.includes(h.id)).map((h) => ({
+      id: h.id, name: h.name, role: "HK" as const, kind: h.kind, shiftEnd: h.shiftEnd, floors: [...(floorsOf.get(h.id) ?? [])].sort(), rooms: count(h.id),
+    })),
+    ...others.filter((u) => u.role === "houseman").map((u) => ({ id: u.id, name: u.name, role: "HM" as const, floors: u.floorsOn === date ? parseAssignedFloors(u.assignedFloors) : [] })),
+  ];
+  const all = await prisma.user.findMany({ where: { role: "room_attendant", id: { notIn: sel.hk } }, select: { id: true, name: true, hkActive: true, absentDate: true, sickDate: true }, orderBy: { name: "asc" } });
+  return {
+    date,
+    people,
+    candidates: all.map((u) => ({ id: u.id, name: u.name, inactive: !u.hkActive, absent: u.absentDate === date || u.sickDate === date })),
+  };
+}

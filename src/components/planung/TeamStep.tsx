@@ -4,6 +4,7 @@ import { useLocale } from "@/lib/i18n/LocaleContext";
 import type { TeamState } from "@/lib/planung/teamData";
 import type { TeamMissing, TeamSelection, Verdict } from "@/lib/planung/team";
 import CapacityBar from "./CapacityBar";
+import AddHkForToday, { type HkCandidate } from "@/components/team/AddHkForToday";
 
 type Group = keyof TeamSelection;
 
@@ -43,8 +44,8 @@ function ShiftEndInput({ name, value, isToday, onSave }: { name: string; value: 
 }
 
 export default function TeamStep({
-  state, sel, onToggle, verdict, missing, loading, previous, onShiftEnd,
-}: { state: TeamState | null; sel: TeamSelection; onToggle: (g: Group, id: string) => void; verdict: Verdict; missing: TeamMissing[]; loading: boolean; previous: boolean; onShiftEnd?: (id: string, value: string | null) => void }) {
+  state, sel, onToggle, verdict, missing, loading, previous, onShiftEnd, candidates, onHkAdded,
+}: { state: TeamState | null; sel: TeamSelection; onToggle: (g: Group, id: string) => void; verdict: Verdict; missing: TeamMissing[]; loading: boolean; previous: boolean; onShiftEnd?: (id: string, value: string | null) => void; candidates?: HkCandidate[]; onHkAdded?: () => void }) {
   const { t } = useLocale();
   if (loading || !state) return <p className="mt-3 text-sm text-pl-muted" role="status">{loading ? t("planungTool.saving") : t("planungTool.noPlanYet")}</p>;
   if (!state.hasPlan) return <p className="mt-3 text-sm text-pl-muted" role="status">{t("planungTool.noPlanYet")}</p>;
@@ -84,6 +85,8 @@ export default function TeamStep({
           </section>
         ))}
       </div>
+      {/* F11 (V3-A1-10): Kraft für heute aus ALLEN Zimmermädchen (auch nicht aktive/abgemeldete) */}
+      {candidates && onHkAdded && <div className="mt-3"><AddHkForToday candidates={candidates} onAdded={onHkAdded} /></div>}
       <p className="mb-3 mt-1 text-center text-label text-pl-muted md:hidden" aria-hidden>{t("planungTool.swipeHint")} →</p>
       <div className="pl-rise mt-3 rounded-[18px] border border-line-1 bg-night-600 p-4" style={{ ["--i" as string]: 5 }}>
         <CapacityBar need={verdict.need} have={verdict.have} needLabel={t("planungTool.needLabel")} haveLabel={t("planungTool.haveLabel")} ok={verdict.ok}

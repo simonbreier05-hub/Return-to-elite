@@ -12,6 +12,25 @@
 export type Locale = "de" | "en";
 
 const en = {
+  dayTeam: {
+    title: "Team today",
+    roleHK: "Room attendant",
+    roleSUP: "Supervisor",
+    roleHM: "Houseman",
+    floors: "Floor {{floors}}",
+    noFloor: "no floor",
+    until: "until {{time}}",
+    rooms: "{{n}} rooms",
+    noFloorHint: "{{n}} on duty without a floor",
+    empty: "Nobody selected for today yet.",
+    addLabel: "Add a room attendant for today",
+    addPick: "Choose a person",
+    addHint: "All room attendants, including inactive and absent ones. Only applies to today.",
+    addBtn: "Add",
+    added: "{{name}} is in today's team and can get rooms.",
+    inactive: "inactive",
+    absent: "absent today",
+  },
   common: {
     cancel: "Cancel",
     save: "Save",
@@ -1012,6 +1031,7 @@ const en = {
     hmOpenRoom: "Open room {{n}}",
   },
   roomEdit: {
+    editArrival: "Edit arrival (ETA, VIP …)",
     today: "Today",
     status: "Status",
     statusHint: "Only sensible next steps are offered.",
@@ -1305,6 +1325,8 @@ const en = {
     ftReasonLearned: "learned: changed like this on {{days}} of {{of}} planning days",
     ftReason: "recently on floor {{floor}} on {{days}} of {{of}} days",
     ftPickHint: "{{name}} selected: now tap floor(s).",
+    ftPickFirst: "Tap a person first, then their floor(s) — or tap a floor to choose a person.",
+    ftPickPersonFor: "Who takes floor {{floor}}?",
     ftPerHk: "{{n}} rooms/HK · target {{lo}}–{{hi}}",
     ftPeople: "Present today",
     ftOnFloors: "floor {{list}}",
@@ -1622,6 +1644,7 @@ const en = {
     other: "Other language…",
   },
   errors: {
+    HK_NOT_FOUND: "Room attendant not found.",
     RELEASE_SINGLE_ONLY: "Rooms are released one at a time.",
     NETWORK: "No connection — please try again.",
     GENERIC: "Something went wrong. Please try again.",
@@ -2045,6 +2068,7 @@ const en = {
     hintsN: "{{n}} notes",
     noHints: "No notes.",
     hintOverload: "{{name}}: overload ({{n}} rooms)",
+    hintBand: "{{name}}: {{n}} rooms, target {{target}}",
     hintFloors: "{{name}}: more than 2 floors ({{list}})",
     hintLevel: "{{name}}: level does not fit the room",
     hintUnassigned: "{{n}} rooms in the float (floor {{list}}) — please assign by hand",
@@ -2197,6 +2221,25 @@ const en = {
 } as const;
 
 const de = {
+  dayTeam: {
+    title: "Team heute",
+    roleHK: "Zimmermädchen",
+    roleSUP: "Supervisor",
+    roleHM: "Hausmann",
+    floors: "Etage {{floors}}",
+    noFloor: "ohne Etage",
+    until: "bis {{time}}",
+    rooms: "{{n}} Zimmer",
+    noFloorHint: "{{n}} im Dienst ohne Etage",
+    empty: "Für heute ist noch niemand gewählt.",
+    addLabel: "Kraft für heute hinzufügen",
+    addPick: "Person wählen",
+    addHint: "Alle Zimmermädchen, auch nicht aktive und heute abgemeldete. Gilt nur für heute.",
+    addBtn: "Hinzufügen",
+    added: "{{name}} ist heute im Team und kann Zimmer bekommen.",
+    inactive: "nicht aktiv",
+    absent: "heute abgemeldet",
+  },
   common: {
     cancel: "Abbrechen",
     save: "Speichern",
@@ -3197,6 +3240,7 @@ const de = {
     hmOpenRoom: "Zimmer {{n}} öffnen",
   },
   roomEdit: {
+    editArrival: "Anreise bearbeiten (ETA, VIP …)",
     today: "Heute",
     status: "Status",
     statusHint: "Es werden nur sinnvolle nächste Schritte angeboten.",
@@ -3490,6 +3534,8 @@ const de = {
     ftReasonLearned: "gelernt: an {{days}} von {{of}} Planungstagen so geändert",
     ftReason: "zuletzt an {{days}} von {{of}} Tagen auf Etage {{floor}}",
     ftPickHint: "{{name}} gewählt: jetzt Etage(n) antippen.",
+    ftPickFirst: "Erst Person antippen, dann Etage(n) — oder Etage antippen und Person wählen.",
+    ftPickPersonFor: "Wer übernimmt Etage {{floor}}?",
     ftPerHk: "{{n}} Zi./HK · Ziel {{lo}}–{{hi}}",
     ftPeople: "Heute anwesend",
     ftOnFloors: "Etage {{list}}",
@@ -3807,6 +3853,7 @@ const de = {
     other: "Andere Sprache …",
   },
   errors: {
+    HK_NOT_FOUND: "Zimmermädchen nicht gefunden.",
     RELEASE_SINGLE_ONLY: "Zimmer werden einzeln freigegeben.",
     NETWORK: "Keine Verbindung – bitte erneut versuchen.",
     GENERIC: "Etwas ist schiefgegangen. Bitte erneut versuchen.",
@@ -4230,6 +4277,7 @@ const de = {
     hintsN: "{{n}} Hinweise",
     noHints: "Keine Hinweise.",
     hintOverload: "{{name}}: Überlast ({{n}} Zimmer)",
+    hintBand: "{{name}}: {{n}} Zimmer, Ziel {{target}}",
     hintFloors: "{{name}}: mehr als 2 Etagen ({{list}})",
     hintLevel: "{{name}}: Stufe passt nicht zum Zimmer",
     hintUnassigned: "{{n}} Zimmer im Float (Etage {{list}}) — bitte von Hand zuteilen",

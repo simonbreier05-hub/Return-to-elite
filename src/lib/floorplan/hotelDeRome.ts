@@ -120,14 +120,13 @@ const FLOOR_4 = buildFloor(
   }
 );
 
-// Floor 5 (top floor) is the lowest-confidence read: a smaller, irregular
-// set of suites around two terraces. Numbers 531/536 are named on the
-// elevator wayfinding card but were not clearly legible on the plan photo
-// itself, so they are left out here rather than guessed — verify against
-// the original plan before treating this floor's room list as complete.
+// Floor 5 (top floor): a smaller, irregular set of suites around two terraces.
+// F11 (V3-A1-15): room list confirmed against the official room list v2.1
+// (`src/lib/rooms/roomList.ts`, 18 rooms; 501–512 do not exist) — 525, 531
+// and 532 were missing from the first plan-photo read.
 const FLOOR_5 = buildFloor(
   5,
-  ["514", "515", "517", "518", "519", "521", "522", "523", "524", "526", "529", "530", "533", "534", "535"],
+  ["514", "515", "517", "518", "519", "521", "522", "523", "524", "525", "526", "529", "530", "531", "532", "533", "534", "535"],
   {
     "518": { interconnectingGroup: ["519"] },
     "519": { interconnectingGroup: ["518"] },
@@ -148,14 +147,10 @@ export const FLOORS = [1, 2, 3, 4, 5] as const;
 export const HOTEL = {
   floors: FLOORS,
   /**
-   * Floor 5 is the one floor plan flagged above as the lowest-confidence
-   * read (a smaller, irregular suite layout; two numbers named on the
-   * elevator wayfinding card couldn't be confirmed on the plan itself and
-   * were left out rather than guessed). The UI surfaces this so it never
-   * presents that room list as fully verified — drop it once someone
-   * checks floor 5 against the original plan.
+   * Floors whose room list is not yet checked against the official room list. Empty since F11
+   * (V3-A1-15: floor 5 confirmed, 18 rooms) — the UI shows a warning banner only while this is non-empty.
    */
-  unconfirmedFloors: [5] as readonly number[],
+  unconfirmedFloors: [] as readonly number[],
   get totalRooms(): number {
     return FLOORS.reduce((n, f) => n + FLOOR_PLAN[f].length, 0);
   },
