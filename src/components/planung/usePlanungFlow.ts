@@ -41,6 +41,17 @@ export function usePlanungTeam(date: string | null) {
   }, []);
   const pickFloor = useCallback((floor: number, id: string) => setFloorSel((f) => ({ ...f, [floor]: id })), []);
 
+  /** F10: Schichtende nur für heute („heute bis“, leer = Standard); danach Bedarf/Ziele neu laden, Auswahl bleibt. */
+  const setShiftEnd = useCallback(async (id: string, value: string | null): Promise<boolean> => {
+    if (!date) return false;
+    setError(null);
+    try {
+      await api(`/api/housekeepers/${id}`, { method: "PATCH", body: { shiftEndToday: value } });
+      setState(await api<TeamState>(`/api/planung/team?date=${date}`));
+      return true;
+    } catch (e) { setError(e instanceof Error ? e.message : "?"); return false; }
+  }, [date]);
+
   const targets = useMemo(() => (state ? state.members.hk.filter((h) => sel.hk.includes(h.id)).map((h) => h.target) : []), [state, sel.hk]);
   const verdict = useMemo(() => capacityVerdict(state?.demand.rooms ?? 0, targets), [state, targets]);
   const missing = useMemo(() => teamMissing({ hk: sel.hk.length, sup: sel.sup.length }), [sel.hk.length, sel.sup.length]);
@@ -61,7 +72,7 @@ export function usePlanungTeam(date: string | null) {
     catch (e) { setError(e instanceof Error ? e.message : "?"); return false; } finally { setSaving(false); }
   }, [date, floorSel]);
 
-  return { state, sel, floorSel, loading, saving, error, load, toggle, pickFloor, verdict, missing, openFloors, chosenSups, saveTeam, saveFloors };
+  return { state, sel, floorSel, loading, saving, error, load, toggle, pickFloor, setShiftEnd, verdict, missing, openFloors, chosenSups, saveTeam, saveFloors };
 }
 
 export interface PlanResultView { counts: PlanCounts; warnings: { severity: "WARNING" | "INFO"; message: string }[] }

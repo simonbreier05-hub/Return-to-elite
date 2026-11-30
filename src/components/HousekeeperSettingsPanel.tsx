@@ -3,8 +3,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { api } from "@/components/api";
 import { useLocale } from "@/lib/i18n/LocaleContext";
-import { now as clockNow } from "@/lib/clock";
-import { berlinDate } from "@/lib/dayplan/time";
 import { AUTOPLAN_WEIGHTS } from "@/lib/autoplan/weights";
 import { HK_RESTRICTIONS, HK_TYPES } from "@/lib/autoplan/types";
 import { DEFAULT_LINEN_CYCLE_DAYS, DEFAULT_SETTINGS, ROOM_TYPES } from "@/lib/domain";
@@ -18,7 +16,6 @@ const WEIGHT_KEYS = Object.keys(AUTOPLAN_WEIGHTS) as (keyof typeof AUTOPLAN_WEIG
 /** Einstellungen: Stammdaten der Housekeeper (Typ, Stufe, Stammetagen, Tagesziel) und Regeln/Gewichte des Zuteilungsvorschlags. Nur Supervisor/Duty Manager. */
 export default function HousekeeperSettingsPanel() {
   const { t } = useLocale();
-  const today = berlinDate(clockNow());
   const [hks, setHks] = useState<Hk[]>([]);
   const [settings, setSettings] = useState<Record<string, number>>({ ...DEFAULT_SETTINGS });
   const [weights, setWeights] = useState<Record<string, number>>({ ...AUTOPLAN_WEIGHTS });
@@ -76,13 +73,10 @@ export default function HousekeeperSettingsPanel() {
                     onBlur={(e) => patchHk(h.id, { dailyTarget: e.target.value === "" ? null : Number(e.target.value) })} />
                 </td>
                 <td className="pe-3">
-                  {/* F10 (V3-A1-03): persönliches Schichtende (Standard) und Abweichung nur für heute; leer = Hausregel */}
+                  {/* F10 (V3-A1-03): persönliches Schichtende (Standard); „heute bis“ setzt der Supervisor im Planungstool (Team-Schritt) */}
                   <div className="flex flex-col gap-1">
                     <label className="flex items-center gap-1 text-xs">{t("hk.shiftEndDefault")}
                       <input className={`${input} w-24`} type="time" defaultValue={h.shiftEnd ?? ""} onBlur={(e) => patchHk(h.id, { shiftEnd: e.target.value || null })} />
-                    </label>
-                    <label className="flex items-center gap-1 text-xs">{t("hk.shiftEndToday")}
-                      <input className={`${input} w-24`} type="time" defaultValue={h.shiftEndOn === today ? h.shiftEndToday ?? "" : ""} onBlur={(e) => patchHk(h.id, { shiftEndToday: e.target.value || null })} />
                     </label>
                   </div>
                 </td>
