@@ -78,6 +78,8 @@ function LiveRoomModalInner({ roomRef, onClose, onChanged }: { roomRef: string; 
     isCheckoutToday: room.isCheckoutToday, openNotesCount: room.notes.filter((n) => n.status === "OPEN").length,
     assignedTo: room.assignedTo, arrivals: [], notes: room.notes, defects: room.defects, guestDndActive: room.guestDndActive, guestRequests: room.guestRequests,
     pause: room.pause,
+    // F10: „Verwaist“-Kennzeichen im Zimmerfenster (hell + Glas) — kommt nur aus /detail (Supervisor/DM)
+    orphaned: room.orphaned,
   };
   // Supervisor/Duty Manager sehen die Pause mit Grund und können fortsetzen (oder ein begonnenes Zimmer pausieren).
   const pauseCtl = (room.pause || room.status === "IN_PROGRESS") && (
