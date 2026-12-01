@@ -20,6 +20,7 @@ interface Thresholds {
   releaseQueueBacklogThreshold: number;
   etaRepeatMinutes: number;
   orphanReminderMinutes: number;
+  pauseTargetMinutes: number;
   shiftEndWarnMinutes: number;
   roomsPerAttendantMin: number;
   roomsPerAttendantMax: number;
@@ -54,7 +55,7 @@ const WEIGHT_LABELS: Record<string, { titleKey: TKey; hintKey: TKey }> = {
   etaSoonWindowMinutes: { titleKey: "weightLabels.etaSoonWindowMinutes.title", hintKey: "weightLabels.etaSoonWindowMinutes.hint" },
 };
 
-type ThresholdKey = "blockedRecheckMinutes" | "welfareCheckMinutes" | "etaWarningMinutes" | "releaseQueueBacklogThreshold" | "etaRepeatMinutes" | "orphanReminderMinutes" | "shiftEndWarnMinutes";
+type ThresholdKey = "blockedRecheckMinutes" | "welfareCheckMinutes" | "etaWarningMinutes" | "releaseQueueBacklogThreshold" | "etaRepeatMinutes" | "orphanReminderMinutes" | "shiftEndWarnMinutes" | "pauseTargetMinutes";
 type StaffingKey = "roomsPerAttendantMin" | "roomsPerAttendantMax" | "attendantPoolMax" | "roomInventory";
 
 const THRESHOLD_LABELS: Record<ThresholdKey, { titleKey: TKey; hintKey: TKey; unitKey: TKey }> = {
@@ -64,6 +65,7 @@ const THRESHOLD_LABELS: Record<ThresholdKey, { titleKey: TKey; hintKey: TKey; un
   releaseQueueBacklogThreshold: { titleKey: "thresholdLabels.releaseQueueBacklogThreshold.title", hintKey: "thresholdLabels.releaseQueueBacklogThreshold.hint", unitKey: "thresholdLabels.rooms" },
   etaRepeatMinutes: { titleKey: "thresholdLabels.etaRepeatMinutes.title", hintKey: "thresholdLabels.etaRepeatMinutes.hint", unitKey: "common.minutesShort" },
   orphanReminderMinutes: { titleKey: "thresholdLabels.orphanReminderMinutes.title", hintKey: "thresholdLabels.orphanReminderMinutes.hint", unitKey: "common.minutesShort" },
+  pauseTargetMinutes: { titleKey: "thresholdLabels.pauseTargetMinutes.title", hintKey: "thresholdLabels.pauseTargetMinutes.hint", unitKey: "common.minutesShort" },
   shiftEndWarnMinutes: { titleKey: "thresholdLabels.shiftEndWarnMinutes.title", hintKey: "thresholdLabels.shiftEndWarnMinutes.hint", unitKey: "common.minutesShort" },
 };
 

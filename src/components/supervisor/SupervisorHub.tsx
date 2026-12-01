@@ -38,6 +38,10 @@ export interface SupervisorHubProps {
   only?: ReactNode;
   /** Weitere Bereiche unter „Team heute“. */
   below?: ReactNode;
+  /** F12 (V3-A1-11): Supervisor-Karten in „Team heute“ (gleiche Karten wie beim DM). */
+  supervisorCards?: ReactNode;
+  /** F12 (V3-A1-08): laufende Pause je Kraft (Id → ISO-Beginn) — die Kachel zeigt „Pause seit HH:MM“. */
+  pausedSince?: Record<string, string>;
   /** Detail (`DetailContainer`): ab 1280 px als Panel rechts, darunter Einschub/Sheet. */
   detail: ReactNode;
   detailOpen: boolean;
@@ -98,7 +102,9 @@ export function SupervisorHub(p: SupervisorHubProps) {
                 total={r.total}
                 progressLabel={t("supHub.progress", { done: r.done, total: r.total })}
                 credits={fmt.number(r.credits, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}
-                pill={{ label: t(STATUS_UI[r.status].labelKey), tone: r.status === "open" ? "neutral" : r.status === "done" ? "success" : "info" }}
+                pill={p.pausedSince?.[r.id]
+                  ? { label: t("dmAttention.pauseSince", { time: fmt.time(p.pausedSince[r.id]) }), tone: "warning" }
+                  : { label: t(STATUS_UI[r.status].labelKey), tone: r.status === "open" ? "neutral" : r.status === "done" ? "success" : "info" }}
                 selected={r.id === p.selectedAttendantId}
                 aria-label={`${r.number} ${r.name}, ${t("supHub.progress", { done: r.done, total: r.total })}, ${t(STATUS_UI[r.status].labelKey)}`}
                 onClick={() => p.onSelectAttendant(r.id)}
@@ -133,6 +139,8 @@ export function SupervisorHub(p: SupervisorHubProps) {
       ) : (
         p.roster.length > 0 && <p className="text-body-16 text-text-muted">{t("supHub.pickPerson")}</p>
       )}
+
+      {p.supervisorCards}
 
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
         <Button variant="secondary" icon="refresh" onClick={p.onMoveRooms} className={phone ? "w-full" : undefined}>

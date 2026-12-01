@@ -37,6 +37,9 @@ import type { TKey } from "@/lib/i18n/translations";
 import HubMissingNotice, { type HubState } from "@/components/HubMissingNotice";
 import StaffingRequestButton from "@/components/team/StaffingRequestButton";
 import { TILE_UI } from "@/lib/ui/room-tile";
+import { SupervisorCards } from "@/components/dutymanager/SupervisorCards";
+import { useDmAttention } from "@/components/dutymanager/useDmAttention";
+import type { SupervisorCard } from "@/lib/dm/attention";
 import { withoutLeadingSymbol } from "@/lib/ui/hkHub";
 import {
   roomCreditOf,
@@ -165,6 +168,9 @@ export default function SupervisorView({ isDutyManager, mode = "home" }: { isDut
   // Arrivals are nested inside the room payload and cannot be patched from an
   // arrival event alone, so those fall back to a coalesced refetch.
   const refetchSoon = useCoalescedRefetch(load, 2000);
+  // F12 (V3-A1-08/11): Supervisor-Karten + laufende Pausen für „Team heute“ (live, eigene Ereignisse).
+  const supTeam = useDmAttention<{ supervisors: SupervisorCard[]; pauses: { userId: string; since: string }[] }>("/api/team/supervisors");
+  const pausedSince = useMemo(() => Object.fromEntries((supTeam.data?.pauses ?? []).map((x) => [x.userId, x.since])), [supTeam.data]);
 
   useSocket({
     "app:resync": () => { refetchSoon(); creditsSoon(); },
@@ -507,6 +513,8 @@ export default function SupervisorView({ isDutyManager, mode = "home" }: { isDut
   return (
     <div className="theme-glass">
       <SupervisorHub
+        supervisorCards={supTeam.data ? <SupervisorCards cards={supTeam.data.supervisors} /> : null}
+        pausedSince={pausedSince}
         kpis={kpis}
         onKpi={onKpi}
         roster={roster}

@@ -25,6 +25,8 @@ export interface DutyHouseProps {
   open: (key: GlanceKey) => void;
   /** Hinweise ganz oben (Tagesplan fehlt, Fehler). */
   notices?: ReactNode;
+  /** F12: „Braucht Aufmerksamkeit“ — direkt unter den Hinweisen, vor allem anderen. */
+  attention?: ReactNode;
 }
 
 interface Tile { key: GlanceKey; label: string; value: string | number; icon: IconName; attention?: boolean }
@@ -34,7 +36,7 @@ interface Tile { key: GlanceKey; label: string; value: string | number; icon: Ic
  * Fortschritt je Etage, Planstatus. Reine Darstellung — alle Zahlen kommen fertig von `app/duty-manager/view.tsx`
  * (gleiche Quellen wie vorher); jede Kachel öffnet dieselbe Detailansicht wie bisher.
  */
-export function DutyHouse({ numbers, kpis, rooms, unassignedFloors, plan, open, notices }: DutyHouseProps) {
+export function DutyHouse({ numbers, kpis, rooms, unassignedFloors, plan, open, notices, attention }: DutyHouseProps) {
   const { t, fmt } = useLocale();
   const bp = useBreakpoint() ?? "tablet";
   const phone = bp === "phone";
@@ -87,6 +89,7 @@ export function DutyHouse({ numbers, kpis, rooms, unassignedFloors, plan, open, 
   return (
     <div className="flex min-w-0 flex-col gap-4 sm:gap-6">
       {notices}
+      {attention}
 
       <GlassCard as="section" aria-labelledby="dm-occ-title" className="flex flex-col gap-5">
         <div className={cx("flex gap-4", phone ? "flex-col" : "items-end justify-between")}>
@@ -114,7 +117,16 @@ export function DutyHouse({ numbers, kpis, rooms, unassignedFloors, plan, open, 
         {numbers && <ProgressBar value={numbers.occupied} max={numbers.inventory} label={t("dmHub.occupiedRooms", { n: numbers.occupied, total: numbers.inventory })} />}
       </GlassCard>
 
-      <div className={grid}>{main.map(tile)}</div>
+
+      {/* F12: „Heute auf einen Blick“ = alle Kacheln (Anreisen/Abreisen/DND/Mängel, Tageszahlen, Aufgaben) in einem Abschnitt, vor „Fortschritt je Etage“. */}
+      <section aria-label={t("dutyManager.dashboardTitle")} className="flex flex-col gap-3" data-testid="dm-glance">
+        <SectionLabel as="h2" icon="calendar-days" title={t("dutyManager.dashboardTitle")} />
+        <div className={grid}>{[...main, ...day, ...more].map(tile)}</div>
+        {numbers && numbers.notCleaned.total > 0 && (
+          <Banner tone="info" icon="info" title={t("dayNumbers.notCleaned", { n: numbers.notCleaned.total, reasons: reasonsText(numbers, t) })} />
+        )}
+        {numbers && numbers.outsideTeam > 0 && <Banner tone="warning" title={t("dayNumbers.outsideTeam", { n: numbers.outsideTeam })} />}
+      </section>
 
       <GlassCard as="section" aria-labelledby="dm-floors-title" className="flex flex-col gap-4">
         <h2 id="dm-floors-title" className="text-title-22 text-text-primary">{t("dmHub.floorsTitle")}</h2>
@@ -133,18 +145,6 @@ export function DutyHouse({ numbers, kpis, rooms, unassignedFloors, plan, open, 
         </ul>
       </GlassCard>
 
-      {day.length > 0 && (
-        <section aria-label={t("dutyManager.dashboardTitle")} className="flex flex-col gap-3">
-          <SectionLabel as="h2" icon="calendar-days" title={t("dutyManager.dashboardTitle")} />
-          <div className={grid}>{day.map(tile)}</div>
-          {numbers && numbers.notCleaned.total > 0 && (
-            <Banner tone="info" icon="info" title={t("dayNumbers.notCleaned", { n: numbers.notCleaned.total, reasons: reasonsText(numbers, t) })} />
-          )}
-          {numbers && numbers.outsideTeam > 0 && <Banner tone="warning" title={t("dayNumbers.outsideTeam", { n: numbers.outsideTeam })} />}
-        </section>
-      )}
-
-      <div className={grid}>{more.map(tile)}</div>
     </div>
   );
 }

@@ -10,6 +10,7 @@ import { dayTileRows, type DayTileKey } from "@/lib/dayplan/glanceDetails";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { useGlassMode } from "@/components/shell/GlassMode";
 import type { TKey } from "@/lib/i18n/translations";
+import type { DndInfo } from "@/lib/dm/attention";
 
 /** Daten hinter den Kacheln (dieselben, aus denen die Zahlen kommen) — für die Detailansicht. */
 export interface GlanceSource {
@@ -68,7 +69,7 @@ export function GlanceTitle({ title, fold }: { title: string; fold?: { collapsed
   );
 }
 
-export default function TodayAtAGlance({ title, numbers, kpis, source, variant = "dutyManager", extraKpi, onChanged, children, glass, collapsible }: {
+export default function TodayAtAGlance({ title, numbers, kpis, source, variant = "dutyManager", extraKpi, onChanged, children, glass, collapsible, dndInfo }: {
   title?: string;
   numbers: DayNumbers | null;
   kpis: GlanceKpis | null;
@@ -86,8 +87,10 @@ export default function TodayAtAGlance({ title, numbers, kpis, source, variant =
   glass?: (open: (key: GlanceKey) => void) => ReactNode;
   /** Kopfzeile als Knopf zum Ein-/Ausklappen (Supervisor-Startansicht). */
   collapsible?: boolean;
+  /** F12: wer DND gesetzt hat und seit wann (aus `/api/dm/attention`) — für die DND-Detailansicht. */
+  dndInfo?: DndInfo[];
 }) {
-  const { t } = useLocale();
+  const { t, fmt } = useLocale();
   const detail = useGlanceDetail<Key>();
   const content = detail.key ? buildContent(detail.key) : null;
 
@@ -114,8 +117,16 @@ export default function TodayAtAGlance({ title, numbers, kpis, source, variant =
         return { title: label(key), sections: [{ items: rooms.filter((r) => (r.arrivals?.length ?? 0) > 0).map((r) => roomItem(r, `${t("glance.arrivalsCount", { n: r.arrivals?.length ?? 0 })} · ${status(r.status)}`)) }] };
       case "departures":
         return { title: label(key), sections: [{ items: rooms.filter((r) => r.isCheckoutToday).map((r) => roomItem(r, status(r.status))) }] };
-      case "dnd":
-        return { title: label(key), sections: [{ items: rooms.filter((r) => r.status === "BLOCKED" && r.blockReason === "DND").map((r) => roomItem(r, status(r.status))) }] };
+      case "dnd": {
+        // F12 (V3-A1-07): dieselbe Zählung wie die Supervisor-Kachel (Personal- und Gast-DND), mit „gesetzt von · seit“.
+        const info = new Map((dndInfo ?? []).map((d) => [d.roomId, d]));
+        const src = { GUEST: t("glance.dndGuest"), STAFF: t("glance.dndStaff"), BOTH: t("glance.dndBoth") };
+        return { title: label(key), sections: [{ items: dndBlockedSummary(rooms).dnd.map((r) => {
+          const d = info.get(r.id);
+          const who = d ? (d.source === "STAFF" ? d.setBy ?? t("dmAttention.dndUnknown") : d.source === "GUEST" ? t("dmAttention.dndGuest") : `${t("dmAttention.dndGuest")}, ${d.setBy ?? t("dmAttention.dndUnknown")}`) : null;
+          return roomItem(r, who && d?.since ? t("dmAttention.dndBy", { who, time: fmt.time(d.since) }) : src[r.source], "accent");
+        }) }] };
+      }
       case "dndBlocked": {
         const s = dndBlockedSummary(rooms);
         const src = { GUEST: t("glance.dndGuest"), STAFF: t("glance.dndStaff"), BOTH: t("glance.dndBoth") };

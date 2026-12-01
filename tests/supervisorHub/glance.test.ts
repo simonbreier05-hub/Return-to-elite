@@ -21,7 +21,7 @@ describe("Kennzahlen: Etagenfilter", () => {
   it("ohne Etagen = ganzes Haus", () => {
     const k = glanceKpis({ rooms, workOrders: [], roomTasks: [] });
     expect(k.departures).toBe(1);
-    expect(k.dnd).toBe(2); // vom Personal gemeldetes DND
+    expect(k.dnd).toBe(3); // F12: Personal- und Gast-DND, gleiche Zählung wie der Supervisor
     expect(k.dndBlocked).toEqual({ dnd: 3, blocked: 2 });
     expect(k.progress).toEqual({ inspected: 2, sellable: 7, percent: 29 });
   });

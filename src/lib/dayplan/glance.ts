@@ -17,7 +17,7 @@ export interface GlanceRoom {
 export interface GlanceKpis {
   arrivals: number;
   departures: number;
-  /** Vom Personal gemeldetes DND (BLOCKED + Grund DND) — die bisherige Duty-Manager-Kachel. */
+  /** F12 (V3-A1-07): DND-Zimmer wie beim Supervisor — Personal-DND (BLOCKED + Grund DND) ODER offener Gast-DND, nie doppelt. */
   dnd: number;
   openDefects: number;
   openHouseTasks: number;
@@ -78,7 +78,7 @@ export function glanceKpis(input: {
   return {
     arrivals: rooms.reduce((n, r) => n + (r.arrivals?.length ?? 0), 0),
     departures: rooms.filter((r) => r.isCheckoutToday).length,
-    dnd: rooms.filter((r) => r.status === "BLOCKED" && r.blockReason === "DND").length,
+    dnd: summary.dnd.length,
     openDefects: input.workOrders.filter((w) => w.status !== "RESOLVED" && on(w.floor)).length,
     openHouseTasks: input.roomTasks.filter((t) => t.status === "OPEN" && on(t.floor)).length,
     progress: dailyProgress(rooms),

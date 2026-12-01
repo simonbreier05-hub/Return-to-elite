@@ -15,15 +15,17 @@ import AddHkForToday from "./AddHkForToday";
  * Schichtende; Hinweis „im Dienst ohne Etage“; nicht gewählte (freie) Personen erscheinen nicht. Daten nur aus
  * `GET /api/planung/team/today` (`getDayTeamView`), keine eigene Zählung.
  */
-export default function DayTeamCard() {
-  const { t } = useLocale();
+export default function DayTeamCard({ pauses }: { pauses?: { userId: string; since: string }[] } = {}) {
+  const { t, fmt } = useLocale();
+  // F12 (V3-A1-08): laufende Pause je Person („Pause seit 12:04“), Daten aus `/api/dm/attention`.
+  const pausedSince = new Map((pauses ?? []).map((p) => [p.userId, p.since]));
   const [view, setView] = useState<DayTeamView | null>(null);
   const [failed, setFailed] = useState(false);
   const load = useCallback(() => {
     api<DayTeamView>("/api/planung/team/today").then((v) => { setView(v); setFailed(false); }).catch(() => setFailed(true));
   }, []);
   useEffect(() => { load(); }, [load]);
-  useSocket({ "assignments:applied": () => load(), "app:resync": () => load() });
+  useSocket({ "assignments:applied": () => load(), "app:resync": () => load(), "user:floors": () => load() });
 
   if (failed && !view) return null;
   const people = view?.people ?? [];
@@ -45,6 +47,7 @@ export default function DayTeamCard() {
             <span className="text-label text-text-muted">{p.floors.length ? t("dayTeam.floors", { floors: p.floors.join(", ") }) : t("dayTeam.noFloor")}</span>
             {p.rooms !== undefined && p.rooms > 0 && <span className="text-label text-text-muted">{t("dayTeam.rooms", { n: p.rooms })}</span>}
             {p.shiftEnd && <span className="text-label text-text-muted">{t("dayTeam.until", { time: p.shiftEnd })}</span>}
+            {pausedSince.has(p.id) && <Pill tone="warning">{t("dmAttention.pauseSince", { time: fmt.time(pausedSince.get(p.id)!) })}</Pill>}
           </li>
         ))}
       </ul>

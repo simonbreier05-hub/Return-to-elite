@@ -60,6 +60,8 @@ export const NAV: Record<Role, NavEntry[]> = {
     { id: "arrivals", labelKey: "nav.arrivals", icon: "log-in", href: "/front-office", mobileRank: 8 },
     // Simon-Feedback 19.11.: gesperrte Zimmer und Zimmer-Aktionen von der Startseite in einen eigenen Punkt „Probleme“
     { id: "problems", labelKey: "nav.problems", icon: "triangle-alert", href: "/duty-manager/problems", mobileRank: 6 },
+    // F12: Supervisor-Karten + Tagesteam mit Pausen (von der Startseite ausgelagert)
+    { id: "team", labelKey: "nav.team", icon: "users", href: "/duty-manager/team", mobileRank: 9 },
     messages(4),
     { id: "settings", labelKey: "nav.settings", icon: "wrench", href: "/settings", mobileRank: 5 },
   ],

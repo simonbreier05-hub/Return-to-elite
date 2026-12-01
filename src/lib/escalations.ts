@@ -9,7 +9,7 @@ import { berlinHour, dndReminderDue } from "@/lib/rooms/dndReminder";
 import { berlinDate } from "@/lib/dayplan/time";
 import { notifyFloorLeads } from "@/lib/rooms/notifyLeads";
 import { alertBehindPlan } from "@/lib/notify/dmAlerts";
-import { escalateArrivals, escalateBacklog, expireGuestDnd, remindOrphaned, warnShiftEnd } from "@/lib/notify/opsAlerts";
+import { escalateArrivals, escalateBacklog, expireGuestDnd, escalatePauses, remindOrphaned, warnShiftEnd } from "@/lib/notify/opsAlerts";
 
 /**
  * Escalation engine — executed every minute by the ticker in server.js
@@ -146,6 +146,9 @@ export async function runEscalations(now = clockNow()) {
   created.push(...(await warnShiftEnd(now, settings)));
   created.push(...(await remindOrphaned(now, settings)));
   created.push(...(await expireGuestDnd(now)));
+
+  // --- F12 (V3-A1-08): Pause über Soll → Etagen-Supervisor, ab +15 Min. auch DM ---------------------------------
+  created.push(...(await escalatePauses(now, settings)));
 
   return { created: created.length };
 }

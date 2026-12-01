@@ -35,6 +35,7 @@ const Body = z.object({
   releaseQueueBacklogThreshold: z.number().int().positive().optional(),
   etaRepeatMinutes: z.number().int().min(1).max(240).optional(),
   orphanReminderMinutes: z.number().int().min(1).max(240).optional(),
+  pauseTargetMinutes: z.number().int().min(5).max(180).optional(),
   shiftEndWarnMinutes: z.number().int().min(1).max(240).optional(),
   roomsPerAttendantMin: z.number().int().min(1).max(30).optional(),
   roomsPerAttendantMax: z.number().int().min(1).max(30).optional(),
