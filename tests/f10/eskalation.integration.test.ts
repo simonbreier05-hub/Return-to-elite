@@ -291,12 +291,14 @@ describe("V3-A1-06 Gast-DND läuft ab", () => {
     expect((await prisma.guestRequest.findUnique({ where: { id: dnd.id } }))?.status).toBe("DONE");
     expect((await prisma.guestRequest.findUnique({ where: { id: keep.id } }))?.status).toBe("RECEIVED");
     const sup = await notes("DND_EXPIRED");
-    expect(sup.map((n) => n.targetUserId)).toEqual([ids.sup3]);
+    // F12b (Simon 3): Supervisor der Etage + eine Meldung an den Duty Manager (ohne Ziel-Person, Rolle duty_manager)
+    expect(sup.map((n) => n.targetUserId).sort()).toEqual([ids.sup3, null].sort());
+    expect(sup.find((n) => n.targetUserId === null)?.targetRole).toBe("duty_manager");
     const hk = await prisma.notification.findMany({ where: { targetUserId: ids.hkB } });
     expect(hk).toHaveLength(1);
     expect(hk[0].message).toContain("306");
     await expireGuestDnd(at("11:30")); // schon geschlossen → keine zweite Meldung
-    expect(await notes("DND_EXPIRED")).toHaveLength(1);
+    expect(await notes("DND_EXPIRED")).toHaveLength(2); // Supervisor + Duty Manager, je einmal
     expect(await prisma.auditLog.count({ where: { action: "GUEST_DND_EXPIRED" } })).toBe(1);
     await noGuestName();
   });

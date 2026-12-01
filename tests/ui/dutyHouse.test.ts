@@ -6,7 +6,6 @@ import { FLOORS } from "@/lib/domain";
 import { DutyHouse } from "@/components/dutymanager/DutyHouse";
 import { LocaleProvider } from "@/lib/i18n/LocaleContext";
 import type { DayNumbers } from "@/lib/dayplan/dayNumbers";
-import type { GlanceKpis } from "@/lib/dayplan/glance";
 
 describe("Duty Manager Haus: Anzeige-Regeln", () => {
   it("Belegung in ganzen Prozent, ohne Inventar 0", () => {
@@ -38,30 +37,31 @@ const numbers = {
   byKind: { DEPARTURE: 0, TURN: 0, STAYOVER: 0, ARRIVAL: 0 }, laundryDue: null,
   arrivalChecks: { total: 0, released: 0, openIds: [] }, outsideTeam: 0, doneUnassigned: 0,
 } as unknown as DayNumbers;
-const kpis = { arrivals: 12, departures: 9, dnd: 2, openDefects: 3, openHouseTasks: 1,
-  progress: { inspected: 0, sellable: 0, percent: 0 }, dndBlocked: { dnd: 2, blocked: 0 } } as GlanceKpis;
-
 describe("DutyHouse (Render)", () => {
   const html = renderToStaticMarkup(
     h(LocaleProvider, null, h(DutyHouse, {
-      numbers, kpis, rooms: [{ floor: 1, status: "INSPECTED" }], unassignedFloors: 1,
-      plan: { confirmed: false, listsChanged: false }, open: () => {},
+      numbers, rooms: [{ floor: 1, status: "INSPECTED" }], unassignedFloors: 1,
+      plan: { confirmed: false, listsChanged: false }, glance: h("div", { "data-testid": "glance-slot" }, "Kacheln"),
     })),
   );
-  it("zeigt Belegung, KPIs, Etagen 1–5 und Planstatus mit Glas-Bausteinen", () => {
-    expect(html).toContain("60");
-    expect(html).toContain("87 von 145");
-    for (const f of FLOORS) expect(html).toContain(`Etage ${f}`);
+  it("F12b: Planstatus + Tagesplanung, „Heute auf einen Blick“ (Slot), Etagen 1–5 — ohne große Belegt-Kachel", () => {
+    expect(html).toContain('data-testid="dm-plan"');
     expect(html).toContain("Plan noch nicht bestätigt");
     expect(html).toContain('href="/planung"');
+    expect(html).toContain('data-testid="glance-slot"');
+    expect(html).toContain("1 Etage(n) ohne Supervisor");
+    for (const f of FLOORS) expect(html).toContain(`Etage ${f}`);
+    expect(html).not.toContain("87 von 145");
     expect(html).toContain("glass");
     expect(html).not.toMatch(/backdrop|blur\(|bg-navy|bg-linen|bg-ivory/);
   });
-  it("kein Planstatus, wenn er nicht geladen ist", () => {
+  it("Planstatus noch nicht geladen: Strich statt Pille, Link zur Tagesplanung bleibt", () => {
     const none = renderToStaticMarkup(
-      h(LocaleProvider, null, h(DutyHouse, { numbers, kpis, rooms: [], unassignedFloors: 0, plan: null, open: () => {} })),
+      h(LocaleProvider, null, h(DutyHouse, { numbers, rooms: [], unassignedFloors: 0, plan: null })),
     );
-    expect(none).not.toContain("Planstatus");
+    expect(none).not.toContain("Plan noch nicht bestätigt");
+    expect(none).toContain('href="/planung"');
+    expect(none).not.toContain("ohne Supervisor");
   });
 });
 
@@ -76,7 +76,7 @@ describe("Duty Manager Haus: Etage 5 und Zahlen (D4-Abschluss)", () => {
   });
   it("Etagen arabisch, Planstatus als Text (nicht nur Farbe), bestätigter Plan und geänderte Listen", () => {
     const out = renderToStaticMarkup(
-      h(LocaleProvider, null, h(DutyHouse, { numbers, kpis, rooms: [], unassignedFloors: 0, plan: { confirmed: true, listsChanged: true }, open: () => {} })),
+      h(LocaleProvider, null, h(DutyHouse, { numbers, rooms: [], unassignedFloors: 0, plan: { confirmed: true, listsChanged: true } })),
     );
     expect(out).toContain("Etage 5");
     expect(out).not.toMatch(/Etage (I|II|III|IV|V)\b/);

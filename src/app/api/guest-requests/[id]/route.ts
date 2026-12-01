@@ -4,7 +4,7 @@ import { prisma } from "@/lib/db";
 import { requireRole } from "@/lib/rbac";
 import { audit } from "@/lib/audit";
 import { broadcast } from "@/lib/realtime";
-import { notifyHousekeeperOfRoomChange } from "@/lib/rooms/notifyRoomChange";
+import { notifyDndLifted, notifyGuestRequestForwarded } from "@/lib/rooms/notifyDndLifted";
 
 /**
  * PATCH /api/guest-requests/[id] — supervisor assigns and/or updates the
@@ -69,7 +69,12 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
   });
   broadcast("guestrequest:update", { guestRequest: updated });
   if (existing.kind === "DND" && parsed.data.status === "DONE" && existing.status !== "DONE") {
-    await notifyHousekeeperOfRoomChange({ roomId: existing.roomId, kind: "DND_ENDED", actorId: auth.session.userId }).catch(() => null);
+    // F12b (Simon 3): Aufhebung an Supervisor der Etage + Duty Manager + Housekeeperin (Handelnde nicht)
+    await notifyDndLifted({ roomId: existing.roomId, actorId: auth.session.userId });
+  }
+  // F12b (Simon 1): Weiterleiten = neue zuständige Person → eigene Meldung an sie
+  if (parsed.data.assignedToId && parsed.data.assignedToId !== existing.assignedToId) {
+    await notifyGuestRequestForwarded({ requestId: id, assigneeId: parsed.data.assignedToId, actorId: auth.session.userId });
   }
 
   return NextResponse.json({ guestRequest: updated });

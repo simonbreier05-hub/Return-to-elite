@@ -16,6 +16,7 @@ import { GlassCard } from "@/components/ui/GlassCard";
 import { ListRow } from "@/components/ui/ListRow";
 import { Pill } from "@/components/ui/Pill";
 import { SectionLabel } from "@/components/ui/SectionLabel";
+import { GlassSelect } from "@/components/supervisor/SupervisorParts";
 
 const KIND_ICON: Record<AttentionKind, IconName> = {
   ARRIVAL_OVERDUE: "log-in", ARRIVAL_AT_RISK: "clock", ORPHANED: "user", GUEST_REQUEST: "bell", PAUSE_OVER: "pause",
@@ -35,6 +36,8 @@ export function DmAttention({ data, failed, currentUserId, onChanged }: { data: 
   const [room, setRoom] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
+  // F12b (Simon 1): Gastwunsch weiterleiten — offene Auswahl je Wunsch (Id) und gewählte Person
+  const [forwarding, setForwarding] = useState<{ id: string; to: string } | null>(null);
 
   const text = (i: AttentionItem): string => {
     const v = { ...i.vars };
@@ -42,7 +45,9 @@ export function DmAttention({ data, failed, currentUserId, onChanged }: { data: 
     if (i.kind === "ORPHANED") v.reason = t(`dmAttention.reason${i.vars.reason}` as TKey);
     if (i.kind === "STAFF_NO_FLOOR") v.name = `${i.vars.name} (${t(`dayTeam.role${i.vars.role}` as TKey)})`;
     const base = t(`dmAttention.${i.kind}` as TKey, v);
-    return i.vars.vip ? `${base} · ${t("dmAttention.vip")}` : base;
+    // F12b (Simon 5): Gast bei Anreisen mit Kurznamen
+    const withGuest = i.guest ? `${base} · ${i.guest}` : base;
+    return i.vars.vip ? `${withGuest} · ${t("dmAttention.vip")}` : withGuest;
   };
 
   const open = (i: AttentionItem) => {
@@ -65,6 +70,15 @@ export function DmAttention({ data, failed, currentUserId, onChanged }: { data: 
   };
 
   const items = data?.items ?? [];
+  // Vorgeschlagene (HK des Zimmers, Supervisor der Etage) zuerst, dann das übrige Tagesteam
+  const forwardOptions = (suggested: string[]) => {
+    const all = data?.forwardTargets ?? [];
+    const label = (p: (typeof all)[number]) => `${p.name} (${t(`dayTeam.role${p.role}` as TKey)})`;
+    return [
+      ...all.filter((p) => suggested.includes(p.id)).map((p) => ({ value: p.id, label: `${label(p)} · ${t("dmAttention.suggested")}` })),
+      ...all.filter((p) => !suggested.includes(p.id)).map((p) => ({ value: p.id, label: label(p) })),
+    ];
+  };
   return (
     <GlassCard as="section" aria-labelledby="dm-attention-title" className="flex flex-col gap-4" warm={items.length > 0}>
       <div className="flex items-baseline justify-between gap-3">
@@ -114,10 +128,30 @@ export function DmAttention({ data, failed, currentUserId, onChanged }: { data: 
                         {t("guestRequestsPage.take")}
                       </Button>
                     )}
+                    <Button variant="secondary" icon="chevron-right" disabled={busy === g.id || !data.forwardTargets?.length} aria-expanded={forwarding?.id === g.id}
+                      onClick={() => setForwarding(forwarding?.id === g.id ? null : { id: g.id, to: g.suggested?.[0] ?? data.forwardTargets[0]?.id ?? "" })}>
+                      {t("dmAttention.forward")}
+                    </Button>
                     <Button variant="secondary" icon="check" disabled={busy === g.id} onClick={() => void patch(g.id, { status: "DONE" })}>
                       {t("guestRequestsPage.done")}
                     </Button>
                   </span>
+                  {forwarding?.id === g.id && (
+                    <div className="flex w-full flex-col gap-3 sm:flex-row sm:items-end" data-testid="dm-forward">
+                      <div className="min-w-0 flex-1">
+                        <GlassSelect
+                          label={t("dmAttention.forwardTo")}
+                          value={forwarding.to}
+                          onChange={(to) => setForwarding({ id: g.id, to })}
+                          options={forwardOptions(g.suggested ?? [])}
+                        />
+                      </div>
+                      <Button icon="chevron-right" disabled={!forwarding.to || busy === g.id}
+                        onClick={() => void patch(g.id, { assignedToId: forwarding.to }).then(() => setForwarding(null))}>
+                        {t("dmAttention.forwardSend")}
+                      </Button>
+                    </div>
+                  )}
                 </li>
               ))}
             </ul>

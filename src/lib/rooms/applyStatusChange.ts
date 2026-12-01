@@ -5,6 +5,7 @@ import { audit } from "@/lib/audit";
 import { broadcast } from "@/lib/realtime";
 import { RoomStatusSchema, type BlockReason, type RoomStatus } from "@/lib/domain";
 import { checkTransition, SELL_BLOCKED } from "@/lib/stateMachine";
+import { notifyDndLifted } from "./notifyDndLifted";
 import { notifyFloorLeads } from "@/lib/rooms/notifyLeads";
 import { deleteResolvedDefectPhotos } from "@/lib/rooms/defectPhotoCleanup";
 import { alertVipLate } from "@/lib/notify/dmAlerts";
@@ -253,6 +254,9 @@ export async function applyStatusChange(
       key: occupancyRisk.arrivalToday ? "notify.oooArrival" : "notify.oooOccupied", vars: { n: room.number, reason: oooReason, until },
     }).catch(() => 0);
   }
+
+  // F12b (Simon 3): Personal-DND (BLOCKED/DND) aufgehoben → Supervisor der Etage, Duty Manager, Housekeeperin (Handelnde nicht)
+  if (from === "BLOCKED" && room.blockReason === "DND" && to !== "BLOCKED") await notifyDndLifted({ roomId: room.id, actorId: session.userId, now });
 
   // F6 (M3, B9): wieder in Betrieb → Fotos erledigter Mängel löschen (Datei + Verweis)
   if (SELL_BLOCKED.has(from) && !SELL_BLOCKED.has(to)) await deleteResolvedDefectPhotos(room.id).catch(() => 0);

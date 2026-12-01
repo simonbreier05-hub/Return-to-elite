@@ -136,7 +136,9 @@ describe("Überfällige Anreise in „Braucht Aufmerksamkeit“", () => {
 
     const a = await loadAttention(at("14:20"));
     expect(a.items[0]).toMatchObject({ kind: "ARRIVAL_OVERDUE", severity: "critical", roomNumber: "301", vars: { min: 20, vip: 1 } });
-    expect(JSON.stringify(a)).not.toContain(GUEST);
+    // F12b (Simon 5): der Duty Manager sieht den Gastnamen (Kurzform) am Punkt — nie in `vars` (Meldungstexte/Logbuch)
+    expect(a.items[0].guest).toBe(GUEST);
+    expect(JSON.stringify(a.items.map((i) => i.vars))).not.toContain(GUEST);
 
     await prisma.room.update({ where: { id: ids.r301 }, data: { status: "INSPECTED" } });
     expect((await loadAttention(at("14:20"))).items.some((i) => i.kind === "ARRIVAL_OVERDUE")).toBe(false);

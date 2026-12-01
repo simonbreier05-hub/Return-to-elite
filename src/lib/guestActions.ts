@@ -158,22 +158,14 @@ async function handleDndCancel(room: GuestActionRoom): Promise<NextResponse> {
   if (!active) return NextResponse.json({ error: "No active Do Not Disturb request.", code: "NO_ACTIVE_DND" }, { status: 400 });
 
   const guestUserId = await getGuestSystemUserId();
-  const [updated, notification] = await Promise.all([
-    prisma.guestRequest.update({ where: { id: active.id }, data: { status: "CANCELLED" } }),
-    prisma.notification.create({
-      data: {
-        type: "GUEST_REQUEST",
-        level: "info",
-        targetRole: "supervisor",
-        roomId: room.id,
-        message: `Zimmer ${room.number}: Gast hat „Bitte nicht stören“ aufgehoben.`,
-        ...keyed("notify.guestDndLifted", { n: room.number }),
-      },
-    }),
-  ]);
+  const updated = await prisma.guestRequest.update({ where: { id: active.id }, data: { status: "CANCELLED" } });
   await audit({ action: "GUEST_DND_CANCELLED", userId: guestUserId, roomId: room.id });
-  broadcast("notification:new", { notification });
   broadcast("guestrequest:update", { guestRequest: updated });
+  // F12b (Simon 3): DND-Aufhebung an Supervisor der Etage + Duty Manager (Housekeeperin über DND_ENDED unten)
+  await notifyFloorLeads({
+    roomId: room.id, type: "DND_LIFTED", level: "info",
+    message: `Zimmer ${room.number}: Gast hat „Bitte nicht stören“ aufgehoben.`, key: "notify.guestDndLifted", vars: { n: room.number },
+  }).catch(() => undefined); // Meldung darf die Gast-Aktion nie scheitern lassen
   await notifyHousekeeperOfRoomChange({ roomId: room.id, kind: "DND_ENDED" });
   return NextResponse.json({ ok: true }, { status: 200 });
 }
@@ -195,24 +187,19 @@ async function handleCleanRequest(room: GuestActionRoom, req: NextRequest): Prom
     timing === "LATER" && time ? `${CLEAN_TIMING_LABELS.LATER} – ${time} Uhr` : CLEAN_TIMING_LABELS[timing];
 
   const guestUserId = await getGuestSystemUserId();
-  const [notification, guestRequest] = await Promise.all([
-    prisma.notification.create({
-      data: {
-        type: "GUEST_REQUEST",
-        level: "info",
-        targetRole: "supervisor",
-        roomId: room.id,
-        message: `Zimmer ${room.number}: Gast wünscht Reinigung — ${timingLabel}.`,
-        ...(timing === "LATER" && time ? keyed("notify.guestCleanAt", { n: room.number, time }) : keyed("notify.guestClean", { n: room.number, timingKey: `cleanTiming.${timing}` })),
-      },
-    }),
-    prisma.guestRequest.create({
-      data: { roomId: room.id, kind: "CLEAN_REQUEST", detail: JSON.stringify({ timing, time }) },
-    }),
-  ]);
+  const guestRequest = await prisma.guestRequest.create({
+    data: { roomId: room.id, kind: "CLEAN_REQUEST", detail: JSON.stringify({ timing, time }) },
+  });
   await audit({ action: "GUEST_CLEAN_REQUESTED", userId: guestUserId, roomId: room.id, meta: { timing, time } });
-  broadcast("notification:new", { notification });
   broadcast("guestrequest:new", { guestRequest });
+  // F12b (Simon 1): Reinigungswunsch an den Supervisor der Etage (statt an alle) + Duty Manager; Housekeeperin unten (GUEST_WISH)
+  await notifyFloorLeads({
+    roomId: room.id, type: "GUEST_REQUEST", level: "info",
+    message: `Zimmer ${room.number}: Gast wünscht Reinigung — ${timingLabel}.`,
+    ...(timing === "LATER" && time
+      ? { key: "notify.guestCleanAt" as const, vars: { n: room.number, time } }
+      : { key: "notify.guestClean" as const, vars: { n: room.number, timingKey: `cleanTiming.${timing}` } }),
+  }).catch(() => undefined); // Meldung darf die Gast-Aktion nie scheitern lassen
   await notifyHousekeeperOfRoomChange({ roomId: room.id, kind: "GUEST_WISH" });
   return NextResponse.json({ ok: true, requestId: guestRequest.id }, { status: 201 });
 }

@@ -141,9 +141,9 @@ describe("V3-A1-10 Personal anfordern und Kraft für heute hinzufügen", () => {
 });
 
 describe("V3-A1-12/15", () => {
-  it("DM-Menü hat Live-Board und Anreisen", () => {
+  it("DM-Menü hat Anreisen; „Übersicht“ (/supervisor) entfällt seit F12b — Kennzahlen stehen auf „Haus“", () => {
     const hrefs = navFor("duty_manager").map((e) => e.href);
-    expect(hrefs).toContain("/supervisor");
+    expect(hrefs).not.toContain("/supervisor");
     expect(hrefs).toContain("/front-office");
   });
   it("Etage 5 = 18 Zimmer wie die offizielle Zimmerliste", () => {

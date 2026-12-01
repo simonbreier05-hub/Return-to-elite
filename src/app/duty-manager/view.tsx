@@ -6,9 +6,11 @@ import { api } from "@/components/api";
 import { useSocket } from "@/components/useSocket";
 import { useCoalescedRefetch } from "@/components/useCoalescedRefetch";
 import RoomTaskModal from "@/components/RoomTaskModal";
-import TodayAtAGlance from "@/components/TodayAtAGlance";
-import { glanceKpis } from "@/lib/dayplan/glance";
-import type { DayNumberRow, DayNumbers } from "@/lib/dayplan/dayNumbers";
+import { useRouter } from "next/navigation";
+import SupervisorGlance from "@/components/SupervisorGlance";
+import { SupervisorKpiRow } from "@/components/supervisor/SupervisorHub";
+import { SUP_KPI_STATUS, supervisorKpis, type SupKpi } from "@/lib/ui/supervisorHub";
+import type { DayNumbers } from "@/lib/dayplan/dayNumbers";
 import ErrorBoundary from "@/components/ErrorBoundary";
 import { FLOORS, type RoomStatus, type RoomTaskType } from "@/lib/domain";
 import { useLocale } from "@/lib/i18n/LocaleContext";
@@ -72,7 +74,6 @@ export default function DutyManagerView({ currentUserId }: { currentUserId: stri
   const [error, setError] = useState<string | null>(null);
   const [hub, setHub] = useState<HubState | null>(null);
   const [numbers, setNumbers] = useState<DayNumbers | null>(null);
-  const [dayRows, setDayRows] = useState<DayNumberRow[]>([]);
   // Planstatus: dieselbe Quelle wie das Planungstool (`/api/import/status` → `plan`); schlägt der Abruf fehl, steht keine Aussage da.
   const [plan, setPlan] = useState<{ confirmed: boolean; listsChanged: boolean } | null>(null);
 
@@ -82,12 +83,11 @@ export default function DutyManagerView({ currentUserId }: { currentUserId: stri
       api<{ workOrders: WorkOrder[] }>("/api/workorders"),
       api<{ roomTasks: RoomTask[] }>("/api/roomtasks"),
       api<{ supervisors: Supervisor[] }>("/api/users/supervisors"),
-      api<{ numbers: DayNumbers | null; rows?: DayNumberRow[] }>("/api/day-numbers"),
+      api<{ numbers: DayNumbers | null }>("/api/day-numbers"),
       api<{ plan?: { confirmed: boolean; listsChanged: boolean } }>("/api/import/status").catch(() => null),
     ]);
     setPlan(importStatus?.plan ?? null);
     setNumbers(numbersData.numbers);
-    setDayRows(numbersData.rows ?? []);
     setRooms(roomsData.rooms);
     setHub(roomsData.hub ?? null);
     setWorkOrders(workOrdersData.workOrders);
@@ -121,11 +121,15 @@ export default function DutyManagerView({ currentUserId }: { currentUserId: stri
 
   // --- Aufgabe C: today's key numbers, all derived from the same
   // endpoints the rest of the app already uses — no new server aggregation.
-  const kpis = useMemo(() => glanceKpis({
-    rooms,
-    workOrders: workOrders.map((w) => ({ status: w.status, floor: w.defect?.room?.floor })),
-    roomTasks: roomTasks.map((rt) => ({ status: rt.status, floor: rt.room?.floor })),
-  }), [rooms, workOrders, roomTasks]);
+  const router = useRouter();
+  const supKpis = useMemo(() => supervisorKpis(rooms), [rooms]);
+  // wie die Supervisor-Übersicht: Kennzahl öffnet Freigabe, Probleme oder den Grundriss
+  const onKpi = (k: SupKpi) => {
+    const st = SUP_KPI_STATUS[k];
+    if (st === "CLEAN") return router.push("/supervisor/release");
+    if (k === "dnd" || k === "defects") return router.push("/supervisor/problems");
+    router.push("/floor-plan");
+  };
   const assignedFloorSet = useMemo(() => new Set(supervisors.flatMap((s) => s.assignedFloors)), [supervisors]);
   const unassignedFloors = useMemo(() => FLOORS.filter((f) => !assignedFloorSet.has(f)), [assignedFloorSet]);
 
@@ -152,47 +156,26 @@ export default function DutyManagerView({ currentUserId }: { currentUserId: stri
       {error && <Banner tone="warning" title={error} />}
 
       <ErrorBoundary>
-        <TodayAtAGlance
+        <DutyHouse
           numbers={numbers}
-          kpis={kpis}
-          onChanged={() => refetchSoon()}
-          dndInfo={attention.data?.dnd}
-          source={{
-            rooms,
-            rows: dayRows,
-            workOrders: workOrders.map((w) => ({ id: w.id, status: w.status, floor: w.defect?.room?.floor, roomNumber: w.defect?.room?.number, category: w.defect?.category })),
-            roomTasks: roomTasks.map((rt) => ({ id: rt.id, status: rt.status, floor: rt.room?.floor, roomNumber: rt.room?.number, type: rt.type })),
-            floors: null,
-          }}
-          extraKpi={{
-            label: t("dutyManager.unassignedFloorsKpi"),
-            value: unassignedFloors.length,
-            detail: {
-              title: t("dutyManager.unassignedFloorsKpi"),
-              sections: [
-                { title: t("glance.floorsWithoutSupervisor"), items: unassignedFloors.map((f) => ({ key: `f${f}`, title: t("glance.floorLine", { floor: f }), tone: "accent" as const })) },
-                { title: t("glance.supervisorsSection"), items: supervisors.map((s) => ({ key: s.id, title: s.name, meta: s.assignedFloors.length ? s.assignedFloors.map((f) => t("glance.floorShort", { n: f })).join(", ") : t("glance.noSupervisorFloors") })) },
-              ],
-            },
-          }}
-          glass={(open) => (
-            <DutyHouse
-              numbers={numbers}
-              kpis={kpis}
-              rooms={rooms}
-              unassignedFloors={unassignedFloors.length}
-              plan={plan}
-              open={open}
-              attention={<DmAttention data={attention.data} failed={attention.failed} currentUserId={currentUserId} onChanged={() => { void attention.reload(); refetchSoon(); }} />}
-              notices={
-                <>
-                  <HubMissingNotice hub={hub} planner glass />
-                  <ProfileSuggestionsCard />
-                  {/* Gesperrte Zimmer und Zimmer-Aktionen: eigener Punkt „Probleme“ (Simon-Feedback 19.11.2026) */}
-                </>
-              }
-            />
-          )}
+          rooms={rooms}
+          unassignedFloors={unassignedFloors.length}
+          plan={plan}
+          attention={<DmAttention data={attention.data} failed={attention.failed} currentUserId={currentUserId} onChanged={() => { void attention.reload(); refetchSoon(); }} />}
+          notices={
+            <>
+              <HubMissingNotice hub={hub} planner glass />
+              <ProfileSuggestionsCard />
+              {/* Gesperrte Zimmer und Zimmer-Aktionen: eigener Punkt „Probleme“ (Simon-Feedback 19.11.2026) */}
+            </>
+          }
+          glance={
+            <>
+              {/* F12b (Simon 7): dieselben 4 Kennzahlen + „Heute auf einen Blick“ wie die Supervisor-Übersicht (DM = Hauszahlen) */}
+              <SupervisorKpiRow kpis={supKpis} onKpi={onKpi} />
+              <ErrorBoundary><SupervisorGlance rooms={rooms} onChanged={() => refetchSoon()} /></ErrorBoundary>
+            </>
+          }
         />
       </ErrorBoundary>
 

@@ -13,6 +13,10 @@ export type Locale = "de" | "en";
 
 const en = {
   dmAttention: {
+    forward: "Forward",
+    forwardTo: "Forward to",
+    forwardSend: "Send",
+    suggested: "suggested",
     sevCritical: "Urgent",
     sevWarning: "Attention",
     sevInfo: "Note",
@@ -43,6 +47,14 @@ const en = {
     loadFailed: "Could not load the situation overview.",
   },
   supCards: {
+    progress: "{{done}} of {{total}} done",
+    cleaned: "Cleaned",
+    inspectedToday: "Inspected today",
+    dnd: "DND",
+    openDefects: "Open defects",
+    openRequests: "Open guest requests",
+    housekeepers: "Housekeepers on these floors ({{n}})",
+    working: "in room {{n}}",
     title: "Supervisors today",
     empty: "No supervisors selected for today.",
     floors: "Floors {{floors}}",
@@ -1798,6 +1810,8 @@ const en = {
     tileEMPTY: "empty",
   },
   notify: {
+    dndLifted: "Room {{n}}: Do Not Disturb lifted.",
+    guestRequestForwarded: "Room {{n}} (floor {{floor}}): guest request “{{kind}}” forwarded to you.",
     guestGreenUndone: "Room {{n}}: guest withdrew the Green Option — linen change today after all.",
     roomChangeAbsent: "Room {{n}} (floor {{floor}}): {{what}} — {{name}} is signed off today, please take over.",
     roomChangeTime: "Room {{n}} (floor {{floor}}): {{what}} {{time}}.",
@@ -1889,6 +1903,8 @@ const en = {
     arrivalVipEarly: "Room {{n}} (floor {{floor}}): VIP early arrival — please finish and release it first.",
   },
   notifyType: {
+    DND_LIFTED: "DND lifted",
+    GUEST_REQUEST_FORWARDED: "Guest request forwarded",
     GUEST_STAY_CONFLICT: "Two stays in house",
     CARRYOVER: "Open since yesterday",
     ROOM_BLOCKED_OCCUPIED: "Occupied room blocked",
@@ -1982,6 +1998,7 @@ const en = {
   },
   /** Bausteine des neuen Designs (src/lib/ui, src/components/ui) — Paket D0 */
   dmHub: {
+    unassignedFloorsHint: "{{n}} floor(s) without a supervisor",
     floorsTitle: "Progress by floor",
     planTitle: "Plan status",
     planConfirmed: "Plan confirmed",
@@ -2276,10 +2293,29 @@ const en = {
     regenerateText: "The old QR code / NFC tag stops working afterwards.",
     noRoom: "No room found.",
   },
+  personDay: {
+    title: "Day details",
+    absent: "absent today",
+    room: "Room {{n}}",
+    resume: "End pause",
+    rooms: "Rooms today",
+    tasks: "Tasks today",
+    done: "done",
+    open: "open",
+    empty: "Nothing assigned today.",
+    assign: "Assign rooms on the floor plan",
+    markAbsent: "Mark absent today",
+    markPresent: "Back on duty",
+  },
+
 } as const;
 
 const de = {
   dmAttention: {
+    forward: "Weiterleiten",
+    forwardTo: "Weiterleiten an",
+    forwardSend: "Senden",
+    suggested: "passend",
     sevCritical: "Dringend",
     sevWarning: "Achtung",
     sevInfo: "Hinweis",
@@ -2310,6 +2346,14 @@ const de = {
     loadFailed: "Lagebild konnte nicht geladen werden.",
   },
   supCards: {
+    progress: "{{done}} von {{total}} fertig",
+    cleaned: "Gereinigt",
+    inspectedToday: "Heute geprüft",
+    dnd: "DND",
+    openDefects: "Offene Mängel",
+    openRequests: "Offene Gastwünsche",
+    housekeepers: "Housekeeper auf den Etagen ({{n}})",
+    working: "in Zimmer {{n}}",
     title: "Supervisoren heute",
     empty: "Für heute sind keine Supervisoren gewählt.",
     floors: "Etagen {{floors}}",
@@ -4065,6 +4109,8 @@ const de = {
     tileEMPTY: "leer",
   },
   notify: {
+    dndLifted: "Zimmer {{n}}: „Bitte nicht stören“ aufgehoben.",
+    guestRequestForwarded: "Zimmer {{n}} (Etage {{floor}}): Gastwunsch „{{kind}}“ an dich weitergeleitet.",
     guestGreenUndone: "Zimmer {{n}}: Gast nimmt die Green Option zurück — heute doch Wäschewechsel.",
     roomChangeAbsent: "Zimmer {{n}} (Etage {{floor}}): {{what}} — {{name}} ist heute abgemeldet, bitte übernehmen.",
     roomChangeTime: "Zimmer {{n}} (Etage {{floor}}): {{what}} {{time}}.",
@@ -4156,6 +4202,8 @@ const de = {
     arrivalVipEarly: "Zimmer {{n}} (Etage {{floor}}): VIP-Frühanreise — bitte zuerst fertig machen und freigeben.",
   },
   notifyType: {
+    DND_LIFTED: "DND aufgehoben",
+    GUEST_REQUEST_FORWARDED: "Gastwunsch weitergeleitet",
     GUEST_STAY_CONFLICT: "Zwei Aufenthalte im Haus",
     CARRYOVER: "Seit gestern offen",
     ROOM_BLOCKED_OCCUPIED: "Belegtes Zimmer gesperrt",
@@ -4249,6 +4297,7 @@ const de = {
   },
   /** Bausteine des neuen Designs (src/lib/ui, src/components/ui) — Paket D0 */
   dmHub: {
+    unassignedFloorsHint: "{{n}} Etage(n) ohne Supervisor",
     floorsTitle: "Fortschritt je Etage",
     planTitle: "Planstatus",
     planConfirmed: "Plan bestätigt",
@@ -4543,6 +4592,21 @@ const de = {
     regenerateText: "Der alte QR-Code/NFC-Tag funktioniert danach nicht mehr.",
     noRoom: "Kein Zimmer gefunden.",
   },
+  personDay: {
+    title: "Tagesdetails",
+    absent: "heute abwesend",
+    room: "Zimmer {{n}}",
+    resume: "Pause beenden",
+    rooms: "Zimmer heute",
+    tasks: "Aufgaben heute",
+    done: "erledigt",
+    open: "offen",
+    empty: "Heute nichts zugeteilt.",
+    assign: "Zimmer im Grundriss zuteilen",
+    markAbsent: "Heute abwesend melden",
+    markPresent: "Wieder anwesend",
+  },
+
 } satisfies Dict;
 
 export const dictionaries = { en, de } satisfies Record<Locale, Dict>;

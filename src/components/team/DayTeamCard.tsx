@@ -15,7 +15,8 @@ import AddHkForToday from "./AddHkForToday";
  * Schichtende; Hinweis „im Dienst ohne Etage“; nicht gewählte (freie) Personen erscheinen nicht. Daten nur aus
  * `GET /api/planung/team/today` (`getDayTeamView`), keine eigene Zählung.
  */
-export default function DayTeamCard({ pauses }: { pauses?: { userId: string; since: string }[] } = {}) {
+/** F12b (Simon 4): mit `onPerson` ist jeder Name antippbar und öffnet die Tagesdetails der Person (DM-Team-Hub). */
+export default function DayTeamCard({ pauses, onPerson, reloadToken }: { pauses?: { userId: string; since: string }[]; onPerson?: (id: string) => void; reloadToken?: number } = {}) {
   const { t, fmt } = useLocale();
   // F12 (V3-A1-08): laufende Pause je Person („Pause seit 12:04“), Daten aus `/api/dm/attention`.
   const pausedSince = new Map((pauses ?? []).map((p) => [p.userId, p.since]));
@@ -24,7 +25,7 @@ export default function DayTeamCard({ pauses }: { pauses?: { userId: string; sin
   const load = useCallback(() => {
     api<DayTeamView>("/api/planung/team/today").then((v) => { setView(v); setFailed(false); }).catch(() => setFailed(true));
   }, []);
-  useEffect(() => { load(); }, [load]);
+  useEffect(() => { load(); }, [load, reloadToken]);
   useSocket({ "assignments:applied": () => load(), "app:resync": () => load(), "user:floors": () => load() });
 
   if (failed && !view) return null;
@@ -41,7 +42,9 @@ export default function DayTeamCard({ pauses }: { pauses?: { userId: string; sin
       <ul className="flex flex-col divide-y divide-border-subtle" data-testid="day-team-list">
         {people.map((p) => (
           <li key={p.id} className="flex flex-wrap items-center gap-x-3 gap-y-1 py-2">
-            <span className="text-body-16 text-text-primary">{p.name}</span>
+            {onPerson
+              ? <button type="button" className="tap text-body-16 text-start text-text-primary underline-offset-4 hover:underline" onClick={() => onPerson(p.id)}>{p.name}</button>
+              : <span className="text-body-16 text-text-primary">{p.name}</span>}
             <Pill tone={p.role === "SUP" ? "accent" : "neutral"}>{t(`dayTeam.role${p.role}`)}</Pill>
             {p.kind && <span className="text-label text-text-muted">{t(`planungTool.type${p.kind}` as "planungTool.typeVOLLZEIT")}</span>}
             <span className="text-label text-text-muted">{p.floors.length ? t("dayTeam.floors", { floors: p.floors.join(", ") }) : t("dayTeam.noFloor")}</span>

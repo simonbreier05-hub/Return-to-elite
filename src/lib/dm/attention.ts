@@ -1,7 +1,7 @@
 /**
  * F12 „DM-Lagebild“: reine Regeln (client-sicher, ohne DB). Der Lader `attentionData.ts` liefert die Eingaben, die Route
- * `GET /api/dm/attention` das Ergebnis. Zeit kommt immer von außen (`now` = Simulationsuhr). Nie Gastnamen — Zimmer, Etagen
- * und Namen von Mitarbeitenden reichen.
+ * `GET /api/dm/attention` das Ergebnis. Zeit kommt immer von außen (`now` = Simulationsuhr). Gastname nur als Kurzname
+ * (`shortGuestName`) am Anreise-Eintrag (`guest`, F12b) — nie in `vars` (die könnten in Meldungen/Logs landen).
  */
 
 export type AttentionKind =
@@ -32,6 +32,8 @@ export interface AttentionItem {
   since?: string;
   /** Werte für den Anzeigetext (`dmAttention.<kind>`). */
   vars: Record<string, string | number>;
+  /** F12b (Simon 5): Kurzname des Gastes bei Anreisen — nur Anzeige für Supervisor/DM, nie in Meldungen/Logbuch. */
+  guest?: string;
 }
 
 export interface AttentionInput {
@@ -39,7 +41,7 @@ export interface AttentionInput {
   etaWarningMinutes: number;
   pauseTargetMinutes: number;
   backlogThreshold: number;
-  arrivals: { id: string; roomId: string; number: string; floor: number; eta: Date; vip: boolean; roomStatus: string }[];
+  arrivals: { id: string; roomId: string; number: string; floor: number; eta: Date; vip: boolean; roomStatus: string; guest?: string | null }[];
   orphaned: { roomId: string; number: string; floor: number; hkId: string; hkName: string; reason: string }[];
   guestRequests: { id: string; roomId: string; number: string; floor: number; kind: string; status: string; createdAt: Date; assignedToName: string | null }[];
   pauses: PauseInfo[];
@@ -80,9 +82,9 @@ export function attentionItems(x: AttentionInput): AttentionItem[] {
     if (a.roomStatus === "INSPECTED") continue;
     const diff = Math.round((a.eta.getTime() - nowMs) / 60_000);
     if (diff <= 0) {
-      items.push({ key: `arr:${a.id}`, kind: "ARRIVAL_OVERDUE", severity: "critical", roomId: a.roomId, roomNumber: a.number, floor: a.floor, since: a.eta.toISOString(), vars: { n: a.number, floor: a.floor, min: -diff, vip: a.vip ? 1 : 0 } });
+      items.push({ key: `arr:${a.id}`, kind: "ARRIVAL_OVERDUE", severity: "critical", roomId: a.roomId, roomNumber: a.number, floor: a.floor, since: a.eta.toISOString(), vars: { n: a.number, floor: a.floor, min: -diff, vip: a.vip ? 1 : 0 }, ...(a.guest ? { guest: a.guest } : {}) });
     } else if (diff <= x.etaWarningMinutes) {
-      items.push({ key: `arr:${a.id}`, kind: "ARRIVAL_AT_RISK", severity: a.vip ? "critical" : "warning", roomId: a.roomId, roomNumber: a.number, floor: a.floor, since: a.eta.toISOString(), vars: { n: a.number, floor: a.floor, min: diff, vip: a.vip ? 1 : 0 } });
+      items.push({ key: `arr:${a.id}`, kind: "ARRIVAL_AT_RISK", severity: a.vip ? "critical" : "warning", roomId: a.roomId, roomNumber: a.number, floor: a.floor, since: a.eta.toISOString(), vars: { n: a.number, floor: a.floor, min: diff, vip: a.vip ? 1 : 0 }, ...(a.guest ? { guest: a.guest } : {}) });
     }
   }
 
@@ -125,7 +127,14 @@ export function attentionItems(x: AttentionInput): AttentionItem[] {
     || (a.roomNumber ?? "").localeCompare(b.roomNumber ?? "", undefined, { numeric: true }));
 }
 
-/** Supervisor-Karte: Etagen, letzte Prüfung, offene Freigaben, Planverzug (Zimmer hinter dem linearen Tagesplan). */
+/** Housekeeperin auf den Etagen eines Supervisors (F12b): heutige Zimmer dort, davon fertig, gerade in Arbeit, Pause. */
+export interface SupervisorCardHk { id: string; name: string; total: number; done: number; working: string | null; pausedSince: string | null }
+
+/**
+ * Supervisor-Karte: Etagen, letzte Prüfung, offene Freigaben, Planverzug (Zimmer hinter dem linearen Tagesplan) und
+ * (F12b, Simon 6) der genaue Stand seiner Etagen: zu reinigen/fertig/offen (Regeln aus `dayNumbers.ts`), heute geprüft,
+ * DND, offene Mängel, offene Gastwünsche und die Housekeeperinnen dort mit Fortschritt.
+ */
 export interface SupervisorCard {
   id: string;
   name: string;
@@ -134,7 +143,17 @@ export interface SupervisorCard {
   openReleases: number;
   delay: number;
   pausedSince: string | null;
+  toClean: number;
+  cleaned: number;
+  inspectedToday: number;
+  dnd: number;
+  openDefects: number;
+  openRequests: number;
+  housekeepers: SupervisorCardHk[];
 }
+
+/** Weiterleitungs-Ziel für Gastwünsche (F12b): Personen des Tagesteams; `suggested` = HK des Zimmers / Supervisor der Etage. */
+export interface ForwardTarget { id: string; name: string; role: "HK" | "SUP" | "HM" }
 
 /**
  * Planverzug in Zimmern: bis jetzt erwartet = zu reinigen × (verstrichener Anteil der Schicht), minus fertig. Vor Arbeitsbeginn 0,
@@ -152,7 +171,9 @@ export interface DndInfo { roomId: string; number: string; floor: number; source
 export interface AttentionPayload {
   now: string;
   items: AttentionItem[];
-  guestRequests: { id: string; roomId: string; number: string; floor: number; kind: string; status: string; createdAt: string; assignedTo: { id: string; name: string } | null }[];
+  guestRequests: { id: string; roomId: string; number: string; floor: number; kind: string; status: string; createdAt: string; assignedTo: { id: string; name: string } | null; suggested: string[] }[];
+  /** F12b: Tagesteam als Weiterleitungs-Ziele (Supervisor zuerst). */
+  forwardTargets: ForwardTarget[];
   dnd: DndInfo[];
   /** Aktive Pausen je Person (älteste zuerst). */
   pauses: { userId: string; name: string; since: string; reason: string | null; roomNumber: string | null }[];

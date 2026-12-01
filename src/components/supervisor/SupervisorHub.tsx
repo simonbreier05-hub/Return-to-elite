@@ -59,19 +59,7 @@ export function SupervisorHub(p: SupervisorHubProps) {
   const wide = bp === "wide";
   const selected = p.roster.find((r) => r.id === p.selectedAttendantId) ?? null;
 
-  const kpiRow = (
-    <div className={cx("grid gap-3 sm:gap-4", phone ? "grid-cols-2" : "grid-cols-2 lg:grid-cols-4")}>
-      {SUP_KPIS.map((k) => {
-        const ui = SUP_KPI_UI[k];
-        const tone = (k === "dnd" || k === "defects") && p.kpis[k] > 0 ? "attention" : "default";
-        return phone ? (
-          <KpiTileCompact key={k} label={t(k === "open" ? "supHub.groupOpen" : ui.labelKey)} value={p.kpis[k]} icon={ui.icon} tone={tone} onClick={() => p.onKpi(k)} />
-        ) : (
-          <KpiTile key={k} label={t(ui.labelKey)} value={p.kpis[k]} icon={ui.icon} tone={tone} onClick={() => p.onKpi(k)} />
-        );
-      })}
-    </div>
-  );
+  const kpiRow = <SupervisorKpiRow kpis={p.kpis} onKpi={p.onKpi} />;
 
   const team = (
     <GlassCard as="section" aria-labelledby="sup-team-title" className="flex flex-col gap-5">
@@ -179,5 +167,24 @@ export function SupervisorHub(p: SupervisorHubProps) {
       {main}
       {p.detail}
     </>
+  );
+}
+
+/** Die vier Kennzahlen der Supervisor-Übersicht (`SUP_KPIS`) — auch auf der Duty-Manager-Startseite (F12b, Simon 7). */
+export function SupervisorKpiRow({ kpis, onKpi }: { kpis: Record<SupKpi, number>; onKpi: (k: SupKpi) => void }) {
+  const { t } = useLocale();
+  const phone = (useBreakpoint() ?? "tablet") === "phone";
+  return (
+    <div className={cx("grid gap-3 sm:gap-4", phone ? "grid-cols-2" : "grid-cols-2 lg:grid-cols-4")} data-testid="sup-kpis">
+      {SUP_KPIS.map((k) => {
+        const ui = SUP_KPI_UI[k];
+        const tone = (k === "dnd" || k === "defects") && kpis[k] > 0 ? "attention" : "default";
+        return phone ? (
+          <KpiTileCompact key={k} label={t(k === "open" ? "supHub.groupOpen" : ui.labelKey)} value={kpis[k]} icon={ui.icon} tone={tone} onClick={() => onKpi(k)} />
+        ) : (
+          <KpiTile key={k} label={t(ui.labelKey)} value={kpis[k]} icon={ui.icon} tone={tone} onClick={() => onKpi(k)} />
+        );
+      })}
+    </div>
   );
 }

@@ -243,6 +243,12 @@ export async function expireGuestDnd(now: Date): Promise<string[]> {
         dedupeKey: `DND_EXPIRED:${r.id}:${g.supId ?? "-"}`,
       });
     }
+    // F12b (Simon 3): auch der Duty Manager erfährt das Ende eines Gast-DND
+    await send({ targetRole: "duty_manager", targetUserId: null }, {
+      type: "DND_EXPIRED", level: "info", roomId: r.roomId, key: "notify.dndExpired", vars: { n: r.room.number, floor: r.room.floor },
+      message: `Zimmer ${r.room.number} (Etage ${r.room.floor}): „Bitte nicht stören“ abgelaufen — Zimmer kann wieder gereinigt werden.`,
+      dedupeKey: `DND_EXPIRED:${r.id}:dm`,
+    });
     created.push("DND_EXPIRED");
     void hk;
   }
