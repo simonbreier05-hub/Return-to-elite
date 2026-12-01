@@ -5,6 +5,7 @@ import RoomActionsCard from "@/components/roles/RoomActionsCard";
 import RoomWindowActions from "@/components/roles/RoomWindowActions";
 import FrontOfficeDnd from "@/components/roles/FrontOfficeDnd";
 import BlockedRoomsCard from "@/components/BlockedRoomsCard";
+import ArrivalConflictCard from "@/components/arrivals/ArrivalConflictCard";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { api } from "@/components/api";
 import { useSocket } from "@/components/useSocket";
@@ -205,6 +206,8 @@ export default function FrontOfficeView({ mode = "arrivals" }: { mode?: "arrival
         notices={
           <>
             {released && <Banner tone="info" icon="bell" title={released} />}
+            {/* F11: Opera-Nachimport weicht vom Handwert ab → ausdrücklich fragen, welcher Wert gilt */}
+            <ArrivalConflictCard />
             <BlockedRoomsCard role="front_office" />
             <FrontOfficeDnd />
             {/* Zimmer-Aktionen-Karte entfällt (Simon-Feedback 19.11.): Zimmerwechsel im Zimmerfenster, vorzeitige Abreise unter „Abreisen“ */}

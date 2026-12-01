@@ -2073,6 +2073,16 @@
     "errors.HK_NOT_FOUND": "Không tìm thấy nhân viên buồng.",
     "planungTool.ftPickFirst": "Chạm vào người trước, rồi đến tầng — hoặc chạm vào tầng để chọn người.",
     "planungTool.ftPickPersonFor": "Ai phụ trách tầng {{floor}}?",
-    "tagesplan.hintBand": "{{name}}: {{n}} phòng, mục tiêu {{target}}"
+    "tagesplan.hintBand": "{{name}}: {{n}} phòng, mục tiêu {{target}}",
+    "errors.NO_CONFLICT": "Không có câu hỏi mở cho phòng này.",
+    "notify.arrivalValueQuestion": "Phòng {{n}}: Opera báo {{field}} {{opera}}, nhập tay {{manual}} — giá trị nào được áp dụng?",
+    "notifyType.ARRIVAL_VALUE_CONFLICT": "Check-in: giá trị nào?",
+    "arrivalValue.title": "Giá trị nào được áp dụng?",
+    "arrivalValue.hint": "Opera báo giá trị khác với giá trị nhập tay. Cho đến khi quyết định, giá trị nhập tay được giữ.",
+    "arrivalValue.question": "Phòng {{n}}: {{field}} khác nhau giữa Opera và nhập tay.",
+    "arrivalValue.useOpera": "Dùng Opera: {{value}}",
+    "arrivalValue.keepManual": "Giữ giá trị nhập tay: {{value}}",
+    "arrivalValue.vipYes": "VIP",
+    "arrivalValue.vipNo": "không VIP"
   }
 }

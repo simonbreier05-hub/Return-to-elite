@@ -2073,6 +2073,16 @@
     "errors.HK_NOT_FOUND": "Kat görevlisi bulunamadı.",
     "planungTool.ftPickFirst": "Önce bir kişiye, sonra kat(lar)a dokunun — ya da bir kata dokunup kişi seçin.",
     "planungTool.ftPickPersonFor": "Kat {{floor}} kime?",
-    "tagesplan.hintBand": "{{name}}: {{n}} oda, hedef {{target}}"
+    "tagesplan.hintBand": "{{name}}: {{n}} oda, hedef {{target}}",
+    "errors.NO_CONFLICT": "Bu oda için açık soru yok.",
+    "notify.arrivalValueQuestion": "Oda {{n}}: Opera {{field}} {{opera}} bildiriyor, elle {{manual}} — hangi değer geçerli?",
+    "notifyType.ARRIVAL_VALUE_CONFLICT": "Giriş: hangi değer?",
+    "arrivalValue.title": "Hangi değer geçerli?",
+    "arrivalValue.hint": "Opera elle girilen değerden farklı bir değer bildiriyor. Karar verilene kadar elle girilen değer kalır.",
+    "arrivalValue.question": "Oda {{n}}: {{field}} Opera ile elle giriş arasında farklı.",
+    "arrivalValue.useOpera": "Opera'yı kullan: {{value}}",
+    "arrivalValue.keepManual": "Elle girileni koru: {{value}}",
+    "arrivalValue.vipYes": "VIP",
+    "arrivalValue.vipNo": "VIP değil"
   }
 }

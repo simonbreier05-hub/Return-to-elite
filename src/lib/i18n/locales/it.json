@@ -2073,6 +2073,16 @@
     "errors.HK_NOT_FOUND": "Cameriera non trovata.",
     "planungTool.ftPickFirst": "Tocca prima una persona, poi il piano — oppure tocca un piano e scegli una persona.",
     "planungTool.ftPickPersonFor": "Chi prende il piano {{floor}}?",
-    "tagesplan.hintBand": "{{name}}: {{n}} camere, obiettivo {{target}}"
+    "tagesplan.hintBand": "{{name}}: {{n}} camere, obiettivo {{target}}",
+    "errors.NO_CONFLICT": "Nessuna domanda aperta per questa camera.",
+    "notify.arrivalValueQuestion": "Camera {{n}}: Opera riporta {{field}} {{opera}}, a mano {{manual}} — quale valore vale?",
+    "notifyType.ARRIVAL_VALUE_CONFLICT": "Arrivo: quale valore?",
+    "arrivalValue.title": "Quale valore vale?",
+    "arrivalValue.hint": "Opera riporta un valore diverso da quello inserito a mano. Fino alla decisione resta il valore manuale.",
+    "arrivalValue.question": "Camera {{n}}: {{field}} diverso tra Opera e inserimento manuale.",
+    "arrivalValue.useOpera": "Usa Opera: {{value}}",
+    "arrivalValue.keepManual": "Tieni valore manuale: {{value}}",
+    "arrivalValue.vipYes": "VIP",
+    "arrivalValue.vipNo": "nessun VIP"
   }
 }

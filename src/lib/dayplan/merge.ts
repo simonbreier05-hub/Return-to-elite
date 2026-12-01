@@ -11,6 +11,7 @@ import { salutationKey } from "@/lib/guestGreeting";
 import { classifyTraceText } from "@/lib/import/traceClassifier";
 import type { ArrivalRow, DepartureRow, GuestName, InHouseRow, ParseIssue, TraceRow } from "@/lib/import/types";
 import { createRoomTask } from "@/lib/rooms/createRoomTask";
+import { askArrivalConflicts, readManual, reconcile, writeManual } from "@/lib/arrivals/manualValues";
 import { notifyListUpdate, type NewTrace, type RoomChange } from "@/lib/rooms/notifyListUpdate";
 import { compareWithForecast, deriveDayPlan, type DayCleaningType, type DayFiguresDerived } from "./derive";
 import { berlinToUtc } from "./time";
@@ -174,13 +175,21 @@ export async function mergeDay(date: string, userId: string): Promise<MergeResul
   changedAssigned = typeChanges.filter((c) => !!roomByNumber.get(c.number)?.assignedToId).length;
   for (const [number, old] of oldByRoom) if (!newByRoom.has(number) && !old.typeOverridden && old.cleaningType !== CARRYOVER) await prisma.dayRoomPlan.delete({ where: { id: old.id } });
   const lcoAfter = (await getSettings()).lateCheckoutAfterMinutes; // Betrieb L2: Late Check-out aus dem Report
+  // F11: von Hand gesetzte ETA/VIP nie still überschreiben — weicht Opera ab, bleibt der Handwert und das System fragt (manualValues.ts)
+  const manual = await readManual(date);
+  const asked: Parameters<typeof askArrivalConflicts>[1] = [];
   for (const r of derived.rooms) {
     const room = roomByNumber.get(r.room)!;
     const old = oldByRoom.get(r.room);
     // F3: Zimmerwechsel — Zeile des alten Zimmers (roomChangeTo) und Zeilen zu umgezogenen Aufenthalten nicht aus Opera überschreiben
     if (old?.roomChangeTo || (r.stay && movedKeys.has(`${r.room}|${r.stay}`)) || (r.arrivingStay && movedKeys.has(`${r.room}|${r.arrivingStay}`))) continue;
+    const rec = reconcile(manual[room.id], { eta: r.eta, vip: r.vip });
+    for (const f of rec.asked) {
+      const c = manual[room.id].conflict![f]!;
+      asked.push({ roomId: room.id, number: r.room, field: f, opera: c.opera, manual: c.manual });
+    }
     const base = {
-      laundryDue: r.laundryDue, nights: r.nights, vip: r.vip, eta: r.eta,
+      laundryDue: r.laundryDue, nights: r.nights, vip: rec.value.vip, eta: rec.value.eta,
       stayId: r.stay ? stayIdByKey.get(`${r.room}|${r.stay}`) ?? null : null,
       arrivingStayId: r.arrivingStay ? stayIdByKey.get(`${r.room}|${r.arrivingStay}`) ?? null : null,
       ...mergedLateCheckout(old, lateCheckoutFrom(r.depTime, lcoAfter)),
@@ -189,6 +198,9 @@ export async function mergeDay(date: string, userId: string): Promise<MergeResul
     else if (old) await prisma.dayRoomPlan.update({ where: { id: old.id }, data: { ...base, cleaningType: r.cleaningType } });
     else await prisma.dayRoomPlan.create({ data: { ...base, date, roomId: room.id, cleaningType: r.cleaningType } });
   }
+
+  if (Object.keys(manual).length) await writeManual(date, manual);
+  if (asked.length) await askArrivalConflicts(date, asked);
 
   // Forecast-Gegenprobe (nur Warnung)
   const fc = await prisma.forecastDay.findUnique({ where: { date } });
@@ -356,13 +368,15 @@ export async function applyDayPlanToBoard(date: string, userId: string) {
 
   // Erwartete Anreisen (Arrival) aus der Liste; manuell angelegte bleiben, frühere Import-Anreisen werden ersetzt.
   await prisma.arrival.deleteMany({ where: { source: "IMPORT", status: "EXPECTED" } });
+  const manualArr = await readManual(date); // F11: Handwerte (ETA/VIP) gelten auch für die neu angelegte Anreise
   let arrivalsCreated = 0;
   for (const p of plan.filter((x) => x.arrivingStayId)) {
     const stay = await prisma.stay.findUnique({ where: { id: p.arrivingStayId! } });
     if (!stay || stay.status === "IN_HOUSE") continue; // schon eingecheckt (Frühanreise)
     await prisma.arrival.create({ data: {
-      roomId: p.roomId, guestName: stay.guestName, eta: stay.arrivalTime ? berlinToUtc(date, stay.arrivalTime) : null,
-      vip: stay.vip, status: "EXPECTED", source: "IMPORT", createdById: userId,
+      roomId: p.roomId, guestName: stay.guestName,
+      eta: (() => { const m = manualArr[p.roomId]?.eta; const t = m !== undefined ? m : stay.arrivalTime; return t ? berlinToUtc(date, t) : null; })(),
+      vip: manualArr[p.roomId]?.vip ?? stay.vip, status: "EXPECTED", source: "IMPORT", createdById: userId,
     } });
     arrivalsCreated++;
   }

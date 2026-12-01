@@ -2073,6 +2073,16 @@
     "errors.HK_NOT_FOUND": "خدمه اتاق پیدا نشد.",
     "planungTool.ftPickFirst": "اول فرد را انتخاب کنید، سپس طبقه — یا طبقه را بزنید و فرد را انتخاب کنید.",
     "planungTool.ftPickPersonFor": "چه کسی طبقه {{floor}} را برعهده می‌گیرد؟",
-    "tagesplan.hintBand": "{{name}}: {{n}} اتاق، هدف {{target}}"
+    "tagesplan.hintBand": "{{name}}: {{n}} اتاق، هدف {{target}}",
+    "errors.NO_CONFLICT": "برای این اتاق سؤال بازی وجود ندارد.",
+    "notify.arrivalValueQuestion": "اتاق {{n}}: Opera {{field}} {{opera}} گزارش می‌دهد، دستی {{manual}} — کدام مقدار معتبر است؟",
+    "notifyType.ARRIVAL_VALUE_CONFLICT": "ورود: کدام مقدار؟",
+    "arrivalValue.title": "کدام مقدار معتبر است؟",
+    "arrivalValue.hint": "Opera مقداری متفاوت از مقدار دستی گزارش می‌دهد. تا تصمیم، مقدار دستی می‌ماند.",
+    "arrivalValue.question": "اتاق {{n}}: {{field}} بین Opera و ورود دستی متفاوت است.",
+    "arrivalValue.useOpera": "استفاده از Opera: {{value}}",
+    "arrivalValue.keepManual": "نگه داشتن مقدار دستی: {{value}}",
+    "arrivalValue.vipYes": "VIP",
+    "arrivalValue.vipNo": "بدون VIP"
   }
 }

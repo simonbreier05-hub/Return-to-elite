@@ -45,7 +45,7 @@ export interface RoomPlanEntry {
 const STRAIGHT_ROOMS: Record<number, string[]> = {
   1: ["101", "102", "123", "124", "125", "126", "127", "128", "129"],
   2: ["204", "205", "206", "207", "208", "209", "210", "211", "212", "214", "215", "216", "217", "218", "219", "220", "221", "222"],
-  3: ["304", "307", "308", "309", "310", "311", "312", "314", "315", "316", "317", "318", "319", "320", "321", "322"],
+  3: ["302", "304", "308", "309", "310", "311", "312", "314", "315", "316", "317", "318", "319", "320", "321", "322"],
   4: ["401", "402", "412", "414", "415", "416", "417", "418", "419", "420", "421", "422"],
   5: ["514", "515", "517", "518", "519", "521", "522"],
 };
@@ -92,27 +92,28 @@ const FLOOR_2 = buildFloor(
 // rooms) — read directly off the plan, not a +200 shift of floor 1.
 const FLOOR_3 = buildFloor(
   3,
-  ["301", "304", "307", "308", "309", "310", "311", "312", "314", "315", "316", "317", "318", "319", "320", "321", "322", "323", "324", "325", "326", "327", "328", "329", "330", "331", "332", "333", "334", "335", "336", "337", "338"],
+  ["301", "302", "304", "308", "309", "310", "311", "312", "314", "315", "316", "317", "318", "319", "320", "321", "322", "323", "324", "325", "326", "327", "328", "329", "330", "331", "332", "333", "334", "335", "336", "337", "338"],
   {
     // The plan shows one bracket spanning 304/307/308/309 plus a separate
     // one for 309/310 — modeled here as one connecting group; verify the
     // exact door-by-door pairing against the original if it matters.
-    "304": { interconnectingGroup: ["307", "308", "309"] },
-    "307": { interconnectingGroup: ["304", "308", "309"] },
-    "308": { interconnectingGroup: ["304", "307", "309"] },
-    "309": { interconnectingGroup: ["304", "307", "308", "310"] },
+    // Offizielle Zimmerliste v2.1: 307 existiert nicht (nicht aktiv), 302 schon — 307 aus der Gruppe entfernt.
+    "304": { interconnectingGroup: ["308", "309"] },
+    "308": { interconnectingGroup: ["304", "309"] },
+    "309": { interconnectingGroup: ["304", "308", "310"] },
     "310": { interconnectingGroup: ["309"] },
     "318": { interconnectingGroup: ["319"] },
     "319": { interconnectingGroup: ["318"] },
   }
 );
 
+// F11: Etage 4 laut offizieller Zimmerliste v2.1 = 26 Zimmer (426, 429, 430 fehlten in der Foto-Lesung).
 // Floor 4's Bebelplatz-facing wing (roughly 403-411 on the floors below) is
 // given over to guest terraces and the lobby overlook instead of guest
 // rooms — see FLOOR_FACILITIES for the TERRACE entries.
 const FLOOR_4 = buildFloor(
   4,
-  ["401", "402", "412", "414", "415", "416", "417", "418", "419", "420", "421", "422", "423", "424", "425", "428", "431", "432", "433", "434", "435", "436", "437"],
+  ["401", "402", "412", "414", "415", "416", "417", "418", "419", "420", "421", "422", "423", "424", "425", "426", "428", "429", "430", "431", "432", "433", "434", "435", "436", "437"],
   {
     "418": { interconnectingGroup: ["419"] },
     "419": { interconnectingGroup: ["418"] },
@@ -147,8 +148,8 @@ export const FLOORS = [1, 2, 3, 4, 5] as const;
 export const HOTEL = {
   floors: FLOORS,
   /**
-   * Floors whose room list is not yet checked against the official room list. Empty since F11
-   * (V3-A1-15: floor 5 confirmed, 18 rooms) — the UI shows a warning banner only while this is non-empty.
+   * Floors whose room list is not yet checked against the official room list. Empty since F11:
+   * every floor equals the official room list v2.1 (`ROOM_LIST`, 145 rooms; test tests/f11/dmRechte.integration.test.ts) — the UI shows a warning banner only while this is non-empty.
    */
   unconfirmedFloors: [] as readonly number[],
   get totalRooms(): number {

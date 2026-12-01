@@ -12,6 +12,7 @@ import { warnArrivalConflict } from "@/lib/rooms/arrivalConflict";
 import { markArrivingStayInHouse } from "@/lib/rooms/checkInStay";
 import { berlinToday } from "@/lib/import/businessDay";
 import { berlinHHMM } from "@/lib/dayplan/time";
+import { recordManual } from "@/lib/arrivals/manualValues";
 
 const PatchSchema = z.object({
   eta: z.coerce.date().nullable().optional(),
@@ -58,12 +59,14 @@ export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id
     if (stayId) broadcast("room:update", { room: await prisma.room.findUnique({ where: { id: arrival.roomId } }) });
   }
   // F11 (V3-A1-04): ETA/VIP aus dem Anreise-Editor gilt sofort auch im Tagesplan — Zimmerkarten, Listen und Zimmerfenster
-  // lesen `DayRoomPlan.eta`/`vip` (`loadRoomRows`). Ein späterer Opera-Nachimport setzt wieder den Opera-Stand.
+  // lesen `DayRoomPlan.eta`/`vip` (`loadRoomRows`). Weicht ein späterer Opera-Nachimport ab, fragt das System, welcher Wert gilt.
   const planPatch = {
     ...(parsed.data.eta !== undefined ? { eta: parsed.data.eta ? berlinHHMM(parsed.data.eta) : null } : {}),
     ...(parsed.data.vip !== undefined ? { vip: parsed.data.vip } : {}),
   };
   if (Object.keys(planPatch).length > 0) {
+    // F11: Handwert merken — ein Opera-Nachimport mit anderem Wert überschreibt ihn nicht still, sondern fragt (manualValues.ts)
+    await recordManual(berlinToday(), arrival.roomId, planPatch);
     const n = await prisma.dayRoomPlan.updateMany({ where: { date: berlinToday(), roomId: arrival.roomId }, data: planPatch });
     if (n.count > 0) broadcast("room:update", { room: await prisma.room.findUnique({ where: { id: arrival.roomId } }) });
   }

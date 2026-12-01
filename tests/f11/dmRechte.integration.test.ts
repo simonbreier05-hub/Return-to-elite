@@ -29,12 +29,14 @@ import { berlinToUtc } from "@/lib/dayplan/time";
 import { loadRoomRows } from "@/lib/lists/dayRows";
 import { hkPoolWhere } from "@/lib/planung/dayTeamPool";
 import { getRoomDetail } from "@/lib/rooms/roomDetail";
-import { roomNumbersForFloor } from "@/lib/floorplan/hotelDeRome";
+import { HOTEL, roomNumbersForFloor } from "@/lib/floorplan/hotelDeRome";
 import { ROOM_LIST } from "@/lib/rooms/roomList";
 import { navFor } from "@/lib/nav";
 import { PATCH as arrivalPatch } from "@/app/api/arrivals/[id]/route";
 import { GET as teamGet, POST as teamPost } from "@/app/api/planung/team/today/route";
 import { POST as notifyPost } from "@/app/api/notifications/route";
+import { GET as conflictsGet, POST as conflictsPost } from "@/app/api/arrivals/conflicts/route";
+import { readManual, reconcile, writeManual, askArrivalConflicts } from "@/lib/arrivals/manualValues";
 
 const ids: Record<string, string> = {};
 const GUEST = "Gastmann"; // erfundener Nachname; darf in keiner Meldung/keinem Logbuch stehen
@@ -146,6 +148,79 @@ describe("V3-A1-12/15", () => {
   });
   it("Etage 5 = 18 Zimmer wie die offizielle Zimmerliste", () => {
     expect(roomNumbersForFloor(5)).toHaveLength(18);
-    expect(new Set(roomNumbersForFloor(5))).toEqual(new Set(ROOM_LIST.filter((r) => r.floor === 5).map((r) => r.number)));
+  });
+  it("Grundriss = offizielle Zimmerliste der Chefin, jede Etage genau (32/36/33/26/18 = 145)", () => {
+    for (const f of [1, 2, 3, 4, 5]) {
+      expect([...roomNumbersForFloor(f)].sort()).toEqual(ROOM_LIST.filter((r) => r.floor === f).map((r) => r.number).sort());
+    }
+    expect([1, 2, 3, 4, 5].map((f) => roomNumbersForFloor(f).length)).toEqual([32, 36, 33, 26, 18]);
+    expect(HOTEL.totalRooms).toBe(145);
+  });
+});
+
+describe("Simon 30.11.: Opera-Nachimport ≠ Handwert → System fragt, welcher Wert gilt", () => {
+  it("reine Regel: gleicher Wert erledigt den Handwert, anderer Wert fragt (Handwert bleibt bis zur Entscheidung)", () => {
+    const same = { eta: "11:30" };
+    expect(reconcile(same, { eta: "11:30", vip: false })).toEqual({ value: { eta: "11:30", vip: false }, asked: [] });
+    expect(same.eta).toBeUndefined();
+    const diff: Parameters<typeof reconcile>[0] = { eta: "11:30" };
+    expect(reconcile(diff, { eta: "16:00", vip: false })).toEqual({ value: { eta: "11:30", vip: false }, asked: ["eta"] });
+    expect(diff!.conflict?.eta).toEqual({ opera: "16:00", manual: "11:30" });
+    // gleicher Opera-Wert noch einmal → keine zweite Meldung; „Handwert behalten“ gegen diesen Wert → keine Frage mehr
+    expect(reconcile(diff, { eta: "16:00", vip: false }).asked).toEqual([]);
+    const kept = { eta: "11:30", kept: { eta: "16:00" } };
+    expect(reconcile(kept, { eta: "16:00", vip: false })).toEqual({ value: { eta: "11:30", vip: false }, asked: [] });
+    expect(reconcile(kept, { eta: "17:00", vip: false }).asked).toEqual(["eta"]); // neuer Opera-Wert → wieder fragen
+  });
+
+  it("Handwert aus PATCH wird gemerkt; Nachimport mit anderer ETA → Frage + dringende Meldung an Front Office und DM ohne Gastnamen", async () => {
+    as("fo", "front_office");
+    expect((await patchArrival({ eta: berlinToUtc(D, "10:15").toISOString() })).status).toBe(200);
+    const map = await readManual(D);
+    expect(map[ids.room].eta).toBe("10:15");
+    const rec = reconcile(map[ids.room], { eta: "16:00", vip: true });
+    expect(rec).toEqual({ value: { eta: "10:15", vip: true }, asked: ["eta"] });
+    await writeManual(D, map);
+    await askArrivalConflicts(D, [{ roomId: ids.room, number: "301", field: "eta", opera: "16:00", manual: "10:15" }]);
+    const ns = await prisma.notification.findMany({ where: { type: "ARRIVAL_VALUE_CONFLICT" } });
+    expect(ns.map((n) => n.targetRole).sort()).toEqual(["duty_manager", "front_office"]);
+    for (const n of ns) { expect(n.level).toBe("warning"); expect(n.messageKey).toBe("notify.arrivalValueQuestion"); expect(n.message).not.toContain(GUEST); }
+  });
+
+  it("GET/POST /api/arrivals/conflicts: Housekeeper/Supervisor 403, Front Office und DM 200", async () => {
+    for (const [k, r] of [["hk", "room_attendant"], ["sup", "supervisor"]] as const) {
+      as(k, r);
+      expect((await conflictsGet()).status).toBe(403);
+      expect((await conflictsPost(req("POST", { roomId: ids.room, field: "eta", choice: "opera" }))).status).toBe(403);
+    }
+    as("fo", "front_office");
+    const list = await (await conflictsGet()).json() as { conflicts: unknown[] };
+    expect(list.conflicts).toEqual([{ roomId: ids.room, number: "301", field: "eta", opera: "16:00", manual: "10:15" }]);
+    as("dm", "duty_manager"); expect((await conflictsGet()).status).toBe(200);
+    expect((await conflictsPost(req("POST", { foo: 1 }))).status).toBe(400);
+  });
+
+  it("„Handwert behalten“ → Frage weg, Wert bleibt; „Opera übernehmen“ → Tagesplan + Anreise mit Opera-Wert; Logbuch ohne Gastnamen", async () => {
+    as("dm", "duty_manager");
+    expect((await conflictsPost(req("POST", { roomId: ids.room, field: "eta", choice: "manual" }))).status).toBe(200);
+    expect((await prisma.dayRoomPlan.findFirst({ where: { date: D, roomId: ids.room } }))?.eta).toBe("10:15");
+    const again = await conflictsPost(req("POST", { roomId: ids.room, field: "eta", choice: "manual" }));
+    expect(again.status).toBe(409);
+    expect((await again.json()).code).toBe("NO_CONFLICT");
+    const map = await readManual(D);
+    expect(reconcile(map[ids.room], { eta: "16:00", vip: true }).asked).toEqual([]); // gleicher Opera-Wert fragt nicht nochmal
+
+    // neuer Opera-Wert → neue Frage → Opera übernehmen
+    const m2 = await readManual(D);
+    reconcile(m2[ids.room], { eta: "17:45", vip: true });
+    await writeManual(D, m2);
+    as("fo", "front_office");
+    expect((await conflictsPost(req("POST", { roomId: ids.room, field: "eta", choice: "opera" }))).status).toBe(200);
+    expect((await prisma.dayRoomPlan.findFirst({ where: { date: D, roomId: ids.room } }))?.eta).toBe("17:45");
+    expect((await prisma.arrival.findUnique({ where: { id: ids.arr } }))?.eta?.toISOString()).toBe(berlinToUtc(D, "17:45").toISOString());
+    expect((await readManual(D))[ids.room]).toBeUndefined(); // Handwert erledigt
+    const logs = await prisma.auditLog.findMany({ where: { action: "ARRIVAL_CONFLICT_RESOLVED" } });
+    expect(logs).toHaveLength(2);
+    for (const a of logs) expect(a.meta ?? "").not.toContain(GUEST);
   });
 });

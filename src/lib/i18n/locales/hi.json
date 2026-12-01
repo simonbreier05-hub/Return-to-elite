@@ -2073,6 +2073,16 @@
     "errors.HK_NOT_FOUND": "रूम अटेंडेंट नहीं मिला।",
     "planungTool.ftPickFirst": "पहले व्यक्ति चुनें, फिर मंज़िल — या मंज़िल पर टैप करके व्यक्ति चुनें।",
     "planungTool.ftPickPersonFor": "मंज़िल {{floor}} कौन लेगा?",
-    "tagesplan.hintBand": "{{name}}: {{n}} कमरे, लक्ष्य {{target}}"
+    "tagesplan.hintBand": "{{name}}: {{n}} कमरे, लक्ष्य {{target}}",
+    "errors.NO_CONFLICT": "इस कमरे के लिए कोई खुला प्रश्न नहीं है।",
+    "notify.arrivalValueQuestion": "कमरा {{n}}: Opera {{field}} {{opera}} बताता है, हाथ से {{manual}} — कौन सा मान लागू है?",
+    "notifyType.ARRIVAL_VALUE_CONFLICT": "चेक-इन: कौन सा मान?",
+    "arrivalValue.title": "कौन सा मान लागू है?",
+    "arrivalValue.hint": "Opera हाथ से डाले गए मान से अलग मान बता रहा है। निर्णय तक हाथ वाला मान रहेगा।",
+    "arrivalValue.question": "कमरा {{n}}: {{field}} Opera और हाथ की प्रविष्टि में अलग है।",
+    "arrivalValue.useOpera": "Opera लें: {{value}}",
+    "arrivalValue.keepManual": "हाथ वाला मान रखें: {{value}}",
+    "arrivalValue.vipYes": "VIP",
+    "arrivalValue.vipNo": "VIP नहीं"
   }
 }
