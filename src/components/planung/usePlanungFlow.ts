@@ -78,7 +78,16 @@ export function usePlanungTeam(date: string | null) {
     catch (e) { setError(e instanceof Error ? e.message : "?"); return false; } finally { setSaving(false); }
   }, [date, floorSel]);
 
-  return { state, sel, floorSel, loading, saving, error, load, toggle, pickFloor, setShiftEnd, verdict, missing, openFloors, chosenSups, saveTeam, saveFloors };
+  /** F11: nach „Kraft für heute hinzufügen“ Stammdaten neu laden, Person auswählen — übrige (ungespeicherte) Auswahl bleibt. */
+  const hkAdded = useCallback(async () => {
+    if (!date) return;
+    try {
+      const s = await api<TeamState>(`/api/planung/team?date=${date}`);
+      setState(s);
+      setSel((cur) => ({ ...cur, hk: [...new Set([...cur.hk, ...s.selected.hk.filter((id) => !cur.hk.includes(id) && !(state?.members.hk ?? []).some((h) => h.id === id))])] }));
+    } catch (e) { setError(e instanceof Error ? e.message : "?"); }
+  }, [date, state]);
+  return { state, sel, floorSel, loading, saving, error, load, toggle, pickFloor, setShiftEnd, hkAdded, verdict, missing, openFloors, chosenSups, saveTeam, saveFloors };
 }
 
 export interface PlanResultView { counts: PlanCounts; warnings: { severity: "WARNING" | "INFO"; message: string }[] }

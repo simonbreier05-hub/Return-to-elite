@@ -109,6 +109,32 @@ describe("Tagesplan aus Import (Wegwerf-DB)", () => {
     expect(await prisma.arrival.count({ where: { source: "IMPORT", status: "EXPECTED" } })).toBe(7); // ersetzt statt verdoppelt
   });
 
+  it("F11 (Simon 30.11.): Handwert-ETA ≠ Opera beim Nachimport → Handwert bleibt, System fragt (Meldung FO + DM); gleicher Wert erledigt ihn", async () => {
+    const { recordManual, readManual } = await import("@/lib/arrivals/manualValues");
+    const p = await prisma.dayRoomPlan.findFirstOrThrow({ where: { date: TODAY, eta: { not: null } }, include: { room: true } });
+    const opera = p.eta!;
+    const manual = opera === "09:05" ? "09:10" : "09:05";
+    await recordManual(TODAY, p.roomId, { eta: manual });
+    await mergeDay(TODAY, userId);
+    expect((await prisma.dayRoomPlan.findFirstOrThrow({ where: { date: TODAY, roomId: p.roomId } })).eta).toBe(manual); // nie still überschrieben
+    expect((await readManual(TODAY))[p.roomId].conflict?.eta).toEqual({ opera, manual });
+    const ns = await prisma.notification.findMany({ where: { type: "ARRIVAL_VALUE_CONFLICT", roomId: p.roomId } });
+    expect(ns.map((n) => n.targetRole).sort()).toEqual(["duty_manager", "front_office"]);
+    await mergeDay(TODAY, userId); // gleicher Nachimport → keine zweite Meldung
+    expect(await prisma.notification.count({ where: { type: "ARRIVAL_VALUE_CONFLICT", roomId: p.roomId } })).toBe(2);
+    const arr = await prisma.arrival.findFirst({ where: { roomId: p.roomId, source: "IMPORT", status: "EXPECTED" } });
+    if (arr) { // erwartete Anreise trägt ebenfalls den Handwert
+      await applyDayPlanToBoard(TODAY, userId);
+      const { berlinHHMM } = await import("@/lib/dayplan/time");
+      expect(berlinHHMM((await prisma.arrival.findFirstOrThrow({ where: { roomId: p.roomId, source: "IMPORT", status: "EXPECTED" } })).eta!)).toBe(manual);
+    }
+    // Opera zieht nach (Handwert = Opera) → Handwert und Frage erledigt
+    await recordManual(TODAY, p.roomId, { eta: opera });
+    await mergeDay(TODAY, userId);
+    expect((await readManual(TODAY))[p.roomId]).toBeUndefined();
+    expect((await prisma.dayRoomPlan.findFirstOrThrow({ where: { date: TODAY, roomId: p.roomId } })).eta).toBe(opera);
+  });
+
   it("F1 (K1): gestern DIRTY, heute nicht im Plan → bleibt schmutzig, „Rest vom Vortag“, zählt mit, DM-Hinweis einmal", async () => {
     const yesterday = new Date("2026-10-05T16:00:00Z");
     const mk = (number: string, status: string) => prisma.room.create({ data: { number, floor: 1, section: "1A", type: "STANDARD", status, statusSince: yesterday } });

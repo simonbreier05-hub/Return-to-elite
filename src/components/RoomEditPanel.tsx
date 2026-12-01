@@ -1,4 +1,5 @@
 "use client";
+import { ArrivalEditLink } from "@/components/room/ArrivalEditLink";
 
 import { guestStillInText } from "@/lib/ui/guestPresence";
 import TwoTapButton from "@/components/TwoTapButton";
@@ -40,6 +41,7 @@ function RoomEditLight({ room, onChanged }: { room: RoomDetail; onChanged: () =>
   return (
     <div className="mt-4 space-y-5 rounded-(--glass-radius-md) border border-border-subtle bg-surface-card-raised p-3" data-testid="room-edit">
       <p className="text-xs text-text-secondary">{t("roomEdit.viewOnly")}</p>
+      <ArrivalEditLink room={room} />
       {msg && <p role={msg.ok ? "status" : "alert"} className={`text-sm font-medium ${msg.ok ? "text-status-success-fg" : "text-status-danger-fg"}`}>{msg.text}</p>}
 
       <section>

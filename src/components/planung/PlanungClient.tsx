@@ -319,7 +319,7 @@ export default function PlanungClient({ initialHouse }: { initialHouse: HouseDat
             {!listsReady(appliedMap) && items.length > 0 && !reading && <p className="mt-2 text-label text-pl-muted">{t("planungTool.needDepartures")}</p>}
           </>
         ) : step === 2 ? (
-          <TeamStep state={team.state} sel={team.sel} onToggle={team.toggle} verdict={team.verdict} missing={team.missing} loading={team.loading} previous={team.state?.source === "previous"} onShiftEnd={(id, v) => void team.setShiftEnd(id, v)} />
+          <TeamStep state={team.state} sel={team.sel} onToggle={team.toggle} verdict={team.verdict} missing={team.missing} loading={team.loading} previous={team.state?.source === "previous"} onShiftEnd={(id, v) => void team.setShiftEnd(id, v)} candidates={team.state?.candidates} onHkAdded={() => void team.hkAdded()} />
         ) : step === 3 ? (
           <>
             <FloorTeamStep state={floorTeam.state} loading={floorTeam.loading} assign={floorTeam.assign} active={floorTeam.active} open={floorTeam.open}

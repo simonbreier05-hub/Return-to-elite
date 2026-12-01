@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { FLOOR_ORDER } from "@/lib/planung/model";
 import { personEstimate, type FloorKpi, type FloorWarning, type Person, type Suggestion, type TeamRole } from "@/lib/planung/floorTeam";
@@ -40,6 +41,8 @@ export interface FloorTeamProps {
  */
 export default function FloorTeamStep(p: FloorTeamProps) {
   const { t } = useLocale();
+  // F11 (V3-A1-13): Etage ohne gewählte Person antippen → Personenauswahl direkt an der Etage
+  const [pickFor, setPickFor] = useState<number | null>(null);
   if (!p.state) return <p className="mt-3 text-sm text-pl-muted">{p.loading ? t("planungTool.ftLoading") : t("planungTool.noData")}</p>;
   const { people, loads } = p.state;
   const byId = new Map(people.map((x) => [x.id, x]));
@@ -103,7 +106,7 @@ export default function FloorTeamStep(p: FloorTeamProps) {
 
         <div>
           <p role="status" className="mb-2 min-h-5 text-sm text-brass-ink">
-            {activePerson ? <>{t("planungTool.ftPickHint", { name: activePerson.name })} <button type="button" onClick={p.onDone} className="ms-1 min-h-12 rounded-full px-2 underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass-light">{t("planungTool.ftDone")}</button></> : ""}
+            {activePerson ? <>{t("planungTool.ftPickHint", { name: activePerson.name })} <button type="button" onClick={p.onDone} className="ms-1 min-h-12 rounded-full px-2 underline underline-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass-light">{t("planungTool.ftDone")}</button></> : t("planungTool.ftPickFirst")}
           </p>
           <ul className="space-y-2.5">
             {FLOOR_ORDER.map((f, row) => {
@@ -117,9 +120,9 @@ export default function FloorTeamStep(p: FloorTeamProps) {
                 <li key={f} className="pl-rise rounded-[18px] border border-line-1 bg-night-600 p-3" style={{ ["--i" as string]: row + 3 }}
                   onDragOver={(e) => { if (e.dataTransfer.types.includes(DRAG_TYPE)) e.preventDefault(); }}
                   onDrop={(e) => { const id = e.dataTransfer.getData(DRAG_TYPE); if (id) { e.preventDefault(); p.onDrop(id, f); } }}>
-                  <button type="button" disabled={!activePerson} onClick={() => p.onTapFloor(f)} aria-pressed={activePerson ? activeOn : undefined}
-                    aria-label={activePerson ? t(activeOn ? "planungTool.ftTapRemove" : "planungTool.ftTapAdd", { name: activePerson.name, floor: f }) : t("planungTool.floorN", { n: f })}
-                    className={`flex w-full min-h-12 items-center gap-3 rounded-xl text-start focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass-light ${activePerson ? "cursor-pointer hover:bg-night-800" : "cursor-default"} ${activeOn ? "ring-1 ring-brass-light" : ""}`}>
+                  <button type="button" onClick={() => (activePerson ? p.onTapFloor(f) : setPickFor(pickFor === f ? null : f))} aria-pressed={activePerson ? activeOn : undefined} aria-expanded={activePerson ? undefined : pickFor === f}
+                    aria-label={activePerson ? t(activeOn ? "planungTool.ftTapRemove" : "planungTool.ftTapAdd", { name: activePerson.name, floor: f }) : t("planungTool.ftPickPersonFor", { floor: f })}
+                    className={`flex w-full min-h-12 cursor-pointer items-center gap-3 rounded-xl text-start hover:bg-night-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass-light ${activeOn ? "ring-1 ring-brass-light" : ""}`}>
                     <span aria-hidden className="w-8 text-center font-serif text-4xl font-semibold leading-none">{f}</span>
                     <span className="min-w-0 flex-1">
                       <span className="block text-sm font-semibold">{t("planungTool.floorN", { n: f })} · <span className="font-normal text-pl-muted">{t("planungTool.ftRoomsCredits", { rooms: l.rooms, credits: l.credits })}</span></span>
@@ -134,6 +137,21 @@ export default function FloorTeamStep(p: FloorTeamProps) {
                     )}
                   </button>
 
+                  {!activePerson && pickFor === f && (
+                    <div role="group" aria-label={t("planungTool.ftPickPersonFor", { floor: f })} data-testid={`floor-picker-${f}`} className="mt-2 rounded-xl border border-line-2 bg-night-800 p-2">
+                      <p className="mb-1 text-label text-pl-muted">{t("planungTool.ftPickPersonFor", { floor: f })}</p>
+                      <ul className="flex flex-wrap gap-1.5">
+                        {people.filter((x) => ROLES.includes(x.role) && !(p.assign[x.id] ?? []).includes(f)).map((x) => (
+                          <li key={x.id}>
+                            <button type="button" onClick={() => { p.onDrop(x.id, f); setPickFor(null); }}
+                              className="inline-flex min-h-12 items-center gap-1.5 rounded-full border border-line-1 px-3 text-sm hover:border-line-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brass-light">
+                              <span aria-hidden className="text-label text-brass-ink">{ROLE_ICON[x.role]}</span>{label(x)}
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
                   <div className="mt-2 grid gap-2 sm:grid-cols-3">
                     {ROLES.map((role) => {
                       const here = on.filter((x) => x.role === role);

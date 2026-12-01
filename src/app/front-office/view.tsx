@@ -5,6 +5,7 @@ import RoomActionsCard from "@/components/roles/RoomActionsCard";
 import RoomWindowActions from "@/components/roles/RoomWindowActions";
 import FrontOfficeDnd from "@/components/roles/FrontOfficeDnd";
 import BlockedRoomsCard from "@/components/BlockedRoomsCard";
+import ArrivalConflictCard from "@/components/arrivals/ArrivalConflictCard";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { api } from "@/components/api";
 import { useSocket } from "@/components/useSocket";
@@ -85,6 +86,15 @@ export default function FrontOfficeView({ mode = "arrivals" }: { mode?: "arrival
   useEffect(() => {
     void load();
   }, [load]);
+  // F11 (V3-A1-04): Sprung aus dem Zimmerfenster (`?arrival=<id>`) öffnet diese Anreise direkt im Editor.
+  useEffect(() => {
+    try {
+      const id = new URLSearchParams(window.location.search).get("arrival");
+      if (id) setSelectedId(id);
+    } catch {
+      /* ohne Parameter normale Liste */
+    }
+  }, []);
 
   const upsert = (a: Record<string, unknown> | undefined) => {
     if (!a || typeof a.id !== "string") return;
@@ -196,6 +206,8 @@ export default function FrontOfficeView({ mode = "arrivals" }: { mode?: "arrival
         notices={
           <>
             {released && <Banner tone="info" icon="bell" title={released} />}
+            {/* F11: Opera-Nachimport weicht vom Handwert ab → ausdrücklich fragen, welcher Wert gilt */}
+            <ArrivalConflictCard />
             <BlockedRoomsCard role="front_office" />
             <FrontOfficeDnd />
             {/* Zimmer-Aktionen-Karte entfällt (Simon-Feedback 19.11.): Zimmerwechsel im Zimmerfenster, vorzeitige Abreise unter „Abreisen“ */}

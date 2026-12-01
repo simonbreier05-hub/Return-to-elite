@@ -10,6 +10,7 @@ import { getDayNumbers } from "@/lib/dayplan/dayNumbersData";
 import { roomBand } from "@/lib/planung/floorTeam";
 import { isDoneStatus, isToClean } from "@/lib/dayplan/dayNumbers";
 import type { TKey } from "@/lib/i18n/translations";
+import { hkPoolWhere } from "@/lib/planung/dayTeamPool";
 
 /**
  * F5 Aufgabe 1 (H14): Meldungen an den Duty Manager — dringend (Pop-up + Ton), ohne Gastnamen. Mitarbeiternamen nur an
@@ -29,10 +30,10 @@ export async function staffing(date: string) {
   const [{ numbers }, settings, present] = await Promise.all([
     getDayNumbers(date),
     getSettings(),
-    prisma.user.count({ where: { role: "room_attendant", hkActive: true, OR: [{ absentDate: null }, { absentDate: { not: date } }] } }),
+    prisma.user.count({ where: { AND: [await hkPoolWhere(date), { OR: [{ absentDate: null }, { absentDate: { not: date } }] }] } }),
   ]);
   const perHk = Math.max(1, roomBand("VOLLZEIT", settings as unknown as Record<string, number>).hi);
-  return { needed: Math.ceil(numbers.toClean / perHk), present, toClean: numbers.toClean, open: numbers.toClean - numbers.cleaned };
+  return { needed: Math.ceil(numbers.toClean / perHk), present, toClean: numbers.toClean, open: numbers.toClean - numbers.cleaned, perHk };
 }
 
 /**

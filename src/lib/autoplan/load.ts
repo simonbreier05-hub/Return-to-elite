@@ -18,6 +18,7 @@ import { greenRoomsOn } from "@/lib/guest/green";
 import { personalShiftEnd } from "@/lib/rooms/orphaned";
 
 import { SUITE_TYPES } from "./types";
+import { hkPoolWhere } from "@/lib/planung/dayTeamPool";
 export { SUITE_TYPES };
 /** Zimmer in diesen Status werden nicht gereinigt/zugeteilt. */
 const NOT_CLEANED = new Set(["OUT_OF_ORDER", "OUT_OF_SERVICE", "GREEN_OPT_OUT"]);
@@ -156,7 +157,7 @@ export async function loadDay(date: string, opts: { attendantIds?: string[] } = 
   }
 
   const team = opts.attendantIds ?? (await teamIdsFor(date));
-  const users = await prisma.user.findMany({ where: { role: "room_attendant", hkActive: true }, orderBy: { name: "asc" } });
+  const users = await prisma.user.findMany({ where: await hkPoolWhere(date), orderBy: { name: "asc" } });
   const avgCredit = rooms.length ? rooms.reduce((a, r) => a + r.credits, 0) / rooms.length : 1;
   const hks = users.map((u) => {
     return {

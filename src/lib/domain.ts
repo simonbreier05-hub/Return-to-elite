@@ -255,7 +255,7 @@ export const DEFAULT_SETTINGS = {
   // after creation — see src/lib/guestDataRetention.ts.
   guestDataRetentionDays: 30,
   // Zimmer, die das Hotel tatsächlich hat (Opera-Forecast: Auslastung ≈ belegt ÷ (Zimmer − OOO)).
-  // Das Hotel hat 145 Zimmer; die Grundriss-Digitalisierung (HOTEL, 139) ist davon unabhängig.
+  // Das Hotel hat 145 Zimmer; der Grundriss (HOTEL) enthält seit F11 genau die offizielle Zimmerliste v2.1 (145).
   roomInventory: 145,
   // DSGVO (M3): Uhrzeit (Europe/Berlin, volle Stunde), zu der jeden Abend alle Gastdaten gelöscht werden.
   guestPurgeHour: 22,

@@ -10,11 +10,12 @@ import TodayAtAGlance from "@/components/TodayAtAGlance";
 import { glanceKpis } from "@/lib/dayplan/glance";
 import type { DayNumberRow, DayNumbers } from "@/lib/dayplan/dayNumbers";
 import ErrorBoundary from "@/components/ErrorBoundary";
-import { FLOORS, HOTEL, type RoomStatus, type RoomTaskType } from "@/lib/domain";
+import { FLOORS, type RoomStatus, type RoomTaskType } from "@/lib/domain";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { errorText } from "@/lib/i18n/errorText";
 import HubMissingNotice, { type HubState } from "@/components/HubMissingNotice";
 import { DutyHouse } from "@/components/dutymanager/DutyHouse";
+import DayTeamCard from "@/components/team/DayTeamCard";
 import { Banner, Button, Field, GlassCard } from "@/components/ui";
 
 interface Room {
@@ -180,15 +181,15 @@ export default function DutyManagerView() {
                   <HubMissingNotice hub={hub} planner glass />
                   <ProfileSuggestionsCard />
                   {/* Gesperrte Zimmer und Zimmer-Aktionen: eigener Punkt „Probleme“ (Simon-Feedback 19.11.2026) */}
-                  {HOTEL.unconfirmedFloors.length > 0 && (
-                    <Banner tone="warning" title={t("common.unconfirmedFloorNotice", { floors: HOTEL.unconfirmedFloors.join(", ") })} />
-                  )}
                 </>
               }
             />
           )}
         />
       </ErrorBoundary>
+
+      {/* F11 (V3-A1-10): Team des Tages + „Kraft für heute hinzufügen“ */}
+      <DayTeamCard />
 
       {/* Live-Listen entfernt (Simon-Feedback 18.11.2026): der DM sieht die Zimmer im Menüpunkt „Zimmer“ (Grundriss). */}
       <GlassCard as="section" aria-labelledby="dm-tasks-title" className="flex flex-col gap-4">

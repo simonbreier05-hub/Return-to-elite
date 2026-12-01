@@ -295,6 +295,7 @@ export function CrewDetailBody({
 export function hintText(t: ReturnType<typeof useLocale>["t"], h: PlanHint): string {
   switch (h.kind) {
     case "overload": return t("tagesplan.hintOverload", { name: h.name ?? "", n: h.count ?? 0 });
+    case "band": return t("tagesplan.hintBand", { name: h.name ?? "", n: h.count ?? 0, target: h.band ? (h.band.lo === h.band.hi ? String(h.band.lo) : `${h.band.lo}–${h.band.hi}`) : "" });
     case "floors": return t("tagesplan.hintFloors", { name: h.name ?? "", list: (h.floors ?? []).join(", ") });
     case "level": return t("tagesplan.hintLevel", { name: h.name ?? "" });
     case "unassigned": return t("tagesplan.hintUnassigned", { n: h.count ?? 0, list: (h.floors ?? []).join(", ") });

@@ -5,6 +5,9 @@ import { prisma } from "@/lib/db";
 import { requireAuth, requireRole } from "@/lib/rbac";
 import { broadcast } from "@/lib/realtime";
 import { berlinDate, berlinToUtc } from "@/lib/dayplan/time";
+import { berlinToday } from "@/lib/import/businessDay";
+import { staffing } from "@/lib/notify/dmAlerts";
+import { keyed } from "@/lib/i18n/notificationText";
 
 /**
  * GET /api/notifications — alerts for my role (duty_manager sees all).
@@ -52,24 +55,34 @@ export async function GET(req: NextRequest) {
 const PAGE = 60;
 
 const StaffingRequestBody = z.object({
-  message: z.string().trim().min(1).max(500),
+  message: z.string().trim().min(1).max(500).optional(),
 });
 
-/** POST /api/notifications — supervisor asks the duty manager for more hands. */
+/**
+ * POST /api/notifications — Supervisor bittet den Duty Manager um mehr Personal („Zusätzliches Personal anfordern“, F11 V3-A1-10).
+ * Ohne `message` rechnet der Server die Zahlen selbst (Bedarf/Zimmer/in Schicht wie „Personal reicht nicht“) — deutscher Klartext
+ * plus Textschlüssel für die Sprache des DM. Keine Gastdaten.
+ */
 export async function POST(req: NextRequest) {
   const auth = await requireRole(["supervisor"]);
   if (!auth.ok) return auth.response;
 
-  const parsed = StaffingRequestBody.safeParse(await req.json().catch(() => null));
+  const parsed = StaffingRequestBody.safeParse(await req.json().catch(() => ({})));
   if (!parsed.success) return NextResponse.json({ error: "message is required.", code: "TEXT_REQUIRED" }, { status: 400 });
 
+  let text: { message: string; messageKey?: string; messageVars?: string };
+  if (parsed.data.message) text = { message: parsed.data.message };
+  else {
+    const st = await staffing(berlinToday());
+    // Zimmer über der Kapazität der Anwesenden (Vollzeit-Ziel je Kraft) müssten ohne Hilfe zurückgestellt werden
+    const vars = { needed: st.needed, total: st.toClean, onShift: st.present, defer: Math.max(0, st.toClean - st.present * st.perHk) };
+    text = {
+      message: `Supervisor: Heute werden ${vars.needed} Room Attendants für ${vars.total} Zimmer benötigt, nur ${vars.onShift} sind in Schicht. Ohne zusätzliche Hilfe müssten ${vars.defer} Zimmer zurückgestellt werden.`,
+      ...keyed("planning.staffingRequestMessage", vars),
+    };
+  }
   const notification = await prisma.notification.create({
-    data: {
-      type: "STAFFING_REQUEST",
-      level: "warning",
-      targetRole: "duty_manager",
-      message: parsed.data.message,
-    },
+    data: { type: "STAFFING_REQUEST", level: "warning", targetRole: "duty_manager", ...text },
   });
   broadcast("notification:new", { notification });
   return NextResponse.json({ notification }, { status: 201 });
