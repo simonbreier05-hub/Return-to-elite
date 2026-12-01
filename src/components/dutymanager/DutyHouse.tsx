@@ -27,8 +27,6 @@ export interface DutyHouseProps {
   notices?: ReactNode;
   /** F12: „Braucht Aufmerksamkeit“ — direkt unter den Hinweisen, vor allem anderen. */
   attention?: ReactNode;
-  /** F12 (V3-A1-11): Supervisor-Karten, unter „Fortschritt je Etage“. */
-  supervisors?: ReactNode;
 }
 
 interface Tile { key: GlanceKey; label: string; value: string | number; icon: IconName; attention?: boolean }
@@ -38,7 +36,7 @@ interface Tile { key: GlanceKey; label: string; value: string | number; icon: Ic
  * Fortschritt je Etage, Planstatus. Reine Darstellung — alle Zahlen kommen fertig von `app/duty-manager/view.tsx`
  * (gleiche Quellen wie vorher); jede Kachel öffnet dieselbe Detailansicht wie bisher.
  */
-export function DutyHouse({ numbers, kpis, rooms, unassignedFloors, plan, open, notices, attention, supervisors }: DutyHouseProps) {
+export function DutyHouse({ numbers, kpis, rooms, unassignedFloors, plan, open, notices, attention }: DutyHouseProps) {
   const { t, fmt } = useLocale();
   const bp = useBreakpoint() ?? "tablet";
   const phone = bp === "phone";
@@ -147,7 +145,6 @@ export function DutyHouse({ numbers, kpis, rooms, unassignedFloors, plan, open, 
         </ul>
       </GlassCard>
 
-      {supervisors && <GlassCard className="flex flex-col gap-4">{supervisors}</GlassCard>}
     </div>
   );
 }

@@ -15,9 +15,7 @@ import { useLocale } from "@/lib/i18n/LocaleContext";
 import { errorText } from "@/lib/i18n/errorText";
 import HubMissingNotice, { type HubState } from "@/components/HubMissingNotice";
 import { DutyHouse } from "@/components/dutymanager/DutyHouse";
-import DayTeamCard from "@/components/team/DayTeamCard";
 import { DmAttention } from "@/components/dutymanager/DmAttention";
-import { SupervisorCards } from "@/components/dutymanager/SupervisorCards";
 import { useDmAttention } from "@/components/dutymanager/useDmAttention";
 import { Banner, Button, Field, GlassCard } from "@/components/ui";
 
@@ -186,7 +184,6 @@ export default function DutyManagerView({ currentUserId }: { currentUserId: stri
               plan={plan}
               open={open}
               attention={<DmAttention data={attention.data} failed={attention.failed} currentUserId={currentUserId} onChanged={() => { void attention.reload(); refetchSoon(); }} />}
-              supervisors={attention.data ? <SupervisorCards cards={attention.data.supervisors} /> : null}
               notices={
                 <>
                   <HubMissingNotice hub={hub} planner glass />
@@ -199,10 +196,7 @@ export default function DutyManagerView({ currentUserId }: { currentUserId: stri
         />
       </ErrorBoundary>
 
-      {/* F11 (V3-A1-10): Team des Tages + „Kraft für heute hinzufügen“ */}
-      <div id="dm-day-team" className="scroll-mt-24">
-        <DayTeamCard pauses={attention.data?.pauses} />
-      </div>
+      {/* F11 (V3-A1-10)/F12: Team des Tages, Supervisor-Karten und Pausen stehen unter „Team“ (/duty-manager/team), damit die Startseite kurz bleibt. */}
 
       {/* Live-Listen entfernt (Simon-Feedback 18.11.2026): der DM sieht die Zimmer im Menüpunkt „Zimmer“ (Grundriss). */}
       <GlassCard as="section" aria-labelledby="dm-tasks-title" className="flex flex-col gap-4">

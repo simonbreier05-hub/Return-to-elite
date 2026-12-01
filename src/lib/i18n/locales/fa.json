@@ -2125,6 +2125,7 @@
     "notifyType.PAUSE_OVERDUE": "استراحت طولانی",
     "dmAttention.sevCritical": "فوری",
     "dmAttention.sevWarning": "توجه",
-    "dmAttention.sevInfo": "یادداشت"
+    "dmAttention.sevInfo": "یادداشت",
+    "nav.team": "تیم"
   }
 }

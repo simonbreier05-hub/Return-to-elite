@@ -2125,6 +2125,7 @@
     "notifyType.PAUSE_OVERDUE": "ब्रेक बहुत लंबा",
     "dmAttention.sevCritical": "तत्काल",
     "dmAttention.sevWarning": "ध्यान दें",
-    "dmAttention.sevInfo": "सूचना"
+    "dmAttention.sevInfo": "सूचना",
+    "nav.team": "टीम"
   }
 }

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { api } from "@/components/api";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { errorText } from "@/lib/i18n/errorText";
@@ -25,11 +26,12 @@ const SEVERITY_KEY: Record<AttentionSeverity, TKey> = { critical: "dmAttention.s
 
 /**
  * F12 „Braucht Aufmerksamkeit“ (DM-Startseite, ganz oben): dringendste Punkte zuerst; Antippen öffnet das Zimmerfenster
- * (`LiveRoomModal`) oder springt zur Person in „Team heute“. Leer = „Alles im Plan“. Darunter offene Gastwünsche mit
+ * (`LiveRoomModal`) oder öffnet „Team“ (/duty-manager/team). Leer = „Alles im Plan“. Darunter offene Gastwünsche mit
  * „Übernehmen“/„Erledigt“ (dieselben Wege wie `/supervisor/guest-requests`; der Gast sieht den Status beim nächsten Abruf).
  */
 export function DmAttention({ data, failed, currentUserId, onChanged }: { data: AttentionPayload | null; failed: boolean; currentUserId: string; onChanged: () => void }) {
   const { t, fmt } = useLocale();
+  const router = useRouter();
   const [room, setRoom] = useState<string | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -45,7 +47,8 @@ export function DmAttention({ data, failed, currentUserId, onChanged }: { data: 
 
   const open = (i: AttentionItem) => {
     if (i.roomNumber) return setRoom(i.roomNumber);
-    if (i.userId || i.kind === "FLOOR_NO_SUP") document.getElementById("dm-day-team")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    // Personen/Etagen-Besetzung stehen unter „Team“ (eigene Seite, F12-Aufteilung).
+    if (i.userId || i.kind === "FLOOR_NO_SUP") router.push("/duty-manager/team");
   };
 
   const patch = async (id: string, body: { status?: string; assignedToId?: string }) => {

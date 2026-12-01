@@ -112,6 +112,7 @@ const en = {
   nav: {
     release: "Release",
     problems: "Problems",
+    team: "Team",
     departures: "Departures",
     overview: "Overview",
     rooms: "Rooms",
@@ -2378,6 +2379,7 @@ const de = {
   nav: {
     release: "Freigabe",
     problems: "Probleme",
+    team: "Team",
     departures: "Abreisen",
     overview: "Übersicht",
     rooms: "Zimmer",

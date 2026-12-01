@@ -2125,6 +2125,7 @@
     "notifyType.PAUSE_OVERDUE": "Pausa troppo lunga",
     "dmAttention.sevCritical": "Urgente",
     "dmAttention.sevWarning": "Attenzione",
-    "dmAttention.sevInfo": "Nota"
+    "dmAttention.sevInfo": "Nota",
+    "nav.team": "Team"
   }
 }

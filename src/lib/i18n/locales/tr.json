@@ -2125,6 +2125,7 @@
     "notifyType.PAUSE_OVERDUE": "Mola çok uzun",
     "dmAttention.sevCritical": "Acil",
     "dmAttention.sevWarning": "Dikkat",
-    "dmAttention.sevInfo": "Not"
+    "dmAttention.sevInfo": "Not",
+    "nav.team": "Ekip"
   }
 }
