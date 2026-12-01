@@ -8,7 +8,7 @@ export default async function DutyManagerPage() {
   const session = await requirePage(["duty_manager"]);
   return (
     <AppShell title="nav.dutyManager" userName={session.name} role={session.role} legacy={false}>
-      <DutyManagerView />
+      <DutyManagerView currentUserId={session.userId} />
     </AppShell>
   );
 }

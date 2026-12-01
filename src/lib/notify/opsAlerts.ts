@@ -9,6 +9,8 @@ import { notifyHousekeeperOfRoomChange } from "@/lib/rooms/notifyRoomChange";
 import { loadOrphanedRooms, personalShiftEndAt } from "@/lib/rooms/orphaned";
 import { audit } from "@/lib/audit";
 import type { SettingsShape } from "@/lib/domain";
+import { loadActivePauses } from "@/lib/dm/attentionData";
+import { minutesBetween, pauseStage } from "@/lib/dm/attention";
 
 /**
  * F10 „Eskalation & verwaiste Zimmer“ (Simulation v3, Tag 1). Läuft jede Minute im Ticker (`runEscalations`).
@@ -243,6 +245,34 @@ export async function expireGuestDnd(now: Date): Promise<string[]> {
     }
     created.push("DND_EXPIRED");
     void hk;
+  }
+  return created;
+}
+
+/**
+ * F12 (V3-A1-08): Pause über der Soll-Länge (`pauseTargetMinutes`) → Supervisor der Etage (Pausen ohne Zimmer: Rolle
+ * Supervisor); ab Soll + 15 Min. zusätzlich dringend an den DM. Einmal je Pause und Stufe; Name der Kraft nur an Leitungen.
+ */
+export async function escalatePauses(now: Date, s: SettingsShape): Promise<string[]> {
+  const created: string[] = [];
+  const due = (await loadActivePauses())
+    .map((p) => ({ ...p, min: minutesBetween(p.since, now) }))
+    .filter((p) => pauseStage(p.min, s.pauseTargetMinutes) !== "none");
+  if (!due.length) return created;
+  const withFloor = due.map((p) => ({ ...p, floor: p.floor ?? -1 }));
+  for (const g of await groupBySupervisor(withFloor)) {
+    for (const p of g.items) {
+      const since = berlinHHMM(p.since);
+      const vars = { name: p.name, since, min: p.min, n: p.number ?? "—" };
+      const message = `${p.name} pausiert seit ${since} (${p.min} Min.)${p.number ? ` — Zimmer ${p.number}` : ""}.`;
+      if (await send(targetOf(g.supId), { type: "PAUSE_OVERDUE", level: "warning", roomId: p.roomId, message, key: "notify.pauseOverdue", vars, dedupeKey: `PAUSE_OVERDUE:${p.id}:SUP:${g.supId ?? "role"}` })) created.push("PAUSE_OVERDUE");
+    }
+  }
+  for (const p of due) {
+    if (pauseStage(p.min, s.pauseTargetMinutes) !== "dm") continue;
+    const since = berlinHHMM(p.since);
+    const message = `${p.name} pausiert seit ${since} (${p.min} Min.)${p.number ? ` — Zimmer ${p.number}` : ""}.`;
+    if (await send({ targetRole: "duty_manager", targetUserId: null }, { type: "PAUSE_OVERDUE", level: "critical", roomId: p.roomId, message, key: "notify.pauseOverdue", vars: { name: p.name, since, min: p.min, n: p.number ?? "—" }, dedupeKey: `PAUSE_OVERDUE:${p.id}:DM` })) created.push("PAUSE_OVERDUE");
   }
   return created;
 }

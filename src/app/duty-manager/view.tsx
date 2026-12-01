@@ -16,6 +16,9 @@ import { errorText } from "@/lib/i18n/errorText";
 import HubMissingNotice, { type HubState } from "@/components/HubMissingNotice";
 import { DutyHouse } from "@/components/dutymanager/DutyHouse";
 import DayTeamCard from "@/components/team/DayTeamCard";
+import { DmAttention } from "@/components/dutymanager/DmAttention";
+import { SupervisorCards } from "@/components/dutymanager/SupervisorCards";
+import { useDmAttention } from "@/components/dutymanager/useDmAttention";
 import { Banner, Button, Field, GlassCard } from "@/components/ui";
 
 interface Room {
@@ -60,8 +63,10 @@ interface Supervisor {
  * assigned to supervisors and housekeepers in the Tagesplanung (/planung),
  * not here; the "floors without a supervisor" number stays as a warning.
  */
-export default function DutyManagerView() {
+export default function DutyManagerView({ currentUserId }: { currentUserId: string }) {
   const { t } = useLocale();
+  // F12: Lagebild (Braucht Aufmerksamkeit, Gastwünsche, DND wer/seit, Pausen, Supervisor-Karten) — live über eigene Ereignisse.
+  const attention = useDmAttention("/api/dm/attention");
   const [rooms, setRooms] = useState<Room[]>([]);
   const [workOrders, setWorkOrders] = useState<WorkOrder[]>([]);
   const [roomTasks, setRoomTasks] = useState<RoomTask[]>([]);
@@ -111,6 +116,9 @@ export default function DutyManagerView() {
       setRoomTasks((prev) => (prev.some((x) => x.id === task.id) ? prev.map((x) => (x.id === task.id ? task : x)) : [task, ...prev]));
     },
     "user:floors": () => refetchSoon(),
+    // F12 (V3-A1-05/07): Gast-DND/-Wünsche ändern die DND-Kachel sofort.
+    "guestrequest:new": () => refetchSoon(),
+    "guestrequest:update": () => refetchSoon(),
   });
 
   // --- Aufgabe C: today's key numbers, all derived from the same
@@ -150,6 +158,7 @@ export default function DutyManagerView() {
           numbers={numbers}
           kpis={kpis}
           onChanged={() => refetchSoon()}
+          dndInfo={attention.data?.dnd}
           source={{
             rooms,
             rows: dayRows,
@@ -176,6 +185,8 @@ export default function DutyManagerView() {
               unassignedFloors={unassignedFloors.length}
               plan={plan}
               open={open}
+              attention={<DmAttention data={attention.data} failed={attention.failed} currentUserId={currentUserId} onChanged={() => { void attention.reload(); refetchSoon(); }} />}
+              supervisors={attention.data ? <SupervisorCards cards={attention.data.supervisors} /> : null}
               notices={
                 <>
                   <HubMissingNotice hub={hub} planner glass />
@@ -189,7 +200,9 @@ export default function DutyManagerView() {
       </ErrorBoundary>
 
       {/* F11 (V3-A1-10): Team des Tages + „Kraft für heute hinzufügen“ */}
-      <DayTeamCard />
+      <div id="dm-day-team" className="scroll-mt-24">
+        <DayTeamCard pauses={attention.data?.pauses} />
+      </div>
 
       {/* Live-Listen entfernt (Simon-Feedback 18.11.2026): der DM sieht die Zimmer im Menüpunkt „Zimmer“ (Grundriss). */}
       <GlassCard as="section" aria-labelledby="dm-tasks-title" className="flex flex-col gap-4">
