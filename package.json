@@ -57,6 +57,15 @@
   },
   "devDependencies": {
     "jsdom": "^25.0.1",
+    "playwright": "^1.65.2",
     "vitest": "^3.1.1"
+  },
+  "allowScripts": {
+    "@prisma/client@6.19.3": true,
+    "@prisma/engines@6.19.3": true,
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true,
+    "prisma@6.19.3": true,
+    "sharp@0.34.5": true
   }
 }
