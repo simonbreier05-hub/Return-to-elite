@@ -207,6 +207,7 @@
 - F9 A7 (N1–N3): Vorschlag hält zuerst die Obergrenze je Kraft (persönliche Zimmervorgabe ≤ feste Obergrenze, `cap` in `propose.ts`); was danach nicht passt, kommt in den Float (Hinweis oben, DM teilt von Hand zu). Housekeeper bekommen im Planungstool keine Etagen mehr, nur Präferenz-Etagen aus den Einstellungen.
 
 ## Struktur & Verträge (T1, Monorepo-Vorbereitung)
+- Node 22 LTS festgelegt (`engines.node` = `22.x`, `.nvmrc`); unter Node 22 brauchen die Tests keinen `--no-experimental-webstorage`-Schalter.
 - npm-Workspaces (`"workspaces": ["packages/*"]`); die Next.js-App liegt bis T2 weiter im Root, Railway-Build/-Start (`build:railway`, `start:railway`) sind unverändert.
 - **Neue gemeinsame Typen, Zod-Schemas und Socket.IO-Ereignisnamen nur in `packages/shared` (`@stayclean/shared`)**: `src/domain.ts` (Rollen, Status, Enums, Standardwerte), `src/importSchema.ts` (Opera-Import-Whitelist), `src/events.ts` (`BROADCAST_EVENTS`, `CHAT_EVENTS`). Dort nur `zod` und eigene Dateien importieren: kein Prisma, kein Node-/Next-Servercode, kein `process.env`, kein `@/…`, keine Gastdaten-Beispiele (Test `tests/shared/contracts.test.ts`).
 - `src/lib/domain.ts` ist nur noch ein dünner Re-Export (`@stayclean/shared/domain` + Grundriss aus `src/lib/floorplan/hotelDeRome.ts`, Hotel-Stammdaten bleiben außerhalb von shared). Bestehende Importe von `@/lib/domain` dürfen bleiben; neuer Code darf direkt `@stayclean/shared` importieren.

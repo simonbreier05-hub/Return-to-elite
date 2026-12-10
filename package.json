@@ -5,6 +5,9 @@
   "workspaces": [
     "packages/*"
   ],
+  "engines": {
+    "node": "22.x"
+  },
   "description": "StayClean - cross-departmental real-time room-cleaning & room-release system for Hotel de Rome Berlin (139 rooms, OPERA Cloud / OHIP integration-ready prototype)",
   "scripts": {
     "dev": "node server.js",
