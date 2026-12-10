@@ -12,7 +12,7 @@ zeigt Vorschau und Befunde und übernimmt sie nach Bestätigung. Opera bleibt da
 | Gast: Anrede, Titel, Nachname (voller Name nur für berechtigte Rollen) | |
 | Traces: Code, Datum, Text | |
 
-Das PDF/XLSX/CSV wird im Browser gelesen (`pdfjs-dist`, `exceljs`, `papaparse`); gespeichert wird nur der SHA-256. Der Server nimmt nur Whitelist-Felder an (`src/lib/import/schema.ts`, `.strict()`) und prüft die Zimmer gegen den Zimmerstamm. Fotos/Scans ohne Textebene werden abgelehnt (keine OCR).
+Das PDF/XLSX/CSV wird im Browser gelesen (`pdfjs-dist`, `exceljs`, `papaparse`); gespeichert wird nur der SHA-256. Der Server nimmt nur Whitelist-Felder an (`packages/shared/src/importSchema.ts`, `.strict()`) und prüft die Zimmer gegen den Zimmerstamm. Fotos/Scans ohne Textebene werden abgelehnt (keine OCR).
 
 ## Layouts
 

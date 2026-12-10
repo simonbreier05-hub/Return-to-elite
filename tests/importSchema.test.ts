@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { extractPdfLines } from "@/lib/import/pdfText";
 import { parseArrivals, parseDepartures, parseForecast } from "@/lib/import/parsers";
-import { SubmitBatchSchema } from "@/lib/import/schema";
+import { SubmitBatchSchema } from "@stayclean/shared/importSchema";
 import { buildArrivalsPdf, buildDeparturesPdf, buildForecastPdf } from "./fixtures/opera/build";
 
 const hash = "a".repeat(64);

@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { ImportTypeSchema } from "@/lib/domain";
+import { ImportTypeSchema } from "./domain";
 
 /**
  * Server-seitige Whitelist. Der Browser liest die Datei, der Server nimmt aber

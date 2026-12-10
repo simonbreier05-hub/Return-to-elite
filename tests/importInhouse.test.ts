@@ -3,7 +3,7 @@ import { IMPORT_TYPES } from "@/lib/domain";
 import { detectListType } from "@/lib/import/detect";
 import { parseInHouse } from "@/lib/import/parsers";
 import { missingLists, listsComplete, REQUIRED_LISTS } from "@/lib/import/readiness";
-import { SubmitBatchSchema } from "@/lib/import/schema";
+import { SubmitBatchSchema } from "@stayclean/shared/importSchema";
 import type { PdfLine } from "@/lib/import/types";
 
 const line = (segments: string[], y: number): PdfLine => ({ page: 1, y: -y, segments, text: segments.join(" ") });

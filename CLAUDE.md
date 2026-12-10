@@ -56,7 +56,7 @@
 - AppShell auf Unterseiten (`backHref`): Wappen nur ab `sm`, Titel `truncate` — sonst bricht ein langer Titel (z. B. „Gästezugang (QR/NFC)") über das Logo.
 - Tabellen mit `min-w` auf Mobil brauchen den Wisch-Hinweis (`frontOffice.swipeHint`-Muster), sonst wirkt abgeschnittene Spalte wie ein Fehler.
 - Planungs-Einstieg ist `/planung` (Planungstool inkl. Listen-Import); beide Dashboards verlinken dorthin. `/supervisor/planning` leitet auf `/floor-plan` um (alter Planer entfernt), `/import` ist derselbe Import mit Zurück auf `/planung` — keine neuen Direktlinks auf `/import`. Supervisor-Live-Board: Hauptknopf Tagesplanung (daneben „Zimmer und Service heute“), Übergabe/Gästezugang/Gästeanfragen/Einstellungen im „Mehr"-Menü.
-- Fünf Opera-Listen (`IMPORT_TYPES`: FORECAST, DEPARTURES, ARRIVALS, TRACES, INHOUSE): Planung startet erst, wenn alle fünf `APPLIED` sind — Gate nur über `src/lib/import/readiness.ts` (`missingLists`) und serverseitig `listBlockersNow()` in `merge`/`propose`; nie ein eigenes „reicht Departures"-Gate in UI oder Route. Neuer Listentyp = `IMPORT_TYPES`, Schema (`schema.ts`), Parser + `parseList`, `detect.ts`, `ROW_KIND` in `store.ts`, i18n `slot*`/`type*`.
+- Fünf Opera-Listen (`IMPORT_TYPES`: FORECAST, DEPARTURES, ARRIVALS, TRACES, INHOUSE): Planung startet erst, wenn alle fünf `APPLIED` sind — Gate nur über `src/lib/import/readiness.ts` (`missingLists`) und serverseitig `listBlockersNow()` in `merge`/`propose`; nie ein eigenes „reicht Departures"-Gate in UI oder Route. Neuer Listentyp = `IMPORT_TYPES`, Schema (`packages/shared/src/importSchema.ts`), Parser + `parseList`, `detect.ts`, `ROW_KIND` in `store.ts`, i18n `slot*`/`type*`.
 - `ImportBatch.type`/`ImportRow.kind` sind Strings: ein neuer Listentyp braucht keine Schema-Änderung/Migration.
 - INHOUSE-Layout ist angenommen (Departures-Zeilenform), nicht an einem echten Opera-Export geprüft; Parser nutzt als Kopfmarker die Zeile „Room …".
 - Gate ist bewusst nicht in `mergeDay()` selbst (Tests/Skripte rufen es mit Teildaten); es sitzt in den API-Routen.
@@ -205,6 +205,14 @@
 - F9 A5: F1-Morgenstatus prüft den Stand vor der ersten Hub-Änderung des Tages (`boardStatus.ts` `fromBefore`), auch bei Nachimporten.
 - F9 A6: `dnd-cancel`/`green-cancel` nie begrenzt (`UNLIMITED_GUEST_ACTIONS` in `guestRateLimit.ts`); Fehler der Gast-API über `code` in der Gastsprache (`guestErrorText.ts`).
 - F9 A7 (N1–N3): Vorschlag hält zuerst die Obergrenze je Kraft (persönliche Zimmervorgabe ≤ feste Obergrenze, `cap` in `propose.ts`); was danach nicht passt, kommt in den Float (Hinweis oben, DM teilt von Hand zu). Housekeeper bekommen im Planungstool keine Etagen mehr, nur Präferenz-Etagen aus den Einstellungen.
+
+## Struktur & Verträge (T1, Monorepo-Vorbereitung)
+- npm-Workspaces (`"workspaces": ["packages/*"]`); die Next.js-App liegt bis T2 weiter im Root, Railway-Build/-Start (`build:railway`, `start:railway`) sind unverändert.
+- **Neue gemeinsame Typen, Zod-Schemas und Socket.IO-Ereignisnamen nur in `packages/shared` (`@stayclean/shared`)**: `src/domain.ts` (Rollen, Status, Enums, Standardwerte), `src/importSchema.ts` (Opera-Import-Whitelist), `src/events.ts` (`BROADCAST_EVENTS`, `CHAT_EVENTS`). Dort nur `zod` und eigene Dateien importieren: kein Prisma, kein Node-/Next-Servercode, kein `process.env`, kein `@/…`, keine Gastdaten-Beispiele (Test `tests/shared/contracts.test.ts`).
+- `src/lib/domain.ts` ist nur noch ein dünner Re-Export (`@stayclean/shared/domain` + Grundriss aus `src/lib/floorplan/hotelDeRome.ts`, Hotel-Stammdaten bleiben außerhalb von shared). Bestehende Importe von `@/lib/domain` dürfen bleiben; neuer Code darf direkt `@stayclean/shared` importieren.
+- Neues Socket-Ereignis = Name in `packages/shared/src/events.ts` UND Rollen in `EVENT_ROLES` (`src/lib/realtime.ts`); der Vertragstest gleicht beides und alle `broadcast()`/`emitTo()`-Namen im Code ab.
+- Grenze Oberfläche/Server: `npm run check:boundaries` (`scripts/check-boundaries.mjs`, nur Warnung) meldet Client-Komponenten (`"use client"`) mit Laufzeit-Import von Prisma, `@/lib/db`, `next/headers` oder `server-only`; `import type` ist erlaubt. ESLint ist nicht eingerichtet.
+- Bewusst noch nicht in shared (T2a): Typen, die Clients per `import type` aus Servermodulen holen (`lists/*`, `chat/service`, `rooms/roomDetail` …), Zod-Schemas inline in Routen und `guestActions.ts`.
 
 ## Simulation „5 Hoteltage“ (Branch `test/simulation-v2`)
 - Bericht `docs/simulation/Fehlerbericht_Simulation_v2.md`, Entscheidungen `docs/simulation/Entscheidungen_Hotel_Simulation_v2_2026-11-16.md`; alte Prompts in `docs/simulation/folgeprompts/archiv/`.

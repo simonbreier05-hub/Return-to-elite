@@ -1,14 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 import { requireRole } from "@/lib/rbac";
-import { SubmitBatchSchema } from "@/lib/import/schema";
+import { SubmitBatchSchema } from "@stayclean/shared/importSchema";
 import { storeBatch } from "@/lib/import/store";
 import type { ParseResult } from "@/lib/import/types";
 
 /**
  * POST /api/import/batches — legt eine im Browser gelesene Opera-Liste als
  * Vorschau ab (nichts ist live, bevor /apply läuft). Der Server nimmt nur
- * Whitelist-Felder an (src/lib/import/schema.ts) und prüft die Zimmer gegen
+ * Whitelist-Felder an (packages/shared/src/importSchema.ts) und prüft die Zimmer gegen
  * den Zimmerstamm. Die Datei selbst erreicht den Server nie.
  */
 export async function POST(req: NextRequest) {
