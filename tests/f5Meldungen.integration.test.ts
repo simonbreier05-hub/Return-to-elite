@@ -20,7 +20,7 @@ vi.mock("@/lib/auth", () => ({ getSession: (...a: unknown[]) => getSessionMock(.
 vi.mock("@/lib/realtime", () => ({ broadcast: vi.fn() }));
 
 import { prisma } from "@/lib/db";
-import { berlinDate } from "@/lib/dayplan/time";
+import { berlinDate, berlinToUtc } from "@/lib/dayplan/time";
 import { setAbsent } from "@/lib/autoplan/service";
 import { GET as notificationsGet, PATCH as notificationsPatch } from "@/app/api/notifications/route";
 import { groupRoutine } from "@/lib/ui/notify";
@@ -55,7 +55,8 @@ describe("H14: Krankmeldung", () => {
 
 describe("M2: Glocke", () => {
   it("lädt seitenweise (kein Deckel 50), Filter „dringend“, „Alte schließen“ nur für ältere Tage", async () => {
-    const now = Date.now();
+    // Nie über Mitternacht (Berlin): sonst zählt „Alte schließen“ die jüngsten Meldungen zwischen 0 und 2:30 Uhr als „gestern“.
+    const now = Math.max(Date.now(), berlinToUtc(berlinDate(new Date()), "03:00").getTime());
     for (let i = 0; i < 130; i++) {
       await prisma.notification.create({ data: { type: "GUEST_CHECKED_OUT", level: i % 2 ? "info" : "warning", targetRole: "duty_manager", message: `Zimmer ${i}: Gast ausgecheckt.`, createdAt: new Date(now - i * 60_000) } });
     }
