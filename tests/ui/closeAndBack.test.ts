@@ -6,6 +6,7 @@ import { describe, expect, it } from "vitest";
 import CloseButton from "@/components/CloseButton";
 import ImageLightbox from "@/components/ImageLightbox";
 import { LocaleProvider } from "@/lib/i18n/LocaleContext";
+import { NAV } from "@/lib/nav";
 
 const SRC = path.join(__dirname, "..", "..", "src");
 const walk = (d: string): string[] => readdirSync(d).flatMap((f) => { const p = path.join(d, f); return statSync(p).isDirectory() ? walk(p) : [p]; });
@@ -47,20 +48,39 @@ describe("Jedes Fenster / jede Seitenleiste hat einen sichtbaren Schließen-Butt
   });
 });
 
+/** Hauptpunkte im Menü brauchen keinen Zurück-Weg (UI-Feedback 18./19.11, Commits 8773b87, 1af018d) — Quelle: `NAV` in src/lib/nav.ts. */
+const MENU_PAGES = new Set(Object.values(NAV).flat().map((e) => e.href.replace(/^\//, "")));
+const HOMES = new Set(["attendant", "concierge", "duty-manager", "engineering", "front-office", "houseman", "supervisor"]);
+const exempt = (name: string) => HOMES.has(name) || MENU_PAGES.has(name);
+/** Wächter-Regel: Zurück über AppShell `backHref`, eigene View mit „← Zurück“ oder (Planungstool) „Zurück zum Live-Board“. */
+const hasBackPath = (name: string, page: string, view: string, planung: string) =>
+  /backHref=/.test(page) || /← Zurück/.test(view) || (name === "planung" && /planungTool\.leave/.test(planung));
+
 describe("Jede Unterseite hat einen Zurück-Button", () => {
-  const HOMES = new Set(["attendant", "concierge", "duty-manager", "engineering", "front-office", "houseman", "supervisor"]);
   const pages = files.filter((f) => f.endsWith("/page.tsx") && !rel(f).startsWith("app/g/") && rel(f) !== "app/page.tsx" && !rel(f).startsWith("app/login"));
+  const planung = readFileSync(path.join(SRC, "components/planung/PlanungClient.tsx"), "utf8");
   for (const f of pages) {
     const name = rel(f).replace("app/", "").replace("/page.tsx", "");
-    if (HOMES.has(name)) continue;
+    if (exempt(name)) continue;
     it(`/${name}`, () => {
       const s = readFileSync(f, "utf8");
       const view = (() => { try { return readFileSync(path.join(path.dirname(f), "view.tsx"), "utf8"); } catch { return ""; } })();
-      const planung = readFileSync(path.join(SRC, "components/planung/PlanungClient.tsx"), "utf8");
-      const ok = /backHref=/.test(s) || /← Zurück/.test(view) || (name === "planung" && /planungTool\.leave/.test(planung));
-      expect(ok).toBe(true);
+      expect(hasBackPath(name, s, view, planung)).toBe(true);
     });
   }
+
+  it("Ausnahmen kommen nur aus dem Menü (nav.ts), z. B. Freigabe/Probleme/Abreisen", () => {
+    for (const n of ["supervisor/release", "supervisor/problems", "duty-manager/problems", "front-office/departures"]) expect(exempt(n)).toBe(true);
+  });
+
+  it("Gegentest: eine Unterseite ohne Zurück-Weg lässt den Wächter weiterhin scheitern", () => {
+    const name = "supervisor/erfundene-unterseite";
+    const page = `<AppShell title="nav.problems" userName={session.name} role={session.role} legacy={false}><X /></AppShell>`;
+    expect(exempt(name)).toBe(false);
+    expect(hasBackPath(name, page, "", planung)).toBe(false);
+    expect(hasBackPath(name, page.replace("legacy", 'backHref="/supervisor" legacy'), "", planung)).toBe(true);
+  });
+
   it("der Zurück-Pfeil im Kopf zeigt auch das Wort Zurück", () => {
     expect(readFileSync(path.join(SRC, "components/AppShell.tsx"), "utf8")).toMatch(/<span className="hidden sm:inline">\{t\("appShell\.back"\)\}<\/span>/);
   });
