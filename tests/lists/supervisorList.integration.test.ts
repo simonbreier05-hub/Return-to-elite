@@ -56,8 +56,9 @@ beforeAll(async () => {
   await prisma.trace.create({ data: { roomId: r201.id, code: "ENG", date: D, text: "Klimaanlage prüfen", dept: "ENGINEERING", dedupeKey: "e1", source: "TRACES" } });
   await prisma.trace.create({ data: { roomId: r201.id, code: "HK", date: D, text: "Allergikerbettwäsche", dept: "HOUSEKEEPING", dedupeKey: "e2", source: "TRACES" } });
   // Zwei Importe: der zweite (Nachimport) hat Zimmer 203 geändert
-  await prisma.auditLog.create({ data: { action: "DAY_PLAN_MERGED", userId: ids.dm, meta: JSON.stringify({ date: D, changedRooms: ["201", "202", "203", "301"], first: true }) } });
-  await prisma.auditLog.create({ data: { action: "DAY_PLAN_MERGED", userId: ids.dm, meta: JSON.stringify({ date: D, changedRooms: ["203"], first: false }) } });
+  // Feste Zeitstempel: ohne sie setzt die DB-Uhr beide Einträge oft in dieselbe Millisekunde → Reihenfolge zufällig (flaky).
+  await prisma.auditLog.create({ data: { action: "DAY_PLAN_MERGED", userId: ids.dm, createdAt: new Date("2026-09-22T06:00:00Z"), meta: JSON.stringify({ date: D, changedRooms: ["201", "202", "203", "301"], first: true }) } });
+  await prisma.auditLog.create({ data: { action: "DAY_PLAN_MERGED", userId: ids.dm, createdAt: new Date("2026-09-22T06:45:00Z"), meta: JSON.stringify({ date: D, changedRooms: ["203"], first: false }) } });
 }, 90_000);
 afterAll(async () => { await prisma.$disconnect(); rmSync(dir, { recursive: true, force: true }); });
 

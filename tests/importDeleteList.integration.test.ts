@@ -12,7 +12,10 @@ const { dir, url } = vi.hoisted(() => {
 });
 vi.mock("@/lib/db", async () => {
   const { PrismaClient } = await import("@prisma/client");
-  return { prisma: new PrismaClient({ datasources: { db: { url } } }) };
+  // Logbuch-Zeit aus der (eingefrorenen) App-Uhr statt aus der DB-Uhr — wie withSimTimestamps in src/lib/db.ts.
+  const base = new PrismaClient({ datasources: { db: { url } } });
+  const prisma = base.$extends({ query: { auditLog: { create: ({ args, query }) => query({ ...args, data: { createdAt: new Date(), ...args.data } }) } } });
+  return { prisma };
 });
 const getSessionMock = vi.fn();
 vi.mock("@/lib/auth", () => ({ getSession: (...a: unknown[]) => getSessionMock(...a) }));
@@ -27,6 +30,13 @@ import { berlinToday } from "@/lib/import/businessDay";
 import { planStatus } from "@/lib/import/deleteList";
 import { DELETE as deleteList } from "@/app/api/import/lists/[type]/route";
 import { GET as statusGet } from "@/app/api/import/status/route";
+
+// Zeit eingefroren (fester Testtag in Europe/Berlin), sonst hängt das Ergebnis von Tag/Uhrzeit und Millisekunden ab.
+const T0 = new Date("2026-09-22T10:00:00Z"); // 12:00 Berlin (Sommerzeit)
+vi.useFakeTimers({ toFake: ["Date"] });
+vi.setSystemTime(T0);
+/** Uhr gezielt weiterstellen, damit „vorher/nachher“ eindeutig ist (eingefrorene Uhr = sonst gleiche Zeitstempel). */
+const advance = (ms: number) => vi.setSystemTime(new Date(Date.now() + ms));
 
 // Erfundene Testdaten, kein echter Gast.
 const D = berlinToday(); // Betriebstag = heute (Berlin), wie im Gate
@@ -169,8 +179,8 @@ describe("Liste löschen: Gastdaten und Traces", () => {
 describe("Liste löschen bei bestätigtem Plan", () => {
   it("fragt nach (409), löscht mit keepPlan; Plan bleibt, Hinweis „Listen geändert“", async () => {
     as("sup");
-    await new Promise((r) => setTimeout(r, 10));
-    const p = await prisma.autoPlanProposal.create({ data: { date: D, status: "CONFIRMED", createdById: ids.sup, payload: "{}", confirmedAt: new Date(Date.now() + 5) } });
+    advance(60_000); // Plan wird nach allen bisherigen Importen/Löschungen bestätigt
+    const p = await prisma.autoPlanProposal.create({ data: { date: D, status: "CONFIRMED", createdById: ids.sup, payload: "{}", confirmedAt: new Date() } });
     expect(await planStatus(D)).toEqual({ confirmed: true, listsChanged: false });
 
     const first = await del("INHOUSE");
@@ -178,9 +188,24 @@ describe("Liste löschen bei bestätigtem Plan", () => {
     expect((await first.json()).planConfirmed).toBe(true);
     expect(await missing()).toEqual([]);
 
+    advance(60_000); // gelöscht wird eine Minute nach der Bestätigung
     expect((await del("INHOUSE", "?keepPlan=1")).status).toBe(200);
     expect((await prisma.autoPlanProposal.findUnique({ where: { id: p.id } }))?.status).toBe("CONFIRMED");
     expect(await planStatus(D)).toEqual({ confirmed: true, listsChanged: true });
     expect((await status()).plan).toEqual({ confirmed: true, listsChanged: true });
+  });
+});
+
+describe("Betriebstag (Europe/Berlin) für das Logbuch-`today`", () => {
+  it("wechselt um Mitternacht Berliner Zeit, nicht um Mitternacht UTC", () => {
+    expect(berlinToday(new Date("2026-09-22T21:59:59Z"))).toBe("2026-09-22"); // 23:59:59 Sommerzeit
+    expect(berlinToday(new Date("2026-09-22T22:00:00Z"))).toBe("2026-09-23"); // 00:00:00
+  });
+  it("am Tag der Zeitumstellung (25.10.2026, 25 Stunden) bleibt der Tag ganz", () => {
+    expect(berlinToday(new Date("2026-10-24T22:00:00Z"))).toBe("2026-10-25"); // 00:00 Sommerzeit
+    expect(berlinToday(new Date("2026-10-25T00:59:59Z"))).toBe("2026-10-25"); // 02:59:59 Sommerzeit
+    expect(berlinToday(new Date("2026-10-25T01:00:00Z"))).toBe("2026-10-25"); // 02:00 Winterzeit
+    expect(berlinToday(new Date("2026-10-25T22:59:59Z"))).toBe("2026-10-25"); // 23:59:59 Winterzeit
+    expect(berlinToday(new Date("2026-10-25T23:00:00Z"))).toBe("2026-10-26");
   });
 });
