@@ -14,78 +14,16 @@ import { unplannedKind } from "@/lib/dayplan/dayNumbers";
 import { isStartedStatus } from "@/lib/rooms/startedStatus";
 import { cleanAfterFromTraces } from "./traceCleanAfter";
 import { berlinDate, berlinHHMM, berlinToUtc } from "@/lib/dayplan/time";
+import type { RoomDayKind as Kind, TraceView, RoomRow } from "@stayclean/shared/views";
+export type { RoomDayKind as Kind, TraceView, RoomRow } from "@stayclean/shared/views";
 
 /** Tag der Listen: immer der Betriebstag. Ohne Tagesplan für heute sind die Listen leer (kein Rückfall auf ältere Tage). */
 export async function listDay(): Promise<string | null> {
   return latestPlanDate();
 }
 
-/** F1: CARRYOVER = Rest vom Vortag (Tagesplan), EXTRA = ohne Tagesplan-Eintrag, heute zugeteilt (K3) — beide wie Abreise gereinigt. */
-export type Kind = "DEPARTURE" | "SAME_DAY_TURN" | "STAYOVER" | "ARRIVAL" | "CARRYOVER" | "EXTRA";
 
-export interface TraceView { id: string; code: string; text: string; dept: string; status: string }
 
-export interface RoomRow {
-  id: string;
-  number: string;
-  floor: number;
-  status: string;
-  routeOrder: number | null;
-  assignedToId: string | null;
-  assignedOn: string | null;
-  occupancy: string;
-  blockReason: string | null;
-  kind: Kind | null;
-  laundry: boolean;
-  vip: boolean;
-  eta: string | null;
-  /** „Herr Dr. Krüger" / „Mr. Smith" / nur „Krüger" — nie Vornamen, nie Alter. */
-  guest: string | null;
-  /** Sprache des Aufenthalts (`Stay.language`, z. B. „de“, „en“) — nur das Kürzel, für den Sprach-Chip (D2). */
-  lang: string | null;
-  pax: number | null;
-  dnd: boolean;
-  credits: number;
-  traces: TraceView[];
-  /** Zimmertyp (STANDARD, JUNIOR_SUITE …). */
-  type: string;
-  /** Offene Mängel — nur mit `extra` (Supervisor/Duty Manager), sonst 0. */
-  defects: number;
-  /** Offener Gästewunsch (CLEAN_REQUEST | CONTACT) — nur mit `extra`, sonst null. */
-  wish: string | null;
-  /** F10: verwaist (Kraft krank/abgemeldet oder nach Schichtende, Zimmer offen) — nur mit `extra`, sonst null. */
-  orphaned: OrphanReason | null;
-  /** Aktive Pause des Zimmers (Grund-Code, seit, von wem) — Supervisor/Duty Manager sehen sie in den Listen. */
-  pause: PauseView | null;
-  /** H2: offene Hinweise des Teams zum Zimmer (RoomNote OPEN, nicht vom Gast), z. B. aus der Planungsphase — auch für Housekeeper. */
-  hints: { id: string; body: string }[];
-  /** Planung L1 (Regel 10): Rush/Sofort — `Arrival.neededNow` (nur Front Office/Supervisor setzen es). */
-  rush: boolean;
-  /** Planung L1 (Regel 7): offener Gastwunsch „Reinigung jetzt“. Nur das Signal, kein Text. */
-  serviceNow: boolean;
-  /** Planung L1 (Regel 9): Gastwunsch „Reinigung ab HH:MM“ — Zimmer rückt nach hinten, Uhrzeit sichtbar. */
-  cleanAfter: string | null;
-  /** Planung L1 (Regel 7): abreisender Gast ist ausgecheckt (nur bei Turns von Bedeutung). */
-  checkedOut: boolean;
-  /** Betrieb L2 (Punkt 2): Start der Reinigung (ISO, `Room.statusSince` bei IN_PROGRESS), sonst null. */
-  startedAt: string | null;
-  /** Betrieb L2 (Punkt 2): geschätzte Dauer = Credit × minutesPerCredit. */
-  estMinutes: number;
-  /** F6 (M13): Gast heute außer Haus „HH:MM–HH:MM“ (Ausflug), sonst null. */
-  outside: string | null;
-  /** F6 (M1): Marker Suite / Allergiker-Zimmer. */
-  suite: boolean;
-  allergy: boolean;
-  /** Betrieb L2 (Punkt 3): Late Check-out „HH:MM“ (Report oder Front Office), sonst null. */
-  lateCheckout: string | null;
-  /** Betrieb L2 (Punkt 4): DND ab dndReminderHour noch nicht gereinigt — „Karte ans Zimmer hängen“. */
-  dndCard: boolean;
-  /** Betrieb L2 (Punkt 11): Gast hat heute die Green Option gewählt — Wäschewechsel entfällt (`laundry` ist dann false). */
-  green: boolean;
-  /** F3 Teil 4 (H9): altes Zimmer eines Zimmerwechsels → Zielnummer (bis freigegeben), Zielzimmer ← Herkunft (für den Tag). */
-  roomChangeTo: string | null;
-  roomChangeFrom: string | null;
-}
 
 /** Welcher Aufenthalt zählt für die Anzeige: Anreise/Turn → der anreisende Gast, sonst der bleibende bzw. abreisende. */
 const stayIdFor = (p: { cleaningType: string; stayId: string | null; arrivingStayId: string | null }) =>

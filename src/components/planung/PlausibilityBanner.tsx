@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import { api } from "@/components/api";
 import { useSocket } from "@/components/useSocket";
 import { useLocale } from "@/lib/i18n/LocaleContext";
-import type { PlausibilityState } from "@/lib/import/plausibilityData";
+import type { PlausibilityState } from "@stayclean/shared";
 
 /**
  * Plausibilitätswarnung oben im Planungstool: Abweichungen der Listen untereinander und zum Forecast, mit konkreten

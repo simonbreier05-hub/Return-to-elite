@@ -9,7 +9,7 @@ import PlanningFloorPlanPanel from "@/components/PlanningFloorPlanPanel";
 import DragDropBoard from "@/components/DragDropBoard";
 import { distributeHouseman } from "@/lib/planung/housemanAssign";
 import { useLocale } from "@/lib/i18n/LocaleContext";
-import type { HousemanItem } from "@/lib/lists/housemanList";
+import type { HousemanItem } from "@stayclean/shared";
 import type { PlanDraft } from "./usePlanungFlow";
 
 export type EditorTab = "rooms" | "supervisors" | "houseman" | "overview";

@@ -1,15 +1,8 @@
 import { prisma } from "@/lib/db";
 import { berlinToUtc } from "@/lib/dayplan/time";
+import type { ImportHistoryEntry } from "@stayclean/shared/views";
+export type { ImportHistoryEntry } from "@stayclean/shared/views";
 
-/** F4-Nachtrag (M8): ein Eintrag im Importverlauf des Tages — nur Liste, Zeitpunkt, Person, Zeilen. Nie Gastdaten. */
-export interface ImportHistoryEntry {
-  at: string;
-  type: string;
-  action: "APPLIED" | "DELETED";
-  by: string | null;
-  rows: number | null;
-  businessDate: string | null;
-}
 
 /** Wer hat heute (Betriebstag `today`, Berlin) welche Liste übernommen oder gelöscht — neueste zuerst, höchstens 30. */
 export async function importHistory(today: string): Promise<ImportHistoryEntry[]> {

@@ -2,7 +2,7 @@
 
 import { useGuestLocale } from "@/lib/guestI18n/GuestLocaleContext";
 import { FOCUS_RING } from "@/components/ui/primitives";
-import type { GuestLegalLinkUrls } from "@/lib/guestLegalLinks";
+import type { GuestLegalLinkUrls } from "@stayclean/shared";
 
 /** „Datenschutz · Impressum“ als Textlinks (Figma `41:2892`). Ohne eingetragene Adresse kein Link. */
 export default function GuestLegalLinks({ links }: { links: GuestLegalLinkUrls }) {

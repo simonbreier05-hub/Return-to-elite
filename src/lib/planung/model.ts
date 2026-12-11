@@ -5,6 +5,8 @@ import { now as clockNow } from "@/lib/clock";
  */
 import { listsComplete } from "@/lib/import/readiness";
 import { isOccupiedTonight } from "@/lib/dayplan/dayNumbers";
+import type { HouseSupervisor } from "@stayclean/shared/views";
+export type { HouseSupervisor } from "@stayclean/shared/views";
 
 export type TileKind = "DEPARTURE" | "TURN" | "STAYOVER" | "ARRIVAL" | "EMPTY";
 
@@ -18,7 +20,6 @@ export interface HouseTile {
   openTraces?: number;
 }
 export interface HouseFloor { floor: number; tiles: HouseTile[] }
-export interface HouseSupervisor { letter: string; tone: 1 | 2 | 3; name: string }
 export interface HouseData {
   date: string | null;
   hasData: boolean;

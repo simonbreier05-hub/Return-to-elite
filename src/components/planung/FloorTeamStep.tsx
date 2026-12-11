@@ -5,7 +5,7 @@ import { useLocale } from "@/lib/i18n/LocaleContext";
 import { FLOOR_ORDER } from "@/lib/planung/model";
 import { personEstimate, type FloorKpi, type FloorWarning, type Person, type Suggestion, type TeamRole } from "@/lib/planung/floorTeam";
 import { hm } from "@/lib/workdata/stats";
-import type { FloorPerson, FloorTeamState } from "@/lib/planung/floorTeamData";
+import type { FloorPerson, FloorTeamState } from "@stayclean/shared";
 import type { TKey } from "@/lib/i18n/translations";
 
 /** F9 (N3): nur Supervisoren und Hausmänner — Housekeeper richten sich nach ihren Präferenz-Etagen (Einstellungen). */

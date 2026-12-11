@@ -8,6 +8,8 @@ import { ALL_CHANNEL_ROLES, CHANNEL_ROLES, CHAT_CHANNELS, canDirectMessage, canU
 import { resolveMentions } from "./text";
 import { keyed } from "@/lib/i18n/notificationText";
 import { readReceiptWithNames, type ReadReceipt } from "./readReceipt";
+import type { ChannelSummary, ChatMessageView } from "@stayclean/shared/views";
+export type { ChannelSummary, ChatMessageView } from "@stayclean/shared/views";
 
 /**
  * Chat-Hub — Datenbankseite. Jede Funktion bekommt die Session und prüft selbst über `policy.ts`; die API-Routen sind dünn.
@@ -46,11 +48,6 @@ async function unread(channelId: string, userId: string, since: Date | null): Pr
   });
 }
 
-export interface ChannelSummary {
-  id: string; kind: "CHANNEL" | "DIRECT"; key: string;
-  partner: { id: string; name: string; role: string } | null;
-  unread: number; lastAt: string | null;
-}
 
 /** Alle Kanäle/Unterhaltungen der Person mit Ungelesen-Zähler — Grundlage für Kanalliste und Badge. */
 export async function listChannels(s: ChatSession): Promise<ChannelSummary[]> {
@@ -83,13 +80,6 @@ export async function roomsFor(s: ChatSession): Promise<string[]> {
   return [userRoom(s.userId), ...(await listChannels(s)).map((c) => room(c.id))];
 }
 
-export interface ChatMessageView {
-  id: string; channelId: string; body: string; originalLanguage: string; urgent: boolean; createdAt: string;
-  author: { id: string; name: string; role: string };
-  retracted: boolean; hidden: boolean;
-  /** Betrieb L2 (Punkt 10): nur bei eigenen Nachrichten — gelesen von `read` der `total` Leser. */
-  readBy?: ReadReceipt;
-}
 
 type MessageRow = { id: string; channelId: string; body: string; originalLanguage: string; urgent: boolean; createdAt: Date; retractedAt: Date | null; hiddenAt: Date | null; author: { id: string; name: string; role: string } };
 const view = (m: MessageRow): ChatMessageView => ({

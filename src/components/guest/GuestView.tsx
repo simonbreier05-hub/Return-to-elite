@@ -24,7 +24,7 @@ import { useGuestStatusFeed, type GuestStatusItem } from "./useGuestStatusFeed";
 import { GuestLocaleProvider, useGuestLocale } from "@/lib/guestI18n/GuestLocaleContext";
 import type { GuestLocale, GuestTKey } from "@/lib/guestI18n/translations";
 import { GUEST_MACHINE } from "@/lib/guestI18n/translations";
-import type { GuestLegalLinkUrls } from "@/lib/guestLegalLinks";
+import type { GuestLegalLinkUrls } from "@stayclean/shared";
 import { DEFECT_CATEGORIES, type DefectCategory } from "@/lib/domain";
 import { CLEAN_TIMINGS, CONTACT_DEPARTMENTS, DND_WINDOWS, type CleanTiming, type DndWindow } from "@/lib/guest";
 

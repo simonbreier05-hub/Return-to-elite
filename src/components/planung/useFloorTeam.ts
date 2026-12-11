@@ -4,7 +4,7 @@ import { useCallback, useMemo, useState } from "react";
 import { api } from "@/components/api";
 import { applySuggestions, floorKpi, floorWarnings, type FloorAssign, type Person, type Suggestion } from "@/lib/planung/floorTeam";
 import { PLAN_FLOORS } from "@/lib/planung/team";
-import type { FloorTeamState } from "@/lib/planung/floorTeamData";
+import type { FloorTeamState } from "@stayclean/shared";
 
 /**
  * Schritt 3 „Etagenzuweisung" für das ganze Team: laden, Person antippen → Etagen antippen, Vorschläge übernehmen

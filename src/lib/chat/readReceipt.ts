@@ -1,15 +1,5 @@
-/**
- * Betrieb L2 (Punkt 10, Meeting 13.11.2026): Lesebestätigung — der Absender sieht je eigener Nachricht, wie viele der
- * Leserinnen/Leser des Kanals (Abteilung) bzw. die Person (Direktnachricht) sie gelesen haben. Kein neues Speicherfeld:
- * abgeleitet aus `ChatReadState.lastReadAt` (wer den Kanal nach der Nachricht geöffnet hat). Rein, ohne DB.
- */
-export interface ReadReceipt {
-  read: number;
-  total: number;
-  /** F5-Nachtrag (M16, B10): Namen für die aufklappbare Liste — nur für den Absender selbst ausgeliefert. */
-  readNames?: string[];
-  unreadNames?: string[];
-}
+import type { ReadReceipt } from "@stayclean/shared/views";
+export type { ReadReceipt } from "@stayclean/shared/views";
 
 /** Wie `readReceipt`, zusätzlich mit Namen (wer hat gelesen, wer noch nicht). */
 export function readReceiptWithNames(createdAt: Date, authorId: string, readers: { id: string; name: string }[], lastReadAt: Map<string, Date>): ReadReceipt {

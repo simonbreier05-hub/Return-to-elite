@@ -9,39 +9,12 @@ import { checkTransition } from "@/lib/stateMachine";
 import { activePauses, type PauseView } from "@/lib/work/pauseData";
 import { sessionSeesMessages } from "@/lib/work/messages";
 import { hkPoolWhere } from "@/lib/planung/dayTeamPool";
+import type { RoomDetail } from "@stayclean/shared/views";
+export type { RoomDetail } from "@stayclean/shared/views";
 
 /** Status, die das Detail-Modal von sich aus anbietet. Gesperrt/Nacharbeit/Mangel haben eigene Wege (DND-Knopf, Mängelmeldung). */
 const OFFERED: RoomStatus[] = ["DIRTY", "IN_PROGRESS", "CLEAN", "INSPECTED", "GREEN_OPT_OUT", "OUT_OF_SERVICE", "OUT_OF_ORDER"];
 
-export interface RoomDetail {
-  id: string; number: string; floor: number; section: string; type: string;
-  status: RoomStatus; blockReason: string | null; oooUntil: string | null; /** F2: Sperrgrund (alle Rollen, die das Zimmer sehen) */ oooReason: string | null; reworkNote: string | null; occupancy: string | null;
-  isCheckoutToday: boolean;
-  assignedTo: { id: string; name: string; dailyNumber: number | null } | null;
-  /** Tagesplan-Infos (nur wenn es einen Plan für heute gibt). */
-  day: { kind: string | null; laundry: boolean; vip: boolean; eta: string | null; guest: string | null; pax: number | null; credits: number } | null;
-  guestDndActive: boolean;
-  /** F10: verwaist (Kraft krank/abgemeldet oder nach ihrem Schichtende, Zimmer offen) — nur Supervisor/DM. */
-  orphaned: OrphanReason | null;
-  traces: { id: string; code: string; text: string; dept: string; status: string; doneAt: string | null }[];
-  notes: { id: string; body: string; status: "OPEN" | "DONE"; kind: string; author: { name: string; role: string }; createdAt: string; roomId: string }[];
-  /** Aktive Pause des Zimmers (Grund-Code, seit, von wem). */
-  pause: PauseView | null;
-  /** Darf die anfragende Person Nachrichten an dieses Zimmer sehen/schreiben (src/lib/work/access.ts)? */
-  canMessage: boolean;
-  defects: { id: string; category: string; note: string; workOrder: { status: string } | null; reportedBy: { name: string; role: string } | null }[];
-  guestRequests: { id: string; kind: string; detail: string | null; status: string; createdAt: string }[];
-  /** Zimmer-Logbuch: letzte Änderungen an diesem Zimmer (nie Texte, nur Art + Zeit + Person). */
-  logbook: { id: string; action: string; at: string; by: string | null; from: string | null; to: string | null }[];
-  allowedStatuses: RoomStatus[];
-  /** Bitte-nicht-stören (Sperre mit Grund DND) ist von diesem Status aus erlaubt. */
-  canBlock: boolean;
-  /** F4 (H3): `skill` = Stufe und Einschränkungen — nur für Supervisor/Duty Manager gefüllt, nie für andere Rollen. */
-  attendants: { id: string; name: string; dailyNumber: number | null; skill?: { level: number; restrictions: string[] } }[];
-  /** F11 (V3-A1-04): erwartete Anreise ins Zimmer (nur Id, keine Gastdaten) und ob die Rolle sie bearbeiten darf (Front Office/DM). */
-  arrivalId: string | null;
-  canEditArrival: boolean;
-}
 
 /**
  * Alles, was das Zimmer-Detail-Modal für Duty Manager/Supervisor braucht — eine Abfrage. `idOrNumber` darf die Zimmer-Id

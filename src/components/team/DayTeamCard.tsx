@@ -7,7 +7,7 @@ import { useLocale } from "@/lib/i18n/LocaleContext";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { Pill } from "@/components/ui/Pill";
 import { Banner } from "@/components/ui/Banner";
-import type { DayTeamView } from "@/lib/planung/teamData";
+import type { DayTeamView } from "@stayclean/shared";
 import AddHkForToday from "./AddHkForToday";
 
 /**

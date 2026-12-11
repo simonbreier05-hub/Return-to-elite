@@ -7,7 +7,7 @@ import { cx, FOCUS_RING } from "@/components/ui/primitives";
 import { GlassDialog } from "@/components/shell/GlassDialog";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { errorText } from "@/lib/i18n/errorText";
-import type { RoomChangeTarget } from "@/lib/rooms/roomChange";
+import type { RoomChangeTarget } from "@stayclean/shared";
 import { roomIdByNumber } from "./RoomActionsCard";
 
 const SELECT = "text-body-16 w-full min-h-(--size-touch-min) rounded-(--glass-radius-md) border border-border-subtle bg-surface-progress-track px-4 py-3 text-text-primary";

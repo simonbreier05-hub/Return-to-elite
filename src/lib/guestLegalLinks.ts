@@ -1,4 +1,6 @@
 import { prisma } from "./db";
+import type { GuestLegalLinkUrls } from "@stayclean/shared/views";
+export type { GuestLegalLinkUrls } from "@stayclean/shared/views";
 
 /**
  * Datenschutz-/Impressum-Links des Gäste-Screens (D6). Kommen aus der
@@ -10,10 +12,6 @@ import { prisma } from "./db";
 export const GUEST_PRIVACY_URL_KEY = "guestPrivacyUrl";
 export const GUEST_IMPRINT_URL_KEY = "guestImprintUrl";
 
-export interface GuestLegalLinkUrls {
-  privacy: string | null;
-  imprint: string | null;
-}
 
 export function sanitizeLegalUrl(raw: string | null | undefined): string | null {
   const v = (raw ?? "").trim();

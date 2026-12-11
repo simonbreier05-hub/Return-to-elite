@@ -15,6 +15,8 @@ import {
   floorDiff, resolveSuggestions, roomBand,
   type FloorAssign, type FloorLoad, type FloorReason, type Person, type Suggestion, type TeamRole, type WorkDay,
 } from "./floorTeam";
+import type { FloorPerson, FloorTeamState } from "@stayclean/shared/views";
+export type { FloorPerson, FloorTeamState } from "@stayclean/shared/views";
 
 /**
  * DB-Seite der Etagenzuweisung für das ganze Team (Planungstool Schritt 3).
@@ -28,23 +30,6 @@ const TEAM_KEY = "planningTeam";
 /** So weit zurück wird nach Einsatztagen gesucht (die Regel zählt davon nur die letzten N Einsatztage). */
 export const HISTORY_LOOKBACK_DAYS = 45;
 
-export interface FloorPerson {
-  id: string; name: string; role: TeamRole;
-  /** Nur Housekeeper (Beschäftigtendaten, nur Supervisor sehen das). */
-  level?: number; kind?: string; roomsLo?: number; roomsHi?: number;
-  /** H3: Minuten je Art aus Messdaten (nur wenn „Messdaten in Planung verwenden" an ist). */
-  minutes?: { DEPARTURE: number; STAYOVER: number };
-  badge?: HouseSupervisor;
-}
-export interface FloorTeamState {
-  date: string;
-  people: FloorPerson[];
-  loads: FloorLoad[];
-  /** Stand heute (Supervisor: dauerhaft; Housekeeper/Hausmann: nur wenn floorsOn = heute). */
-  assign: FloorAssign;
-  suggestions: Suggestion[];
-  rules: { window: number; minDays: number; demandingShare: number; maxFloors: number; shiftMinutes: number };
-}
 
 async function savedTeam(date: string): Promise<{ hk: string[]; sup: string[]; hm: string[] } | null> {
   const row = await prisma.setting.findUnique({ where: { key: TEAM_KEY } });

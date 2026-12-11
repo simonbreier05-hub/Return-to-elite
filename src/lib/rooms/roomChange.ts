@@ -10,19 +10,9 @@ import { currentStayForRoom } from "@/lib/guestStay";
 import { arrivalTodayWhere } from "@/lib/rooms/blockedRooms";
 import { notifyFloorLeads } from "@/lib/rooms/notifyLeads";
 import type { Session } from "@/lib/auth";
+import type { RoomChangeTarget } from "@stayclean/shared/views";
+export type { RoomChangeTarget } from "@stayclean/shared/views";
 
-/**
- * F3 Teil 4 (Befund H9, Regel B5 neu, Entscheidung Frage 5): Zimmerwechsel in einem Schritt durch Front Office, Supervisor
- * oder Duty Manager — ohne zweite Freigabe. Keine Hausmann-Aufgabe, kein Gepäck (nicht Teil von StayClean).
- *
- *  - Ziel: frei, geprüft (INSPECTED), nicht gesperrt, keine Anreise heute, kein Aufenthalt „im Haus“ (`eligibleTargets`).
- *  - Der Aufenthalt wandert ins Zielzimmer: Der Gastcode des Zielzimmers zeigt ihn, der alte Code nichts mehr (S1, guestStay.ts).
- *  - Altes Zimmer: schmutzig, Art Abreise (Handeingabe), Kennzeichen „Zimmerwechsel → Ziel“ bis zur Freigabe.
- *    Zielzimmer: belegt, Bleiber, „von alt“ für den Tag.
- *  - Offene Gastwünsche wandern mit; Notizen zum alten Zimmer bleiben dort.
- *  - Meldungen: Housekeeperinnen beider Zimmer, Supervisoren der Etagen, Duty Manager, Front Office — nur Zimmernummern.
- */
-export interface RoomChangeTarget { id: string; number: string; floor: number; type: string }
 
 export async function eligibleTargets(now = clockNow()): Promise<RoomChangeTarget[]> {
   const date = berlinDate(now);

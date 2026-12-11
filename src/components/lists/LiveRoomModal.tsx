@@ -9,7 +9,7 @@ import RoomWindowActions from "@/components/roles/RoomWindowActions";
 import { useCoalescedRefetch } from "@/components/useCoalescedRefetch";
 import { useSocket } from "@/components/useSocket";
 import { useLocale } from "@/lib/i18n/LocaleContext";
-import type { RoomDetail } from "@/lib/rooms/roomDetail";
+import type { RoomDetail } from "@stayclean/shared";
 import PauseControl, { usePauseAction } from "@/components/PauseControl";
 import { useGlassMode } from "@/components/shell/GlassMode";
 import { GlassRoomWindow } from "@/components/room/RoomWindowGlass";

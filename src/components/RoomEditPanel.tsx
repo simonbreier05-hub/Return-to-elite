@@ -5,7 +5,7 @@ import { guestStillInText } from "@/lib/ui/guestPresence";
 import TwoTapButton from "@/components/TwoTapButton";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import type { TKey } from "@/lib/i18n/translations";
-import type { RoomDetail } from "@/lib/rooms/roomDetail";
+import type { RoomDetail } from "@stayclean/shared";
 import { STATUS_STYLES } from "@/components/status";
 import { useGlassMode } from "@/components/shell/GlassMode";
 import { RoomEditGlass } from "@/components/room/RoomEditGlass";

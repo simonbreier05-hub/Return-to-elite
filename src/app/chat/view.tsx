@@ -14,7 +14,7 @@ import { CHAT_MAX_LENGTH, tokenize } from "@/lib/chat/text";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { errorText } from "@/lib/i18n/errorText";
 import type { TKey } from "@/lib/i18n/translations";
-import type { ChannelSummary, ChatMessageView } from "@/lib/chat/service";
+import type { ChannelSummary, ChatMessageView } from "@stayclean/shared";
 import { hhmm, dateTime } from "@/lib/i18n/format";
 
 const PRIVACY_KEY = "stayclean.chat.privacySeen";

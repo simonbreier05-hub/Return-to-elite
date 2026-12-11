@@ -4,6 +4,8 @@ import { berlinDate, berlinToUtc } from "@/lib/dayplan/time";
 import { classifyTraceText } from "@/lib/import/traceClassifier";
 import { parseCleanWish } from "@/lib/planung/listOrder";
 import { GREEN_KIND } from "@/lib/guest/green";
+import type { ProfileItemCode, ProfileItem } from "@stayclean/shared/views";
+export type { ProfileItemCode, ProfileItem } from "@stayclean/shared/views";
 
 /**
  * F8 (entschieden 16.11.2026): Vorschlag fürs Opera-Gastprofil nach der Abreise. StayClean baut kein eigenes Profil und
@@ -37,8 +39,6 @@ export function isExcludedTrace(t: { code: string; text: string }): boolean {
 
 const BABY_COT = /baby\s*(cot|bett|crib)|kinderbett|babybett|\bcrib\b|\bcot\b/i;
 
-export type ProfileItemCode = "CLEAN_AFTER" | "NO_DAILY_LINEN" | "BABY_COT" | "EXTRA_BED" | "TWIN";
-export interface ProfileItem { code: ProfileItemCode; vars?: Record<string, string>; status: "OPEN" | "TAKEN" | "DISCARDED" }
 
 /** Rein: Punkte aus den strukturierten Daten eines Aufenthalts. */
 export function profileItemsFrom(input: {

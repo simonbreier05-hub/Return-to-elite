@@ -1,3 +1,5 @@
+import type { TeamSelection } from "@stayclean/shared/views";
+export type { TeamSelection } from "@stayclean/shared/views";
 /**
  * Reine Logik für „Team" und „Etagen" im Planungstool (D2). Keine DB, kein React.
  * Enthält bewusst keine Beschäftigtendaten-Felder: Ziele kommen als fertige Zahlen herein.
@@ -25,7 +27,6 @@ export function teamMissing(counts: { hk: number; sup: number }): TeamMissing[] 
   return out;
 }
 
-export interface TeamSelection { hk: string[]; sup: string[]; hm: string[] }
 export interface SavedTeam extends TeamSelection { date: string }
 
 /**
