@@ -18,6 +18,13 @@ describe("Datumsformat", () => {
     expect(r.readings).toEqual({ MDY: { min: "2018-05-10", max: "2018-05-11" }, DMY: { min: "2018-10-05", max: "2018-11-05" } });
     expect(resolveDateFormat(["05-10-18", "05-11-18"], { confirmed: "DMY" })).toMatchObject({ format: "DMY", via: "confirmed" });
   });
+  it("Tag = Monat (12/12/26): beide Lesarten ergeben dasselbe Datum → eindeutig, nicht mehrdeutig", () => {
+    expect(resolveDateFormat(["12/12/26", "12/12/26"])).toMatchObject({ format: "MDY", via: "unique" });
+    expect(resolveDateFormat(["01/01/27"], { preferred: "DMY" })).toMatchObject({ format: "DMY", via: "unique" });
+    expect(resolveDateFormat(["11-11-26"], { anchor: { raw: "11-11-26", iso: "2026-11-11" } }).format).not.toBeNull();
+    // ein einziger Wert mit Tag ≠ Monat macht es wieder mehrdeutig
+    expect(resolveDateFormat(["12/12/26", "12/11/26"]).format).toBeNull();
+  });
   it("Wochentag entscheidet (Mo 05/10/26 = 5. Oktober)", () => {
     expect(resolveDateFormat(["05/10/26"], { weekdays: ["Mon"] })).toMatchObject({ format: "DMY", via: "weekday" });
     expect(resolveDateFormat(["05/10/26"], { weekdays: ["Sun"] })).toMatchObject({ format: "MDY", via: "weekday" });

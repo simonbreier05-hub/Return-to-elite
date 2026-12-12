@@ -84,7 +84,7 @@ export function makeDateCtx(
   raws: string[], issues: ParseIssue[], configured: DateFormatId,
   confirmed?: DateFormatId, weekdays?: (string | null)[], anchor?: { raw: string | null; iso?: string },
 ): DateCtx {
-  const res = resolveDateFormat(raws, { weekdays, confirmed, anchor: anchor?.raw && anchor.iso ? { raw: anchor.raw, iso: anchor.iso } : undefined });
+  const res = resolveDateFormat(raws, { weekdays, confirmed, preferred: configured, anchor: anchor?.raw && anchor.iso ? { raw: anchor.raw, iso: anchor.iso } : undefined });
   if (res.via === "reportDate") {
     issues.push(issue("INFO", "DATE_BY_REPORT_DATE", `Datumsformat über das Druckdatum bestätigt (${anchor!.iso} = heute).`));
   }

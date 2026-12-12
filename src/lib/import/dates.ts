@@ -63,10 +63,12 @@ export function diffDays(fromIso: string, toIso_: string): number {
  * - Mit Wochentagen (Forecast) scheiden Formate aus, bei denen sie nicht passen.
  * - Bleiben beide übrig → mehrdeutig: es wird NICHT geraten, der Nutzer muss
  *   in der Vorschau eine Lesart bestätigen (`confirmed`).
+ * - Ausnahme: Ergeben alle übrigen Lesarten für jeden Wert dasselbe Datum (nur Tage mit
+ *   Tag = Monat, z. B. 12/12/26), ist das Format egal → eindeutig (`preferred`, sonst MDY).
  */
 export function resolveDateFormat(
   raws: string[],
-  opts: { weekdays?: (string | null)[]; confirmed?: DateFormatId; anchor?: { raw: string; iso: string } } = {},
+  opts: { weekdays?: (string | null)[]; confirmed?: DateFormatId; anchor?: { raw: string; iso: string }; preferred?: DateFormatId } = {},
 ): DateResolution {
   const formats: DateFormatId[] = ["MDY", "DMY"];
   if (raws.every(isIsoDate)) return { format: opts.confirmed ?? "MDY", via: "unique" }; // reine ISO-Werte: Format egal
@@ -92,6 +94,9 @@ export function resolveDateFormat(
   }
   if (left.length === 1) return { format: left[0], via };
   if (opts.confirmed && left.includes(opts.confirmed)) return { format: opts.confirmed, via: "confirmed" };
+  if (left.length > 1 && raws.every((r) => left.every((f) => toIso(r, f) === toIso(r, left[0])))) {
+    return { format: opts.preferred && left.includes(opts.preferred) ? opts.preferred : left[0], via: "unique" };
+  }
   const readings = {} as NonNullable<DateResolution["readings"]>;
   for (const f of left.length ? left : formats) {
     const isos = raws.map((r) => toIso(r, f)).filter((x): x is string => !!x).sort();
