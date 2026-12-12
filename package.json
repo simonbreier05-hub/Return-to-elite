@@ -12,10 +12,10 @@
   "scripts": {
     "dev": "node server.js",
     "sync": "bash scripts/watch-remote.sh",
-    "build": "next build",
+    "build": "node scripts/check-boundaries.mjs && next build",
     "start": "NODE_ENV=production node server.js",
     "lint": "next lint",
-    "build:railway": "prisma generate --schema prisma/schema.postgres.prisma && next build",
+    "build:railway": "prisma generate --schema prisma/schema.postgres.prisma && node scripts/check-boundaries.mjs && next build",
     "start:railway": "bash scripts/railway-boot.sh && SEED_MODE=if-empty tsx prisma/seed.ts && tsx prisma/ensure-demo-users.ts && tsx prisma/reset-day-data.ts && NODE_ENV=production node server.js",
     "db:generate": "prisma generate",
     "db:push": "prisma db push",

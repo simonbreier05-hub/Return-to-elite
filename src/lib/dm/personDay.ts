@@ -1,20 +1,9 @@
 import { prisma } from "@/lib/db";
 import { parseAssignedFloors } from "@/lib/floors";
 import { isDoneStatus } from "@/lib/dayplan/dayNumbers";
+import type { PersonDay } from "@stayclean/shared/views";
+export type { PersonDay } from "@stayclean/shared/views";
 
-/** F12b (Simon 4): Tagesdetails einer Person für den Duty Manager — Zimmer/Aufgaben heute, Fortschritt, laufende Pause. Keine Gastdaten, kein Aufgabentext. */
-export interface PersonDay {
-  id: string;
-  name: string;
-  role: string;
-  floors: number[];
-  absent: boolean;
-  rooms: { id: string; number: string; floor: number; status: string; paused: boolean }[];
-  tasks: { id: string; roomNumber: string; floor: number; code: string; done: boolean }[];
-  done: number;
-  total: number;
-  pause: { targetType: string; targetId: string; roomNumber: string | null; since: string; reason: string | null } | null;
-}
 
 export async function loadPersonDay(userId: string, date: string): Promise<PersonDay | null> {
   const user = await prisma.user.findUnique({ where: { id: userId }, select: { id: true, name: true, role: true, assignedFloors: true, floorsOn: true, absentDate: true, sickDate: true } });

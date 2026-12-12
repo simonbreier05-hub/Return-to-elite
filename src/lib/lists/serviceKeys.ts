@@ -1,11 +1,8 @@
 import type { Kind } from "./dayRows";
 import { isToClean, type DayKind } from "@/lib/dayplan/dayNumbers";
+import type { ServiceKey } from "@stayclean/shared/views";
+export type { ServiceKey } from "@stayclean/shared/views";
 
-/**
- * Reine Service-Bausteine ohne Datenbank — dürfen in Client-Komponenten (z. B. ServiceOverview.tsx) importiert werden.
- * Nie `@/lib/db` hier importieren: sonst landet Prisma im Browser-Bündel (S0: db.ts liest Prisma.dmmf beim Laden → /planung stürzt ab).
- */
-export type ServiceKey = "TURN" | "DEPARTURE" | "STAYOVER_LINEN" | "STAYOVER" | "ARRIVAL";
 export const SERVICE_ORDER: ServiceKey[] = ["TURN", "DEPARTURE", "STAYOVER_LINEN", "STAYOVER", "ARRIVAL"];
 
 export function serviceOf(kind: Kind, laundry: boolean): ServiceKey {

@@ -3,19 +3,9 @@ import { parseAssignedFloors } from "@/lib/floors";
 import { FLOORS } from "@/lib/domain";
 import { getHousemanList, type HousemanItem } from "./housemanList";
 import { isDone, listDay, loadRoomRows, type RoomRow } from "./dayRows";
+import type { LiveSupervisor, LiveHouseman, LiveOverview } from "@stayclean/shared/views";
+export type { LiveSupervisor, LiveHouseman, LiveOverview } from "@stayclean/shared/views";
 
-export interface LiveSupervisor { id: string; name: string; floors: number[]; rooms: number; done: number; open: number; list: RoomRow[] }
-export interface LiveHouseman { id: string; name: string; assigned: number; done: number }
-export interface LiveOverview {
-  date: string | null;
-  supervisors: LiveSupervisor[];
-  /** Etagen ohne Supervisor (Zimmer, die niemand prüft). */
-  uncoveredFloors: number[];
-  housemen: LiveHouseman[];
-  /** Aufgaben für alle Hausmänner (nicht zugeteilt). */
-  unassignedTasks: { total: number; done: number };
-  tasks: HousemanItem[];
-}
 
 /**
  * Live-Einsicht für den Duty Manager: Supervisor-Listen (Fortschritt je Etagengruppe) und Hausmann-Liste (wer hat was,

@@ -1,18 +1,8 @@
 import type { ArrivalRow, DepartureRow, ForecastDayRow, InHouseRow } from "./types";
+import type { PlausibilityKey, PlausibilityFinding } from "@stayclean/shared/views";
+export type { PlausibilityKey, PlausibilityFinding } from "@stayclean/shared/views";
 
-/**
- * Plausibilitätsprüfung nach dem Import (rein, ohne DB, client-sicher): Zahlen der fünf Listen untereinander, mit dem
- * Tagesplan und mit der Forecast-Zeile des Tages vergleichen. Jede Abweichung ist ein Befund mit konkretem Unterschied
- * („In-House zeigt 90 belegt, Forecast erwartet 113“). Nie blockierend — der Supervisor bestätigt und plant weiter.
- * Nur Zahlen und Zimmernummern, keine Gastdaten.
- */
-export type PlausibilityKey = "OCCUPIED" | "ARRIVALS" | "DEPARTURES" | "PERSONS" | "OCCUPANCY" | "UNKNOWN_ROOMS";
 
-export interface PlausibilityFinding {
-  key: PlausibilityKey;
-  /** Verständlicher Satz mit beiden Zahlen. */
-  message: string;
-}
 
 export interface PlausibilityInput {
   date: string;

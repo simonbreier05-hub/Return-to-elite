@@ -11,6 +11,8 @@ import { bandTarget } from "./floorTeam";
 import { PLAN_FLOORS, pickDefaultTeam, type SavedTeam, type TeamSelection } from "./team";
 import { supervisorBadges, type HouseSupervisor } from "./model";
 import { hkPoolWhere } from "@/lib/planung/dayTeamPool";
+import type { TeamMember, HkMember, SupMember, TeamState, DayTeamPerson, DayTeamView } from "@stayclean/shared/views";
+export type { TeamMember, HkMember, SupMember, TeamState, DayTeamPerson, DayTeamView } from "@stayclean/shared/views";
 
 /**
  * Daten für die Planungstool-Schritte „Team" und „Etagen". Typ/Stufe der Housekeeper sind Beschäftigtendaten:
@@ -19,26 +21,7 @@ import { hkPoolWhere } from "@/lib/planung/dayTeamPool";
  */
 const KEY = "planningTeam";
 
-export interface TeamMember { id: string; name: string }
-export interface HkMember extends TeamMember {
-  kind: string; level: number; target: number; roomsLo: number; roomsHi: number;
-  /** F10: Schichtende an diesem Tag („heute bis“, sonst Standard) — `today` = nur für diesen Tag gesetzt. */
-  shiftEnd: string | null; shiftEndIsToday: boolean;
-}
-export interface SupMember extends TeamMember { badge: HouseSupervisor }
 
-export interface TeamState {
-  date: string;
-  hasPlan: boolean;
-  demand: { credits: number; rooms: number };
-  members: { hk: HkMember[]; sup: SupMember[]; hm: TeamMember[] };
-  selected: TeamSelection;
-  source: "today" | "previous" | "default";
-  /** Etage → Supervisor-ID (nur Gewählte; sonst leer). */
-  floorAssign: Record<number, string | null>;
-  /** F11: übrige Zimmermädchen (nicht aktiv) für „Kraft für heute hinzufügen“ — Name + Kennzeichen, kein Typ/Stufe. */
-  candidates: { id: string; name: string; inactive: boolean; absent: boolean }[];
-}
 
 async function readSaved(): Promise<SavedTeam | null> {
   const row = await prisma.setting.findUnique({ where: { key: KEY } });
@@ -135,14 +118,6 @@ export async function saveFloors(date: string, assign: Record<number, string>, u
 
 export const todayBerlin = () => berlinDate(clockNow());
 
-/** F11: eine Person im „Team heute“ des Duty Managers — Rolle, Etagen, Schichtende; `kind` nur für Housekeeper (Beschäftigtendaten). */
-export interface DayTeamPerson { id: string; name: string; role: "HK" | "SUP" | "HM"; kind?: string; shiftEnd?: string | null; floors: number[]; rooms?: number }
-export interface DayTeamView {
-  date: string;
-  people: DayTeamPerson[];
-  /** Alle übrigen Zimmermädchen (auch nicht aktive und heute abgemeldete) für „Kraft für heute hinzufügen“. */
-  candidates: { id: string; name: string; inactive: boolean; absent: boolean }[];
-}
 
 /**
  * F11 (V3-A1-10/12): „Team heute“ für Duty Manager/Supervisor — nur die für heute Gewählten (Tagesteam bzw. Vorbelegung);

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { Glyph } from "@/components/ui";
 import { cx, FOCUS_RING } from "@/components/ui/primitives";
-import type { RoomDetail } from "@/lib/rooms/roomDetail";
+import type { RoomDetail } from "@stayclean/shared";
 
 /**
  * F11 (V3-A1-04): Sprung aus dem Zimmerfenster in den Anreise-Editor (`/front-office?arrival=<id>`, derselbe Editor wie Front Office).

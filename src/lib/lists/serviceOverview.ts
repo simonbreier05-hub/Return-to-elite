@@ -3,24 +3,12 @@ import { classifyTraceText } from "@/lib/import/traceClassifier";
 import { isDone, listDay, loadRoomRows, type Kind, type RoomRow } from "./dayRows";
 import { floorsFor } from "./supervisorList";
 import { serviceOf, needsCleaning, type ServiceKey } from "./serviceKeys";
+import type { ServiceExtra, ServiceRoom, ServiceOverview } from "@stayclean/shared/views";
+export type { ServiceExtra, ServiceRoom, ServiceOverview } from "@stayclean/shared/views";
 
 /** Welcher Service ein Zimmer heute braucht — eine Definition für alle Ansichten (client-sicher in ./serviceKeys). */
 export { SERVICE_ORDER, serviceOf, needsCleaning, type ServiceKey } from "./serviceKeys";
 
-export interface ServiceExtra { dept: string; label: string; done: boolean }
-export interface ServiceRoom {
-  id: string; number: string; floor: number; type: string;
-  service: ServiceKey; vip: boolean; eta: string | null; allergy: boolean; dnd: boolean;
-  credits: number; status: string; done: boolean; assignedToName: string | null; extras: ServiceExtra[];
-  /** Aktive Pause (Grund, seit, von wem). */
-  pause: RoomRow["pause"];
-}
-export interface ServiceOverview {
-  date: string | null;
-  floors: number[];
-  rooms: ServiceRoom[];
-  counts: Record<ServiceKey, number> & { clean: number; special: number };
-}
 
 const EXTRA_LABEL: Record<string, string> = { TWIN_SETUP: "Twin-Aufbau", TWIN_REVERT: "Twin zurück", SONSTIGES: "Zusatzbett/Sonstiges" };
 const short = (t: string) => (t.length > 60 ? `${t.slice(0, 57)}…` : t);

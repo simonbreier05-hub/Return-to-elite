@@ -5,7 +5,7 @@ import { api, ApiError } from "@/components/api";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { errorText } from "@/lib/i18n/errorText";
 import type { TKey } from "@/lib/i18n/translations";
-import type { RoomDetail } from "@/lib/rooms/roomDetail";
+import type { RoomDetail } from "@stayclean/shared";
 
 export const DEPTS = ["HOUSEKEEPING", "HOUSEMAN", "ENGINEERING", "FRONT_OFFICE"] as const;
 export const ACTION_LABEL: Record<string, TKey> = {

@@ -7,7 +7,7 @@ import { useLocale } from "@/lib/i18n/LocaleContext";
 import { errorText } from "@/lib/i18n/errorText";
 import type { TKey } from "@/lib/i18n/translations";
 import { Button, GlassCard, SectionLabel } from "@/components/ui";
-import type { ProfileItem } from "@/lib/guest/profileSuggestion";
+import type { ProfileItem } from "@stayclean/shared";
 
 interface Suggestion { id: string; roomNumber: string; departure: string; guest: string | null; items: ProfileItem[] }
 

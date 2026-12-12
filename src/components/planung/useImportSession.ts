@@ -1,5 +1,5 @@
 "use client";
-import type { ImportHistoryEntry } from "@/lib/import/history";
+import type { ImportHistoryEntry } from "@stayclean/shared";
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { api, ApiError, NetworkError } from "@/components/api";

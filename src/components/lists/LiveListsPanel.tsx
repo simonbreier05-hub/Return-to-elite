@@ -5,7 +5,7 @@ import { api } from "@/components/api";
 import { useCoalescedRefetch } from "@/components/useCoalescedRefetch";
 import { useSocket } from "@/components/useSocket";
 import { useLocale } from "@/lib/i18n/LocaleContext";
-import type { LiveOverview } from "@/lib/lists/overview";
+import type { LiveOverview } from "@stayclean/shared";
 import { usePersistedSet } from "@/components/usePersistedSet";
 import LiveRoomModal from "./LiveRoomModal";
 import RoomRowView from "./RoomRowView";

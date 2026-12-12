@@ -17,7 +17,7 @@ import TwoTapButton from "@/components/TwoTapButton";
 import LiveRoomModal from "@/components/lists/LiveRoomModal";
 import { uiStatusForRoom } from "@/lib/ui/status";
 import type { RoomStatus } from "@/lib/domain";
-import type { PersonDay } from "@/lib/dm/personDay";
+import type { PersonDay } from "@stayclean/shared";
 import type { TKey } from "@/lib/i18n/translations";
 
 /**

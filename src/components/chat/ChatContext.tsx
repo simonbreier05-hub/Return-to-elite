@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { api } from "@/components/api";
 import { getSocket, useSocket } from "@/components/useSocket";
 import { useCoalescedRefetch } from "@/components/useCoalescedRefetch";
-import type { ChannelSummary, ChatMessageView } from "@/lib/chat/service";
+import type { ChannelSummary, ChatMessageView } from "@stayclean/shared";
 
 interface ChatState {
   channels: ChannelSummary[];

@@ -1,16 +1,9 @@
 import { now as clockNow } from "@/lib/clock";
 import { prisma } from "@/lib/db";
 import { berlinDate, berlinToUtc } from "@/lib/dayplan/time";
+import type { BlockedRoom } from "@stayclean/shared/views";
+export type { BlockedRoom } from "@stayclean/shared/views";
 
-/**
- * F2: gesperrte Zimmer („Außer Betrieb“, Altbestand „Nicht im Service“) für die Kachel „Gesperrte Zimmer“ auf den Startseiten von
- * Duty Manager, Supervisor und Front Office. Nur Zimmer, Grund, Dauer, Belegung/Anreise — keine Gastdaten.
- * `readyForRelease`: alle Technik-Aufträge des Zimmers erledigt (mindestens einer) → „Bereit zur Freigabe“.
- */
-export interface BlockedRoom {
-  id: string; number: string; floor: number; status: string; reason: string | null; until: string | null; since: string | null;
-  expired: boolean; occupied: boolean; arrivalToday: boolean; readyForRelease: boolean;
-}
 
 /** Erwartete Anreise HEUTE (ETA am Betriebstag, oder ohne ETA heute angelegt) — alte Einträge lösen keine Rückfrage aus. */
 export function arrivalTodayWhere(now = clockNow()) {

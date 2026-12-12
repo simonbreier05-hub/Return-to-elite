@@ -1,13 +1,8 @@
 import { prisma } from "@/lib/db";
 import { berlinToUtc } from "@/lib/dayplan/time";
+import type { OrphanReason } from "@stayclean/shared/views";
+export type { OrphanReason } from "@stayclean/shared/views";
 
-/**
- * F10 (V3-A1-02/03): „verwaiste“ Zimmer — heute zugeteilt, noch nicht fertig, aber die Kraft arbeitet nicht mehr
- * (krank/abwesend gemeldet oder ihr persönliches Schichtende ist erreicht). Nichts wird gespeichert, alles abgeleitet:
- * sobald der Supervisor umverteilt (oder die Kraft wieder da ist), verschwindet das Kennzeichen von selbst.
- * Keine automatische Umverteilung (Planung L1: Supervisor entscheidet).
- */
-export type OrphanReason = "SICK" | "SHIFT_END";
 
 /** Fertig/gesperrt = nicht mehr offen. */
 const CLOSED = new Set(["CLEAN", "INSPECTED", "OUT_OF_ORDER", "OUT_OF_SERVICE"]);

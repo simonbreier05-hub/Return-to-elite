@@ -5,34 +5,9 @@ import { listDay, type Kind } from "./dayRows";
 import { shortGuestName, timesInText } from "./guestName";
 import { activePauses, endPauseOnChange, type PauseView } from "@/lib/work/pauseData";
 import { compareHousemanItems } from "@/lib/houseman/order";
+import type { HousemanItem } from "@stayclean/shared/views";
+export type { HousemanItem } from "@stayclean/shared/views";
 
-export interface HousemanItem {
-  id: string;
-  roomId: string;
-  roomNumber: string;
-  floor: number;
-  text: string;
-  /** Uhrzeiten aus dem Trace-Text, falls vorhanden. */
-  times: string[];
-  status: "OPEN" | "DONE";
-  doneAt: string | null;
-  roomTaskId: string | null;
-  /** Dem Hausmann zugeteilt (null = für alle). */
-  assignedToId: string | null;
-  assignedToName: string | null;
-  /** Wer die Aufgabe abgehakt hat (aus dem Logbuch) — nur bei erledigten. */
-  doneByName: string | null;
-  /** „Herr Dr. Krüger" — nie Vornamen. */
-  guest: string | null;
-  /** Rückbau (Twin zurück) ist erst nach der Abreise dran. */
-  waitsForDeparture: boolean;
-  /** Betrieb L2 (Punkt 9): Anreisezeit des Gastes „HH:MM“ (Tagesplan) — Sortierung nach Anreise, sonst Zimmernummer. */
-  eta: string | null;
-  /** Aktive Pause (Grund-Code, seit, von wem) — pausiert zählt nicht als erledigt. */
-  pause: PauseView | null;
-  /** F7 (H16): offen seit einem früheren Tag „YYYY-MM-DD“ (aufgeschoben / nicht erledigt) — steht oben mit Kennzeichen. */
-  since: string | null;
-}
 export interface HousemanList { date: string | null; floors: number[]; items: HousemanItem[] }
 
 /**

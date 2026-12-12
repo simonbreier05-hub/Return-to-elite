@@ -10,7 +10,7 @@ import {
   type PlanCounts, type PlanPhase, type TeamSelection,
 } from "@/lib/planung/team";
 import type { HouseData } from "@/lib/planung/model";
-import type { TeamState } from "@/lib/planung/teamData";
+import type { TeamState } from "@stayclean/shared";
 
 type Group = keyof TeamSelection;
 const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));

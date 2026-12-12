@@ -4,6 +4,8 @@ import { getSettings } from "@/lib/settings";
 import { getDayNumbers } from "@/lib/dayplan/dayNumbersData";
 import { checkPlausibility, plausibilitySignature, type PlausibilityFinding } from "./plausibility";
 import type { ArrivalRow, DepartureRow, InHouseRow } from "./types";
+import type { PlausibilityState } from "@stayclean/shared/views";
+export type { PlausibilityState } from "@stayclean/shared/views";
 
 /** Setting-Schlüssel der Bestätigung „gesehen, trotzdem planen“ (nur Datum + Fingerabdruck, keine Gastdaten). */
 const ACK_KEY = "plausibilityAck";
@@ -14,7 +16,6 @@ async function rowsOf<T>(type: "INHOUSE" | "ARRIVALS" | "DEPARTURES"): Promise<T
   return b.rows.map((r) => JSON.parse(r.payload) as T);
 }
 
-export interface PlausibilityState { date: string; findings: PlausibilityFinding[]; signature: string; acknowledged: boolean }
 
 /** Prüfung für den Betriebstag aus den übernommenen Listen, dem Forecast und dem Tagesplan (eine Quelle: getDayNumbers). */
 export async function getPlausibility(date: string): Promise<PlausibilityState> {

@@ -5,7 +5,7 @@ import TwoTapButton from "@/components/TwoTapButton";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import type { TKey } from "@/lib/i18n/translations";
 import type { RoomStatus } from "@/lib/domain";
-import type { RoomDetail } from "@/lib/rooms/roomDetail";
+import type { RoomDetail } from "@stayclean/shared";
 import { statusTargetIcon } from "@/lib/ui/roomWindow";
 import { Field, Glyph, SectionLabel } from "@/components/ui";
 import { cx, FOCUS_RING } from "@/components/ui/primitives";

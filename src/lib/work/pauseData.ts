@@ -7,6 +7,8 @@ import { parseAssignedFloors } from "@/lib/floors";
 import type { PauseReason, PauseTarget } from "@/lib/domain";
 import type { Session } from "@/lib/auth";
 import { checkPause, type Viewer, type WorkTarget } from "./access";
+import type { PauseView } from "@stayclean/shared/views";
+export type { PauseView } from "@stayclean/shared/views";
 
 /**
  * Pausieren/Fortsetzen für alle Abteilungen (Tabelle WorkPause). Ändert nie den Status der Aufgabe selbst; jede Pause und
@@ -14,7 +16,6 @@ import { checkPause, type Viewer, type WorkTarget } from "./access";
  * `work:pause` an alle Bildschirme.
  */
 
-export interface PauseView { reason: string | null; since: string; byName: string | null; byRole: string | null }
 
 /** Die aktuelle Person als Viewer (Supervisor mit ihren Etagen; ohne Etagen: ganzes Haus wie das Live-Board). */
 export async function viewerFor(session: { role: string; userId: string }): Promise<Viewer> {

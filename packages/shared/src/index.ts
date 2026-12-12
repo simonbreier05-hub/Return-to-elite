@@ -6,3 +6,4 @@
 export * from "./domain";
 export * from "./importSchema";
 export * from "./events";
+export * from "./views";

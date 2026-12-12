@@ -7,7 +7,7 @@ import { useCoalescedRefetch } from "@/components/useCoalescedRefetch";
 import TwoTapButton from "@/components/TwoTapButton";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import { errorText } from "@/lib/i18n/errorText";
-import type { BlockedRoom } from "@/lib/rooms/blockedRooms";
+import type { BlockedRoom } from "@stayclean/shared";
 import { Field, GlassCard, Pill, SectionLabel } from "@/components/ui";
 import { cx, FOCUS_RING } from "@/components/ui/primitives";
 

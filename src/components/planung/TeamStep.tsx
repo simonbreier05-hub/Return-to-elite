@@ -1,7 +1,7 @@
 "use client";
 
 import { useLocale } from "@/lib/i18n/LocaleContext";
-import type { TeamState } from "@/lib/planung/teamData";
+import type { TeamState } from "@stayclean/shared";
 import type { TeamMissing, TeamSelection, Verdict } from "@/lib/planung/team";
 import CapacityBar from "./CapacityBar";
 import AddHkForToday, { type HkCandidate } from "@/components/team/AddHkForToday";

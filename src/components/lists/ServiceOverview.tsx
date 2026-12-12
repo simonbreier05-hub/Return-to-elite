@@ -7,7 +7,7 @@ import { useSocket } from "@/components/useSocket";
 import { useLocale } from "@/lib/i18n/LocaleContext";
 import type { TKey } from "@/lib/i18n/translations";
 import { SERVICE_ORDER, needsCleaning, type ServiceKey } from "@/lib/lists/serviceKeys";
-import type { ServiceOverview } from "@/lib/lists/serviceOverview";
+import type { ServiceOverview } from "@stayclean/shared";
 import LiveRoomModal from "./LiveRoomModal";
 import HubMissingNotice, { type HubState } from "@/components/HubMissingNotice";
 import DayNumberTiles from "@/components/DayNumberTiles";

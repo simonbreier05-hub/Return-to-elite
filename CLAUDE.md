@@ -207,14 +207,15 @@
 - F9 A6: `dnd-cancel`/`green-cancel` nie begrenzt (`UNLIMITED_GUEST_ACTIONS` in `guestRateLimit.ts`); Fehler der Gast-API über `code` in der Gastsprache (`guestErrorText.ts`).
 - F9 A7 (N1–N3): Vorschlag hält zuerst die Obergrenze je Kraft (persönliche Zimmervorgabe ≤ feste Obergrenze, `cap` in `propose.ts`); was danach nicht passt, kommt in den Float (Hinweis oben, DM teilt von Hand zu). Housekeeper bekommen im Planungstool keine Etagen mehr, nur Präferenz-Etagen aus den Einstellungen.
 
-## Struktur & Verträge (T1, Monorepo-Vorbereitung)
+## Struktur & Verträge (T1/T2a, Monorepo-Vorbereitung)
 - Node 22 LTS festgelegt (`engines.node` = `22.x`, `.nvmrc`); unter Node 22 brauchen die Tests keinen `--no-experimental-webstorage`-Schalter.
 - npm-Workspaces (`"workspaces": ["packages/*"]`); die Next.js-App liegt bis T2 weiter im Root, Railway-Build/-Start (`build:railway`, `start:railway`) sind unverändert.
 - **Neue gemeinsame Typen, Zod-Schemas und Socket.IO-Ereignisnamen nur in `packages/shared` (`@stayclean/shared`)**: `src/domain.ts` (Rollen, Status, Enums, Standardwerte), `src/importSchema.ts` (Opera-Import-Whitelist), `src/events.ts` (`BROADCAST_EVENTS`, `CHAT_EVENTS`). Dort nur `zod` und eigene Dateien importieren: kein Prisma, kein Node-/Next-Servercode, kein `process.env`, kein `@/…`, keine Gastdaten-Beispiele (Test `tests/shared/contracts.test.ts`).
 - `src/lib/domain.ts` ist nur noch ein dünner Re-Export (`@stayclean/shared/domain` + Grundriss aus `src/lib/floorplan/hotelDeRome.ts`, Hotel-Stammdaten bleiben außerhalb von shared). Bestehende Importe von `@/lib/domain` dürfen bleiben; neuer Code darf direkt `@stayclean/shared` importieren.
 - Neues Socket-Ereignis = Name in `packages/shared/src/events.ts` UND Rollen in `EVENT_ROLES` (`src/lib/realtime.ts`); der Vertragstest gleicht beides und alle `broadcast()`/`emitTo()`-Namen im Code ab.
-- Grenze Oberfläche/Server: `npm run check:boundaries` (`scripts/check-boundaries.mjs`, nur Warnung) meldet Client-Komponenten (`"use client"`) mit Laufzeit-Import von Prisma, `@/lib/db`, `next/headers` oder `server-only`; `import type` ist erlaubt. ESLint ist nicht eingerichtet.
-- Bewusst noch nicht in shared (T2a): Typen, die Clients per `import type` aus Servermodulen holen (`lists/*`, `chat/service`, `rooms/roomDetail` …), Zod-Schemas inline in Routen und `guestActions.ts`.
+- **Grenze Oberfläche/Server wird erzwungen (T2a)**: `scripts/check-boundaries.mjs` läuft vor `next build` in `build` und `build:railway` und bricht bei Verstoß ab (Exit 1). Oberfläche = `"use client"` + alles unter `src/components/`; verboten ist jeder Import (auch `import type`) von Prisma, `@/lib/db`, `next/headers`, `server-only`, `src/app/api/*` und von Modulen, die diese oder `node:*` zur Laufzeit laden (auch über mehrere Stufen). ESLint ist nicht eingerichtet.
+- Typen, die Oberfläche und Server teilen (Listen, Planung, Zimmer, Import-Status, Chat, Gast-Links), stehen in `packages/shared/src/views.ts` (schlanke Vertragstypen, nie Prisma-Typen re-exportieren). Die Servermodule re-exportieren sie für bestehende Server-Importe; Oberfläche importiert immer aus `@stayclean/shared`.
+- Bewusst noch nicht in shared: Zod-Schemas inline in Routen und `guestActions.ts`.
 
 ## Simulation „5 Hoteltage“ (Branch `test/simulation-v2`)
 - Bericht `docs/simulation/Fehlerbericht_Simulation_v2.md`, Entscheidungen `docs/simulation/Entscheidungen_Hotel_Simulation_v2_2026-11-16.md`; alte Prompts in `docs/simulation/folgeprompts/archiv/`.

@@ -1,3 +1,5 @@
+import type { TeamRole, FloorAssign, FloorLoad, FloorReason, FloorSuggestion as Suggestion } from "@stayclean/shared/views";
+export type { TeamRole, FloorAssign, FloorLoad, FloorReason, FloorSuggestion as Suggestion } from "@stayclean/shared/views";
 /**
  * Etagenzuweisung für das ganze Team (H1): reine Logik, keine DB, kein React — client-sicher.
  *
@@ -12,13 +14,11 @@
  *  - Max. 2 Etagen je Housekeeper ist weich (Warnung, kein Blockieren).
  */
 
-export type TeamRole = "SUP" | "HK" | "HM";
 export const FLOOR_MAX_SOFT = 2;
 
 /** Ein tatsächlicher Einsatztag einer Person: Etagen, auf denen sie mindestens ein Zimmer abgeschlossen hat. */
 export interface WorkDay { date: string; floors: number[] }
 
-export interface FloorReason { floor: number; days: number; of: number; lastSeen: string; /** H3: aus Planungsänderungen gelernt statt aus Einsätzen. */ learned?: boolean }
 
 export interface SuggestRules { window: number; minDays: number; maxFloors?: number }
 
@@ -55,21 +55,8 @@ export interface Person {
   level: number;
 }
 
-export interface FloorLoad {
-  floor: number;
-  /** Zu reinigende Zimmer laut Vorschlags-Eingabe (Abreise, Turn, Bleiber, Liegengebliebenes). */
-  rooms: number;
-  credits: number;
-  departures: number;
-  stayovers: number;
-  /** Zimmer mit VIP/Suite/Allergiker/vielen Traces. */
-  demanding: number;
-}
 
-/** Zuteilung: Person → Etagen (aufsteigend). */
-export type FloorAssign = Record<string, number[]>;
 
-export interface Suggestion { userId: string; floor: number; reason: FloorReason }
 
 const mid = (p: Person) => (p.roomsLo + p.roomsHi) / 2;
 

@@ -3,7 +3,7 @@
 import { GuestLocaleProvider, useGuestLocale } from "@/lib/guestI18n/GuestLocaleContext";
 import { Glyph } from "@/components/ui/primitives";
 import GuestLegalLinks from "./GuestLegalLinks";
-import type { GuestLegalLinkUrls } from "@/lib/guestLegalLinks";
+import type { GuestLegalLinkUrls } from "@stayclean/shared";
 
 /**
  * Shown for every access failure on the guest screen — unknown room code,

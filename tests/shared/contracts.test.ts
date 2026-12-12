@@ -51,21 +51,33 @@ describe("packages/shared (T1)", () => {
   });
 });
 
-describe("Grenzprüfung Oberfläche/Server (scripts/check-boundaries.mjs, nur Warnung)", () => {
-  it("findet heute keine Client-Komponente mit Prisma-/DB-Import", async () => {
+describe("Grenzprüfung Oberfläche/Server (scripts/check-boundaries.mjs, bricht den Build ab)", () => {
+  it("findet heute keine Oberflächen-Datei mit Import aus Servermodulen", async () => {
     const { findViolations } = await import("../../scripts/check-boundaries.mjs");
     expect(findViolations(ROOT)).toEqual([]);
   });
 
-  it("erkennt einen Prisma-Import in einer Client-Komponente, erlaubt import type und Server-Dateien", async () => {
+  it("erkennt Prisma, Servermodule (auch transitiv, auch import type) und API-Routen; erlaubt reine Module und Server-Dateien", async () => {
     const { findViolations } = await import("../../scripts/check-boundaries.mjs");
     const dir = mkdtempSync(path.join(os.tmpdir(), "sc-boundaries-"));
     try {
-      mkdirSync(path.join(dir, "src"));
+      mkdirSync(path.join(dir, "src/lib"), { recursive: true });
+      mkdirSync(path.join(dir, "src/components"), { recursive: true });
+      mkdirSync(path.join(dir, "src/app/api/x"), { recursive: true });
+      writeFileSync(path.join(dir, "src/lib/db.ts"), 'import { PrismaClient } from "@prisma/client";\nexport const prisma = new PrismaClient();\n');
+      writeFileSync(path.join(dir, "src/lib/service.ts"), 'import { prisma } from "./db";\nexport type View = { id: string };\n');
+      writeFileSync(path.join(dir, "src/lib/pure.ts"), 'import type { View } from "./service";\nexport const n = 1;\n');
+      writeFileSync(path.join(dir, "src/app/api/x/route.ts"), "export type R = { ok: boolean };\n");
       writeFileSync(path.join(dir, "src/bad.tsx"), '"use client";\nimport { prisma } from "@/lib/db";\n');
       writeFileSync(path.join(dir, "src/typeOnly.tsx"), '"use client";\nimport type { PrismaClient } from "@prisma/client";\n');
+      writeFileSync(path.join(dir, "src/components/Card.tsx"), 'import type { View } from "@/lib/service";\nimport type { R } from "@/app/api/x/route";\nimport { n } from "@/lib/pure";\nimport type { RoomStatus } from "@stayclean/shared";\n');
       writeFileSync(path.join(dir, "src/server.ts"), 'import { prisma } from "@/lib/db";\n');
-      expect(findViolations(dir)).toEqual([{ file: path.join("src", "bad.tsx"), line: 2, spec: "@/lib/db" }]);
+      expect(findViolations(dir).map((v: { file: string; line: number; spec: string }) => [v.file, v.line, v.spec])).toEqual([
+        [path.join("src", "bad.tsx"), 2, "@/lib/db"],
+        [path.join("src", "components", "Card.tsx"), 1, "@/lib/service"],
+        [path.join("src", "components", "Card.tsx"), 2, "@/app/api/x/route"],
+        [path.join("src", "typeOnly.tsx"), 2, "@prisma/client"],
+      ]);
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
